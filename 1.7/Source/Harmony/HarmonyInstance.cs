@@ -5,7 +5,7 @@ using System.Text;
 using Verse;
 using HarmonyLib;
 using System.Reflection;
-namespace VQEMonsterHunt
+namespace VEF.Monsters
 {
     [StaticConstructorOnStartup]
     public class Main

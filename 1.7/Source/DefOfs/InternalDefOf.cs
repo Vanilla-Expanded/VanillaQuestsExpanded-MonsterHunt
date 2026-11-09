@@ -5,7 +5,7 @@ using System.Text;
 using UnityEngine;
 using Verse;
 using RimWorld;
-namespace VQEMonsterHunt
+namespace VEF.Monsters
 {
 	[DefOf]
 	public static class InternalDefOf

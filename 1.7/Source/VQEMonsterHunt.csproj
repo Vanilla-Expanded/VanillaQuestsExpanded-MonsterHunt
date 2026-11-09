@@ -9,7 +9,7 @@
     <Nullable>warnings</Nullable>
 	  <GenerateDependencyFile>false</GenerateDependencyFile>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <RootNamespace>VQEMonsterHunt</RootNamespace>
+    <RootNamespace>VEF.Monsters</RootNamespace>
     <AssemblyName>VQEMonsterHunt</AssemblyName>
   </PropertyGroup>
   <ItemGroup>
@@ -39,9 +39,9 @@
     </Reference>
   </ItemGroup>
   <Target Name="DeployToAssemblies" AfterTargets="Build">
-    <Exec Command='if not exist "$(MSBuildThisFileDirectory)obj\trash" mkdir "$(MSBuildThisFileDirectory)obj\trash"' IgnoreExitCode="true" />
-    <Exec Command='del /f /q "$(MSBuildThisFileDirectory)obj\trash\$(AssemblyName).dll*" >nul 2>nul' IgnoreExitCode="true" />
-    <Exec Command='if exist "$(MSBuildThisFileDirectory)..\Assemblies\$(AssemblyName).dll*" move /y "$(MSBuildThisFileDirectory)..\Assemblies\$(AssemblyName).dll*" "$(MSBuildThisFileDirectory)obj\trash\"' IgnoreExitCode="true" />
+    <Exec Command="if not exist &quot;$(MSBuildThisFileDirectory)obj\trash&quot; mkdir &quot;$(MSBuildThisFileDirectory)obj\trash&quot;" IgnoreExitCode="true" />
+    <Exec Command="del /f /q &quot;$(MSBuildThisFileDirectory)obj\trash\$(AssemblyName).dll*&quot; &gt;nul 2&gt;nul" IgnoreExitCode="true" />
+    <Exec Command="if exist &quot;$(MSBuildThisFileDirectory)..\Assemblies\$(AssemblyName).dll*&quot; move /y &quot;$(MSBuildThisFileDirectory)..\Assemblies\$(AssemblyName).dll*&quot; &quot;$(MSBuildThisFileDirectory)obj\trash\&quot;" IgnoreExitCode="true" />
     <Copy SourceFiles="$(OutDir)$(AssemblyName).dll" DestinationFiles="$(MSBuildThisFileDirectory)..\Assemblies\$(AssemblyName).dll" />
   </Target>
 </Project>

@@ -1,0 +1,40 @@
+﻿using System.Collections.Generic;
+using HarmonyLib;
+using RimWorld;
+using Verse;
+
+namespace VEF.Monsters
+{
+
+    [HarmonyPatch(typeof(StatWorker))]
+    [HarmonyPatch("GetValueUnfinalized")]
+    public class VEF_Monsters_StatWorker_GetValueUnfinalized_Patch
+    {
+        [HarmonyPostfix]
+        public static void ApplyStatModifiers(StatDef ___stat, StatRequest req, ref float __result)
+        {
+            Pawn pawn = req.Thing as Pawn;
+            if (pawn != null)
+            {
+                if (pawn?.TryGetComp<CompMonsterWithAttributes>() is CompMonsterWithAttributes comp)
+                {
+
+                    List<MonsterAttributeDef> attributeListForReading = comp.attributes;
+                    if (!comp.attributes.NullOrEmpty())
+                    {
+
+                        for (int num = 0; num < attributeListForReading.Count; num++)
+                        {
+                            __result += attributeListForReading[num].statOffsets.GetStatOffsetFromList(___stat);
+                            __result *= attributeListForReading[num].statFactors.GetStatFactorFromList(___stat);
+                        }
+                    }
+
+
+                }
+
+            }
+
+        }
+    }
+}

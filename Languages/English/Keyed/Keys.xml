@@ -1,4 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
+
+	<VQEMH_StatsReport_Attributes>Relevant monster attributes</VQEMH_StatsReport_Attributes>
+	<VQEMH_PowerLevel>Power level</VQEMH_PowerLevel>
+	<VQEMH_PowerLevelDesc>The relative power level of this monster attribute</VQEMH_PowerLevelDesc>
+
+	
 	
 </LanguageData>
