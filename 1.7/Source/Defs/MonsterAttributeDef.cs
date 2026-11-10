@@ -40,7 +40,7 @@ namespace VEF.Monsters
 
         public AbilityDef abilityToAdd = null;
 
-
+        public DrawData drawData;
     
         public string extraDescriptions = "";
 
