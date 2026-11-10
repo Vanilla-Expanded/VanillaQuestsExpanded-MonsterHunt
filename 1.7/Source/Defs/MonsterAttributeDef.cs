@@ -24,7 +24,11 @@ namespace VEF.Monsters
 
         public float commonality;
 
+        public int uiOrder;
+
         public List<string> exclusionTags;
+
+        public List<string> attributeTags;
 
         public List<StatModifier> statOffsets = new List<StatModifier>();
 
@@ -36,7 +40,7 @@ namespace VEF.Monsters
 
         public AbilityDef abilityToAdd = null;
 
-       // public AnimalGeneFamilyTagDef familyTag;
+
     
         public string extraDescriptions = "";
 

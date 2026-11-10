@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_CanineBody</defName>
+		<label>canine body</label>
+		<description>A sturdy, four-legged canine frame designed for swift movement, predatory endurance, and agility.</description>
+		<iconPath>UI/Attributes/Body/Attribute_Body_Canine</iconPath>
+		<powerLevel>0</powerLevel>
+		<commonality>5</commonality>
+		<uiOrder>0</uiOrder>
+		<attributeTags>
+			<li>Furry</li>
+			<li>Legged</li>
+			<li>TailSocket</li>
+		</attributeTags>
+	</VEF.Monsters.MonsterAttributeDef>
+</Defs>

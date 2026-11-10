@@ -21,7 +21,18 @@ namespace VEF.Monsters
         {
             base.PostSpawnSetup(respawningAfterLoad);
 
-            
+            if (!respawningAfterLoad)
+            {
+                if (!Props.forcedAttributes.NullOrEmpty())
+                {
+                    foreach (MonsterAttributeDef attribute in Props.forcedAttributes) {
+                        if (!attributes.Contains(attribute)) { 
+                            attributes.Add(attribute);
+                        }
+                    
+                    }
+                }
+            }
 
         }
 

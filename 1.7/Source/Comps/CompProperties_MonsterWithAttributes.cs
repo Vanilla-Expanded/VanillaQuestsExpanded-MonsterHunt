@@ -9,6 +9,8 @@ namespace VEF.Monsters
 {
     public class CompProperties_MonsterWithAttributes : CompProperties
     {
+        public List<MonsterAttributeDef> forcedAttributes;
+
         public CompProperties_MonsterWithAttributes()
         {
             compClass = typeof(CompMonsterWithAttributes);
