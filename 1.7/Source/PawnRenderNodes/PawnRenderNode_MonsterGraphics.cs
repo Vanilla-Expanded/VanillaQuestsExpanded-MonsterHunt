@@ -23,12 +23,27 @@ namespace VEF.Monsters
 
         public Color cachedColor=Color.white;
 
-        public string BodyOutline(Pawn pawn)
+        public ShaderTypeDef cachedShader;     
+
+        public string PartGraphic(Pawn pawn)
         {
             if (cachedTexPath.NullOrEmpty())
             {
                 CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();
-                cachedTexPath = comp.attributes.Where(x => x.category == Props.category).Select(x => Props.graphicType == GraphicOutlineType.Outline ? x.outlinePath : x.texturePath).FirstOrDefault();
+                MonsterAttributeDef attribute = comp.attributes.Where(x => x.category == Props.category)?.First(); 
+                if(Props.graphicType == GraphicOutlineType.Outline)
+                {
+                    cachedTexPath = attribute?.outlinePath;
+                }
+                else
+                {
+                    cachedTexPath = attribute?.texturePath;
+                }
+                if (attribute?.shaderOverride != null)
+                {
+                    cachedShader = attribute.shaderOverride;
+                }
+
             }
             if (cachedTexPath.NullOrEmpty())
             {
@@ -37,7 +52,7 @@ namespace VEF.Monsters
             return cachedTexPath;
         }
 
-        public float BodyScale(Pawn pawn)
+        public float PartScale(Pawn pawn)
         {
             if (cachedScale==0)
             {
@@ -58,7 +73,7 @@ namespace VEF.Monsters
             return cachedScale;
         }
 
-        public Color BodyColor(Pawn pawn)
+        public Color PartColor(Pawn pawn)
         {
             if (cachedColor == Color.white)
             {
@@ -83,7 +98,7 @@ namespace VEF.Monsters
             PawnKindLifeStage curKindLifeStage = pawn.ageTracker.CurKindLifeStage;
             Graphic OGgraphic = pawn.ageTracker.CurKindLifeStage.bodyGraphicData.Graphic;
 
-            Graphic graphic = GraphicDatabase.Get<Graphic_Multi>(BodyOutline(pawn), OGgraphic.Shader, BodyScale(pawn)* OGgraphic.drawSize, BodyColor(pawn));
+            Graphic graphic = GraphicDatabase.Get<Graphic_Multi>(PartGraphic(pawn),cachedShader!=null? cachedShader.Shader:OGgraphic.Shader, PartScale(pawn)* OGgraphic.drawSize, PartColor(pawn));
             if ((pawn.Dead || (pawn.IsMutant && pawn.mutant.Def.useCorpseGraphics)) && curKindLifeStage.corpseGraphicData != null)
             {
                 graphic = ((pawn.gender == Gender.Female && curKindLifeStage.femaleCorpseGraphicData != null) ? curKindLifeStage.femaleCorpseGraphicData.Graphic.GetColoredVersion(curKindLifeStage.femaleCorpseGraphicData.Graphic.Shader, graphic.Color, graphic.ColorTwo) : curKindLifeStage.corpseGraphicData.Graphic.GetColoredVersion(curKindLifeStage.corpseGraphicData.Graphic.Shader, graphic.Color, graphic.ColorTwo));

@@ -29,5 +29,6 @@
 		</attributeTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Boar</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Boar_Outline</outlinePath>
+		<shaderOverride>CutoutComplex</shaderOverride>
 	</VEF.Monsters.MonsterAttributeDef>
 </Defs>

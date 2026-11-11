@@ -60,6 +60,8 @@ namespace VEF.Monsters
 
         public ColorInt colorOverride;
 
+        public ShaderTypeDef shaderOverride;
+
 
         public override IEnumerable<string> ConfigErrors()
         {
