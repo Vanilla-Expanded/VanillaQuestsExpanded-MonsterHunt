@@ -1,0 +1,127 @@
+﻿using RimWorld;
+using System.Collections.Generic;
+using System.Linq;
+using UnityEngine;
+using Verse;
+
+namespace VEF.Monsters
+{
+
+    public enum GraphicOutlineType
+    {
+        Outline,
+        Main
+    }
+
+    public class PawnRenderNode_MonsterGraphics : PawnRenderNode_AnimalPart
+    {
+        public new PawnRenderNodeProperties_MonsterGraphics Props => (PawnRenderNodeProperties_MonsterGraphics)props;
+
+        public string cachedTexPath;
+
+        public float cachedScale=0;
+
+        public Color cachedColor=Color.white;
+
+        public string BodyOutline(Pawn pawn)
+        {
+            if (cachedTexPath.NullOrEmpty())
+            {
+                CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();
+                cachedTexPath = comp.attributes.Where(x => x.category == Props.category).Select(x => Props.graphicType == GraphicOutlineType.Outline ? x.outlinePath : x.texturePath).FirstOrDefault();
+            }
+            if (cachedTexPath.NullOrEmpty())
+            {
+                cachedTexPath = "Things/Mote/Transparent";
+            }
+            return cachedTexPath;
+        }
+
+        public float BodyScale(Pawn pawn)
+        {
+            if (cachedScale==0)
+            {
+                CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();
+                if (Props.category == InternalDefOf.VQEMH_Head)
+                {
+                    cachedScale = comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Body).Select(x => x.headAttachmentScale).FirstOrDefault();
+                }
+                if (Props.category == InternalDefOf.VQEMH_Tail)
+                {
+                    cachedScale = comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Body).Select(x => x.tailAttachmentScale).FirstOrDefault();
+                }
+            }
+            if (cachedScale == 0)
+            {
+                cachedScale = 1;
+            }
+            return cachedScale;
+        }
+
+        public Color BodyColor(Pawn pawn)
+        {
+            if (cachedColor == Color.white)
+            {
+                CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();
+                cachedColor = comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Leather).Select(x => x.colorOverride).FirstOrDefault().ToColor;
+            }
+            if (cachedColor == Color.white)
+            {
+                cachedColor = new Color(1f,1f,0.98f,1f);
+            }
+            return cachedColor;
+        }
+
+        public PawnRenderNode_MonsterGraphics(Pawn pawn, PawnRenderNodeProperties props, PawnRenderTree tree)
+           : base(pawn, props, tree)
+        {
+        }
+
+        public override Graphic GraphicFor(Pawn pawn)
+        {
+
+            PawnKindLifeStage curKindLifeStage = pawn.ageTracker.CurKindLifeStage;
+            Graphic OGgraphic = pawn.ageTracker.CurKindLifeStage.bodyGraphicData.Graphic;
+
+            Graphic graphic = GraphicDatabase.Get<Graphic_Multi>(BodyOutline(pawn), OGgraphic.Shader, BodyScale(pawn)* OGgraphic.drawSize, BodyColor(pawn));
+            if ((pawn.Dead || (pawn.IsMutant && pawn.mutant.Def.useCorpseGraphics)) && curKindLifeStage.corpseGraphicData != null)
+            {
+                graphic = ((pawn.gender == Gender.Female && curKindLifeStage.femaleCorpseGraphicData != null) ? curKindLifeStage.femaleCorpseGraphicData.Graphic.GetColoredVersion(curKindLifeStage.femaleCorpseGraphicData.Graphic.Shader, graphic.Color, graphic.ColorTwo) : curKindLifeStage.corpseGraphicData.Graphic.GetColoredVersion(curKindLifeStage.corpseGraphicData.Graphic.Shader, graphic.Color, graphic.ColorTwo));
+            }
+            switch (pawn.Drawer.renderer.CurRotDrawMode)
+            {
+                case RotDrawMode.Fresh:
+                    if (ModsConfig.AnomalyActive && pawn.IsMutant && pawn.mutant.HasTurned)
+                    {
+                        return graphic.GetColoredVersion(ShaderDatabase.Cutout, MutantUtility.GetMutantSkinColor(pawn, graphic.Color), MutantUtility.GetMutantSkinColor(pawn, graphic.ColorTwo));
+                    }
+                    return graphic;
+                case RotDrawMode.Rotting:
+                    return graphic.GetColoredVersion(ShaderDatabase.Cutout, PawnRenderUtility.GetRottenColor(graphic.Color), PawnRenderUtility.GetRottenColor(graphic.ColorTwo));
+                case RotDrawMode.Dessicated:
+                    if (curKindLifeStage.dessicatedBodyGraphicData != null)
+                    {
+                        Graphic graphic2;
+                        if (pawn.RaceProps.FleshType != FleshTypeDefOf.Insectoid)
+                        {
+                            graphic2 = ((pawn.gender == Gender.Female && curKindLifeStage.femaleDessicatedBodyGraphicData != null) ? curKindLifeStage.femaleDessicatedBodyGraphicData.GraphicColoredFor(pawn) : curKindLifeStage.dessicatedBodyGraphicData.GraphicColoredFor(pawn));
+                        }
+                        else
+                        {
+                            Color dessicatedColorInsect = PawnRenderUtility.DessicatedColorInsect;
+                            graphic2 = ((pawn.gender == Gender.Female && curKindLifeStage.femaleDessicatedBodyGraphicData != null) ? curKindLifeStage.femaleDessicatedBodyGraphicData.Graphic.GetColoredVersion(ShaderDatabase.Cutout, dessicatedColorInsect, dessicatedColorInsect) : curKindLifeStage.dessicatedBodyGraphicData.Graphic.GetColoredVersion(ShaderDatabase.Cutout, dessicatedColorInsect, dessicatedColorInsect));
+                        }
+                        if (pawn.IsMutant)
+                        {
+                            graphic2.ShadowGraphic = graphic.ShadowGraphic;
+                        }
+
+                        return graphic2;
+                    }
+                    break;
+            }
+
+            return base.GraphicFor(pawn);
+        }
+    }
+}

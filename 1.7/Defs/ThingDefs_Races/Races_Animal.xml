@@ -20,7 +20,9 @@
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedAttributes>
 					<li>VQEMH_CanineBody</li>
-				
+					<li>VQEMH_BoarHead</li>
+					<li>VQEMH_CanineTail</li>
+					<li>VQEMH_Lightleathered</li>
 				</forcedAttributes>
 			</li>
 		</comps>
@@ -65,6 +67,7 @@
 			</li>
 		</tools>
 		<race>
+			<renderTree>VQEMH_MainRenderTree</renderTree>
 			<body>QuadrupedAnimalWithPaws</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>3</baseBodySize>
@@ -112,7 +115,7 @@
 		<lifeStages>
 			<li>
 				<bodyGraphicData>
-					<texPath>Things/Pawn/Animal/Thrumbo/Thrumbo</texPath>
+					<texPath>Things/Mote/Transparent</texPath>
 					<drawSize>2.5</drawSize>
 					<shadowData>
 						<volume>(0.4, 0.3, 0.3)</volume>
@@ -122,7 +125,7 @@
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Things/Pawn/Animal/Thrumbo/Thrumbo</texPath>
+					<texPath>Things/Mote/Transparent</texPath>
 					<drawSize>4.0</drawSize>
 					<shadowData>
 						<volume>(0.7, 0.6, 0.4)</volume>
@@ -132,7 +135,7 @@
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Things/Pawn/Animal/Thrumbo/Thrumbo</texPath>
+					<texPath>Things/Mote/Transparent</texPath>
 					<drawSize>4.8</drawSize>
 					<shadowData>
 						<volume>(1, 0.8, 0.5)</volume>

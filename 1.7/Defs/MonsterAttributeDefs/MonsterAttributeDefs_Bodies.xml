@@ -4,6 +4,7 @@
 		<defName>VQEMH_CanineBody</defName>
 		<label>canine body</label>
 		<description>A sturdy, four-legged canine frame designed for swift movement, predatory endurance, and agility.</description>
+		<category>VQEMH_Body</category>
 		<iconPath>UI/Attributes/Body/Attribute_Body_Canine</iconPath>
 		<powerLevel>0</powerLevel>
 		<commonality>5</commonality>
@@ -13,6 +14,39 @@
 			<li>Legged</li>
 			<li>TailSocket</li>
 		</attributeTags>
-		
+		<texturePath>Things/BodyParts/Bodies/BeastBody_Canine</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_Canine_Outline</outlinePath>
+		<headAttachmentPoints>
+			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+			<dataNorth>
+				<offset>(0, 0, 1)</offset>
+			</dataNorth>
+			<dataSouth>
+				<offset>(0, 0, -1)</offset>
+			</dataSouth>
+			<dataEast>
+				<offset>(0.95, 0, 0.65)</offset>
+			</dataEast>
+			<dataWest>
+				<offset>(-0.95, 0, 0.65)</offset>
+			</dataWest>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.65</headAttachmentScale>
+		<tailAttachmentPoints>
+			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+			<dataNorth>
+				<offset>(0, 0, -1)</offset>
+			</dataNorth>
+			<dataSouth>
+				<offset>(0, 0, 1)</offset>
+			</dataSouth>
+			<dataEast>
+				<offset>(-1.6, 0, -0.35)</offset>
+			</dataEast>
+			<dataWest>
+				<offset>(1.6, 0, -0.35)</offset>
+			</dataWest>
+		</tailAttachmentPoints>
+		<tailAttachmentScale>0.75</tailAttachmentScale>
 	</VEF.Monsters.MonsterAttributeDef>
 </Defs>

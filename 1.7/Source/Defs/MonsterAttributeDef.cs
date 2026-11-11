@@ -22,6 +22,8 @@ namespace VEF.Monsters
 
         public int powerLevel;
 
+        public MonsterAttributeCategoryDef category;
+
         public float commonality;
 
         public int uiOrder;
@@ -39,14 +41,25 @@ namespace VEF.Monsters
         public HediffDef hediffToAdd = null;
 
         public AbilityDef abilityToAdd = null;
-
-        public DrawData drawData;
-    
+  
         public string extraDescriptions = "";
 
         public string DescriptionFull => cachedDescription ?? (cachedDescription = GetDescriptionFull());
 
-       
+        public string texturePath;
+
+        public string outlinePath;
+
+        public DrawData headAttachmentPoints;
+
+        public float headAttachmentScale;
+
+        public DrawData tailAttachmentPoints;
+
+        public float tailAttachmentScale;
+
+        public ColorInt colorOverride;
+
 
         public override IEnumerable<string> ConfigErrors()
         {

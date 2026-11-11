@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_CanineHead</defName>
+		<label>canine head</label>
+		<description>A fierce, lupine head defined by sharp, angular features, piercing predatory eyes, and a snarling maw of a monstrous wolf.</description>
+		<category>VQEMH_Head</category>
+		<iconPath>UI/Attributes/Head/Attribute_Head_Canine</iconPath>
+		<powerLevel>0</powerLevel>
+		<commonality>5</commonality>
+		<uiOrder>1</uiOrder>
+		<attributeTags>
+			<li>Furry</li>			
+		</attributeTags>
+		<texturePath>Things/BodyParts/Heads/BeastHead_Canine</texturePath>
+		<outlinePath>Things/BodyParts/Heads/BeastHead_Canine_Outline</outlinePath>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_BoarHead</defName>
+		<label>boar head</label>
+		<description>A broad, bristly boar head with a reinforced snout, furious eyes, and giant upward-curving tusks built for tearing into anything in its path.</description>
+		<category>VQEMH_Head</category>
+		<iconPath>UI/Attributes/Head/Attribute_Head_Boar</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>5</commonality>
+		<uiOrder>1</uiOrder>
+		<attributeTags>
+			<li>Furry</li>			
+		</attributeTags>
+		<texturePath>Things/BodyParts/Heads/BeastHead_Boar</texturePath>
+		<outlinePath>Things/BodyParts/Heads/BeastHead_Boar_Outline</outlinePath>
+	</VEF.Monsters.MonsterAttributeDef>
+</Defs>

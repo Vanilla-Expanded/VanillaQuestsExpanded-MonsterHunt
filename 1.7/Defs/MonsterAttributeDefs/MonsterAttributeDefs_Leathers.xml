@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Lightleathered</defName>
+		<label>lightleathered</label>
+		<description>Lightweight, thin leather. Not as protective as thicker leathers.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Leather_Lightleather</iconPath>
+		<powerLevel>0</powerLevel>
+		<commonality>5</commonality>
+		<uiOrder>3</uiOrder>		
+		<colorOverride>(140, 85, 36)</colorOverride>
+	</VEF.Monsters.MonsterAttributeDef>
+</Defs>
