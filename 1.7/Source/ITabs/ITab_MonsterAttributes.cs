@@ -31,7 +31,7 @@ namespace VEF.Monsters
 
         protected override void FillTab()
         {
-            DraAttributesInfo(new Rect(0f, 20f, size.x, size.y - 20f), Find.Selector.SingleSelectedThing, 550f, ref size, ref scrollPosition);
+            DrawAttributesInfo(new Rect(0f, 20f, size.x, size.y - 20f), Find.Selector.SingleSelectedThing, 550f, ref size, ref scrollPosition);
         }
 
         private static Thing ThingForAttributes(Thing thing)
@@ -64,7 +64,7 @@ namespace VEF.Monsters
             return false;
         }
 
-        public static void DraAttributesInfo(Rect rect, Thing target, float initialHeight, ref Vector2 size, ref Vector2 scrollPosition)
+        public static void DrawAttributesInfo(Rect rect, Thing target, float initialHeight, ref Vector2 size, ref Vector2 scrollPosition)
         {
             Thing sourcePawn = ThingForAttributes(target);
             if (sourcePawn?.TryGetComp<CompMonsterWithAttributes>() is not CompMonsterWithAttributes comp)

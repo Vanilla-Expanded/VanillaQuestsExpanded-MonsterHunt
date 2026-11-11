@@ -26,8 +26,8 @@ namespace VEF.Monsters
                 if (!Props.forcedAttributes.NullOrEmpty())
                 {
                     foreach (MonsterAttributeDef attribute in Props.forcedAttributes) {
-                        if (!attributes.Contains(attribute)) { 
-                            attributes.Add(attribute);
+                        if (!attributes.Contains(attribute)) {
+                            MonsterAttributeUtility.AddAttribute(this,attribute);
                         }
                     
                     }

@@ -10,5 +10,6 @@
 		<commonality>5</commonality>
 		<uiOrder>3</uiOrder>		
 		<colorOverride>(140, 85, 36)</colorOverride>
+		<leatherOverride>Leather_Light</leatherOverride>
 	</VEF.Monsters.MonsterAttributeDef>
 </Defs>

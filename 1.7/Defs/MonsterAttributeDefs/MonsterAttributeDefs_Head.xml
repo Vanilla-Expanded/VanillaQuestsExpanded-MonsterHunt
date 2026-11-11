@@ -14,6 +14,15 @@
 		</attributeTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Canine</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Canine_Outline</outlinePath>
+		<statFactors>
+			<MoveSpeed>1.1</MoveSpeed>
+			<VQEMH_HungerRateFactor>1.2</VQEMH_HungerRateFactor>
+		</statFactors>
+		<statOffsets>
+			<MeleeHitChance>0.05</MeleeHitChance>
+			<PainShockThreshold>0.1</PainShockThreshold>
+		</statOffsets>
+		<hediffToAdd>VQEMH_CanineHead</hediffToAdd>
 	</VEF.Monsters.MonsterAttributeDef>
 	<VEF.Monsters.MonsterAttributeDef>
 		<defName>VQEMH_BoarHead</defName>

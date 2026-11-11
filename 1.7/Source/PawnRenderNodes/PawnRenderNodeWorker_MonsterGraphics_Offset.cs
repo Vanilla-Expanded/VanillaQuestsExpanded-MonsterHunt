@@ -27,22 +27,21 @@ namespace VEF.Monsters
             if (((PawnRenderNode_MonsterGraphics)node).Props.category == InternalDefOf.VQEMH_Head)
             {
                 vector = GetAttribute(parms).headAttachmentPoints.OffsetForRot(parms.facing);
-                if (GetAttribute(parms).headAttachmentPoints.scaleOffsetByBodySize && parms.pawn.story != null)
+                if (GetAttribute(parms).headAttachmentPoints.scaleOffsetByBodySize)
                 {
-                    Vector2 bodyGraphicScale = parms.pawn.story.bodyType.bodyGraphicScale;
-                    float num = (bodyGraphicScale.x + bodyGraphicScale.y) / 2f;
-                    vector *= num;
+                   
+                    vector *= parms.pawn.ageTracker.CurKindLifeStage.bodyGraphicData.drawSize.magnitude/ parms.pawn.kindDef.lifeStages.Last().bodyGraphicData.drawSize.magnitude;
+                    return vector;
                 }
 
             }
             if (((PawnRenderNode_MonsterGraphics)node).Props.category == InternalDefOf.VQEMH_Tail)
             {
                 vector = GetAttribute(parms).tailAttachmentPoints.OffsetForRot(parms.facing);
-                if (GetAttribute(parms).tailAttachmentPoints.scaleOffsetByBodySize && parms.pawn.story != null)
+                if (GetAttribute(parms).tailAttachmentPoints.scaleOffsetByBodySize)
                 {
-                    Vector2 bodyGraphicScale = parms.pawn.story.bodyType.bodyGraphicScale;
-                    float num = (bodyGraphicScale.x + bodyGraphicScale.y) / 2f;
-                    vector *= num;
+                    vector *= parms.pawn.ageTracker.CurKindLifeStage.bodyGraphicData.drawSize.magnitude / parms.pawn.kindDef.lifeStages.Last().bodyGraphicData.drawSize.magnitude;
+                    return vector;
                 }
 
             }

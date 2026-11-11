@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<StatDef>
+		<defName>VQEMH_HungerRateFactor</defName>
+		<label>hunger rate factor</label>
+		<description>A multiplier on the hunger rate of this monster.</description>
+		<category>Animals</category>
+		<defaultBaseValue>1</defaultBaseValue>
+		<hideAtValue>1</hideAtValue>
+		<toStringStyle>PercentZero</toStringStyle>
+		<displayPriorityInCategory>520</displayPriorityInCategory>
+	</StatDef>
+
+</Defs>

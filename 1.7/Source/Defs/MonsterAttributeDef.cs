@@ -62,6 +62,8 @@ namespace VEF.Monsters
 
         public ShaderTypeDef shaderOverride;
 
+        public ThingDef leatherOverride;
+
 
         public override IEnumerable<string> ConfigErrors()
         {
@@ -119,6 +121,11 @@ namespace VEF.Monsters
             sb.AppendLineTagged("VQEMH_PowerLevel".Translate().Colorize(Color.red) + ": " + powerLevel.ToStringWithSign());
             sb.AppendLine();
 
+            if (leatherOverride != null)
+            {
+                sb.AppendLineTagged("VQEMH_LeatherType".Translate().Colorize(Color.red) + ": " + leatherOverride.LabelCap);
+                sb.AppendLine();
+            }
 
             bool effectsTitleWritten = false;
             if (!statFactors.NullOrEmpty())

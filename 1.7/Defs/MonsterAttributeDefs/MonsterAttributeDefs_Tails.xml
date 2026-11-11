@@ -15,5 +15,9 @@
 		</attributeTags>
 		<texturePath>Things/BodyParts/Tails/BeastTail_Canine</texturePath>
 		<outlinePath>Things/BodyParts/Tails/BeastTail_Canine_Outline</outlinePath>
+		<statOffsets>
+			<MoveSpeed>0.5</MoveSpeed>
+			
+		</statOffsets>
 	</VEF.Monsters.MonsterAttributeDef>
 </Defs>
