@@ -8,8 +8,13 @@
 		<iconPath>UI/Attributes/Leather/Attribute_Leather_Lightleather</iconPath>
 		<powerLevel>0</powerLevel>
 		<commonality>5</commonality>
-		<uiOrder>3</uiOrder>		
+		<uiOrder>3</uiOrder>
 		<colorOverride>(140, 85, 36)</colorOverride>
 		<leatherOverride>Leather_Light</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.54</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.14</ArmorRating_Blunt>
+			<ArmorRating_Heat>1.5</ArmorRating_Heat>
+		</statOffsets>
 	</VEF.Monsters.MonsterAttributeDef>
 </Defs>

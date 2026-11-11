@@ -48,5 +48,40 @@
 			</dataWest>
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.75</tailAttachmentScale>
+		<symbolPacks>
+		<adjectives>
+			<li><symbol>furious</symbol></li>
+			<li><symbol>predatory</symbol></li>
+			<li><symbol>lupine</symbol></li>
+			<li><symbol>snarling</symbol></li>
+			<li><symbol>feral</symbol></li>
+			<li><symbol>ravenous</symbol></li>
+			<li><symbol>bloodthirsty</symbol></li>
+			<li><symbol>untamed</symbol></li>
+			<li><symbol>prowling</symbol></li>
+			<li><symbol>menacing</symbol></li>
+			<li><symbol>vicious</symbol></li>
+		  </adjectives>
+		  <traits>
+			<li><symbol>huge paws</symbol></li>
+			<li><symbol>razor-sharp claws</symbol></li>
+			<li><symbol>muscular build</symbol></li>
+			<li><symbol>agile bounds</symbol></li>
+		  </traits>
+			<prefixSymbols>
+			<li><symbol>Wolf</symbol></li>
+			<li><symbol>Warg</symbol></li>
+			<li><symbol>Hound</symbol></li>
+			<li><symbol>Pack</symbol></li>
+			<li><symbol>Howl</symbol></li>     
+		  </prefixSymbols>
+		  <suffixSymbols>
+			<li><symbol>wolf</symbol></li>
+			<li><symbol>warg</symbol></li>
+			<li><symbol>hound</symbol></li>
+			<li><symbol>howler</symbol></li>
+			 <li><symbol>stalker</symbol></li>
+		  </suffixSymbols>		
+		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
 </Defs>

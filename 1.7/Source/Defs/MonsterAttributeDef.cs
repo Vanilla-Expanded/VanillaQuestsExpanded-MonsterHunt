@@ -64,6 +64,8 @@ namespace VEF.Monsters
 
         public ThingDef leatherOverride;
 
+        public AttributeSymbolPack symbolPacks;
+
 
         public override IEnumerable<string> ConfigErrors()
         {
