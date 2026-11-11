@@ -123,7 +123,7 @@ namespace VEF.Monsters
 
             if (leatherOverride != null)
             {
-                sb.AppendLineTagged("VQEMH_LeatherType".Translate().Colorize(Color.red) + ": " + leatherOverride.LabelCap);
+                sb.AppendLineTagged("VQEMH_LeatherType".Translate().Colorize(ColoredText.TipSectionTitleColor) + ": " + leatherOverride.LabelCap);
                 sb.AppendLine();
             }
 

@@ -1,19 +1,20 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using Verse;
+﻿using Verse;
 using HarmonyLib;
 using System.Reflection;
+
 namespace VEF.Monsters
 {
-    [StaticConstructorOnStartup]
-    public class Main
+
+    public class MonsterHunt_Mod : Mod
     {
-        static Main()
+
+        public MonsterHunt_Mod(ModContentPack content) : base(content)
         {
             var harmony = new Harmony("com.VQEMonsterHunt");
             harmony.PatchAll(Assembly.GetExecutingAssembly());
         }
+
+
     }
+
 }
