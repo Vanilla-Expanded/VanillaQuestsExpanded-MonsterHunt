@@ -358,4 +358,245 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_StagHead</defName>
+		<label>stag head</label>
+		<description>A proud stag head crowned with huge branching antlers, combining watchful senses with a sweeping rack of sharp points for goring and battering foes.</description>
+		<category>VQEMH_Head</category>
+		<iconPath>UI/Attributes/Head/Attribute_Head_Stag</iconPath>
+		<powerLevel>1</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>1</uiOrder>
+		<attributeTags>
+			<li>Furry</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Heads/BeastHead_Stag</texturePath>
+		<outlinePath>Things/BodyParts/Heads/BeastHead_Stag_Outline</outlinePath>
+		<shaderOverride>CutoutComplex</shaderOverride>
+		<statFactors>
+			<MoveSpeed>1.1</MoveSpeed>
+			<MeleeCooldownFactor>0.95</MeleeCooldownFactor>
+			<VQEMH_HungerRateFactor>1.1</VQEMH_HungerRateFactor>
+		</statFactors>
+		<statOffsets>
+			<ArmorRating_Blunt>-0.05</ArmorRating_Blunt>
+		</statOffsets>
+		<hediffToAdd>VQEMH_StagHead</hediffToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>antlered</li>
+				<li>regal</li>
+				<li>watchful</li>
+				<li>crowned</li>
+				<li>proud</li>
+				<li>imposing</li>
+				<li>wild-eyed</li>
+				<li>vigilant</li>
+				<li>majestic</li>
+				<li>branching</li>
+				<li>defiant</li>
+			</adjectives>
+			<traits>
+				<li>huge branching antlers</li>
+				<li>pointed antler tines</li>
+				<li>large alert ears</li>
+				<li>long angular muzzle</li>
+			</traits>
+			<prefixSymbols>
+				<li>stag</li>
+				<li>antler</li>
+				<li>crown</li>
+				<li>hart</li>
+				<li>rack</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>stag</li>
+				<li>hart</li>
+				<li>antler</li>
+				<li>crown</li>
+				<li>gorer</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_TyrantHead</defName>
+		<label>tyrant head</label>
+		<description>An immense predatory head with bone-crushing jaws, dagger-like teeth, and massive horns, combining the killing bite of a tyrant with a brutal goring attack.</description>
+		<category>VQEMH_Head</category>
+		<iconPath>UI/Attributes/Head/Attribute_Head_Tyrant</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>1</commonality>
+		<uiOrder>1</uiOrder>
+		<attributeTags>
+			<li>Scaly</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Heads/BeastHead_Tyrant</texturePath>
+		<outlinePath>Things/BodyParts/Heads/BeastHead_Tyrant_Outline</outlinePath>
+		<shaderOverride>CutoutComplex</shaderOverride>
+		<statFactors>
+			<MoveSpeed>0.9</MoveSpeed>
+			<MeleeDamageFactor>1.2</MeleeDamageFactor>
+			<VQEMH_HungerRateFactor>1.4</VQEMH_HungerRateFactor>
+		</statFactors>
+		<statOffsets>
+			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+		</statOffsets>
+		<hediffToAdd>VQEMH_TyrantHead</hediffToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>tyrannical</li>
+				<li>horned</li>
+				<li>monstrous</li>
+				<li>ravenous</li>
+				<li>bone-crushing</li>
+				<li>domineering</li>
+				<li>terrible</li>
+				<li>brutal</li>
+				<li>colossal</li>
+				<li>savage</li>
+				<li>imperious</li>
+			</adjectives>
+			<traits>
+				<li>bone-crushing jaws</li>
+				<li>massive horns</li>
+				<li>dagger-like teeth</li>
+				<li>broad reinforced skull</li>
+			</traits>
+			<prefixSymbols>
+				<li>tyrant</li>
+				<li>dread</li>
+				<li>doom</li>
+				<li>maw</li>
+				<li>horn</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>tyrant</li>
+				<li>maw</li>
+				<li>devourer</li>
+				<li>crusher</li>
+				<li>gorer</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_ReptilianChargerHead</defName>
+		<label>reptilian charger head</label>
+		<description>A heavy dinosaur-like head with armoured scales, serrated teeth, and a large charging horn projecting from its reinforced snout.</description>
+		<category>VQEMH_Head</category>
+		<iconPath>UI/Attributes/Head/Attribute_Head_ReptilianCharger</iconPath>
+		<powerLevel>5</powerLevel>
+		<commonality>2</commonality>
+		<uiOrder>1</uiOrder>
+		<attributeTags>
+			<li>Scaly</li>
+			<li>Charging</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Heads/BeastHead_ReptilianCharger</texturePath>
+		<outlinePath>Things/BodyParts/Heads/BeastHead_ReptilianCharger_Outline</outlinePath>
+		<shaderOverride>CutoutComplex</shaderOverride>
+		<statFactors>
+			<MoveSpeed>1.1</MoveSpeed>
+			<MeleeCooldownFactor>1.1</MeleeCooldownFactor>
+			<VQEMH_HungerRateFactor>1.3</VQEMH_HungerRateFactor>
+		</statFactors>
+		<statOffsets>
+			<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+		</statOffsets>
+		<hediffToAdd>VQEMH_ReptilianChargerHead</hediffToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>horned</li>
+				<li>reptilian</li>
+				<li>armoured</li>
+				<li>charging</li>
+				<li>saurian</li>
+				<li>thick-skulled</li>
+				<li>primeval</li>
+				<li>relentless</li>
+				<li>battering</li>
+				<li>headstrong</li>
+				<li>formidable</li>
+			</adjectives>
+			<traits>
+				<li>large charging horn</li>
+				<li>reinforced scaled snout</li>
+				<li>serrated teeth</li>
+				<li>armoured brow plates</li>
+			</traits>
+			<prefixSymbols>
+				<li>drake</li>
+				<li>horn</li>
+				<li>saur</li>
+				<li>ram</li>
+				<li>crag</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>drake</li>
+				<li>charger</li>
+				<li>horn</li>
+				<li>gorer</li>
+				<li>ram</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_SerpentineHead</defName>
+		<label>serpentine head</label>
+		<description>A sleek snake-like head with overlapping scales, unblinking eyes, and long venomous fangs, built for sudden strikes and a lingering toxic bite.</description>
+		<category>VQEMH_Head</category>
+		<iconPath>UI/Attributes/Head/Attribute_Head_Serpentine</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>1</uiOrder>
+		<attributeTags>
+			<li>Scaly</li>
+			<li>Venom</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Heads/BeastHead_Serpentine</texturePath>
+		<outlinePath>Things/BodyParts/Heads/BeastHead_Serpentine_Outline</outlinePath>
+		<statFactors>
+			<MeleeCooldownFactor>0.85</MeleeCooldownFactor>
+			<VQEMH_HungerRateFactor>1.1</VQEMH_HungerRateFactor>
+		</statFactors>
+		<statOffsets>
+			<ToxicResistance>0.25</ToxicResistance>
+			<ArmorRating_Blunt>-0.1</ArmorRating_Blunt>
+		</statOffsets>
+		<hediffToAdd>VQEMH_SerpentineHead</hediffToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>serpentine</li>
+				<li>venomous</li>
+				<li>fanged</li>
+				<li>sinuous</li>
+				<li>cold-eyed</li>
+				<li>hissing</li>
+				<li>unblinking</li>
+				<li>predatory</li>
+				<li>scaled</li>
+				<li>sinister</li>
+				<li>viperous</li>
+			</adjectives>
+			<traits>
+				<li>long venomous fangs</li>
+				<li>overlapping facial scales</li>
+				<li>unblinking eyes</li>
+				<li>forked tongue</li>
+			</traits>
+			<prefixSymbols>
+				<li>viper</li>
+				<li>fang</li>
+				<li>adder</li>
+				<li>venom</li>
+				<li>hiss</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>viper</li>
+				<li>fang</li>
+				<li>adder</li>
+				<li>cobra</li>
+				<li>serpent</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
 </Defs>

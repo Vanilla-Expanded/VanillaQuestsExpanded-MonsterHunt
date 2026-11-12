@@ -283,7 +283,6 @@
 						<cooldownTime>2.4</cooldownTime>
 						<armorPenetration>0.48</armorPenetration>
 						<chanceFactor>0.9</chanceFactor>
-						
 					</li>
 					<li>
 						<label>head</label>
@@ -293,6 +292,222 @@
 						<power>16</power>
 						<armorPenetration>0.24</armorPenetration>
 						<cooldownTime>2.2</cooldownTime>
+						<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+						<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+						<chanceFactor>0.2</chanceFactor>
+					</li>
+				</tools>
+			</li>
+		</comps>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_StagHead</defName>
+		<label>stag head</label>
+		<description>A proud stag head crowned with huge branching antlers, combining watchful senses with a sweeping rack of sharp points for goring and battering foes.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<minSeverity>0</minSeverity>
+				<hungerRateFactor>1.2</hungerRateFactor>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_VerbGiver">
+				<tools>
+					<li>
+						<label>antlers</label>
+						<capacities>
+							<li>Stab</li>
+						</capacities>
+						<power>28</power>
+						<cooldownTime>2.2</cooldownTime>
+						<armorPenetration>0.42</armorPenetration>
+						<chanceFactor>0.9</chanceFactor>
+					</li>
+					<li>
+						<label>antler sweep</label>
+						<capacities>
+							<li>Blunt</li>
+						</capacities>
+						<power>22</power>
+						<armorPenetration>0.33</armorPenetration>
+						<cooldownTime>2.4</cooldownTime>
+						<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+						<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+						<chanceFactor>0.5</chanceFactor>
+					</li>
+				</tools>
+			</li>
+		</comps>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_TyrantHead</defName>
+		<label>tyrant head</label>
+		<description>An immense predatory head with bone-crushing jaws, dagger-like teeth, and massive horns, combining the killing bite of a tyrant with a brutal goring attack.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<minSeverity>0</minSeverity>
+				<hungerRateFactor>1.4</hungerRateFactor>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_VerbGiver">
+				<tools>
+					<li>
+						<label>jaws</label>
+						<capacities>
+							<li>Bite</li>
+						</capacities>
+						<power>40</power>
+						<cooldownTime>2.8</cooldownTime>
+						<armorPenetration>0.6</armorPenetration>
+						<chanceFactor>1</chanceFactor>
+					</li>
+					<li>
+						<label>horns</label>
+						<capacities>
+							<li>Stab</li>
+						</capacities>
+						<power>34</power>
+						<cooldownTime>2.6</cooldownTime>
+						<armorPenetration>0.65</armorPenetration>
+						<chanceFactor>0.7</chanceFactor>
+					</li>
+					<li>
+						<label>head</label>
+						<capacities>
+							<li>Blunt</li>
+						</capacities>
+						<power>18</power>
+						<armorPenetration>0.27</armorPenetration>
+						<cooldownTime>2.4</cooldownTime>
+						<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+						<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+						<chanceFactor>0.2</chanceFactor>
+					</li>
+				</tools>
+			</li>
+		</comps>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_ReptilianChargerHead</defName>
+		<label>reptilian charger head</label>
+		<description>A heavy dinosaur-like head with armoured scales, serrated teeth, and a large charging horn projecting from its reinforced snout.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<minSeverity>0</minSeverity>
+				<hungerRateFactor>1.3</hungerRateFactor>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_VerbGiver">
+				<tools>
+					<li>
+						<label>horn</label>
+						<capacities>
+							<li>Stab</li>
+						</capacities>
+						<power>34</power>
+						<cooldownTime>2.6</cooldownTime>
+						<armorPenetration>0.6</armorPenetration>
+						<chanceFactor>1</chanceFactor>
+						<surpriseAttack>
+							<extraMeleeDamages>
+								<li>
+									<def>Stun</def>
+									<amount>14</amount>
+								</li>
+							</extraMeleeDamages>
+						</surpriseAttack>
+					</li>
+					<li>
+						<label>teeth</label>
+						<capacities>
+							<li>Bite</li>
+						</capacities>
+						<power>26</power>
+						<cooldownTime>2.4</cooldownTime>
+						<armorPenetration>0.39</armorPenetration>
+						<chanceFactor>0.6</chanceFactor>
+					</li>
+					<li>
+						<label>head</label>
+						<capacities>
+							<li>Blunt</li>
+						</capacities>
+						<power>18</power>
+						<armorPenetration>0.27</armorPenetration>
+						<cooldownTime>2.2</cooldownTime>
+						<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+						<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+						<chanceFactor>0.2</chanceFactor>
+					</li>
+				</tools>
+			</li>
+		</comps>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_SerpentineHead</defName>
+		<label>serpentine head</label>
+		<description>A sleek snake-like head with overlapping scales, unblinking eyes, and long venomous fangs, built for sudden strikes and a lingering toxic bite.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<minSeverity>0</minSeverity>
+				<hungerRateFactor>1.1</hungerRateFactor>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_VerbGiver">
+				<tools>
+					<li>
+						<label>venom fangs</label>
+						<capacities>
+							<li>ToxicBite</li>
+						</capacities>
+						<power>18</power>
+						<cooldownTime>1.9</cooldownTime>
+						<armorPenetration>0.27</armorPenetration>
+						<chanceFactor>0.9</chanceFactor>
+						<surpriseAttack>
+							<extraMeleeDamages>
+								<li>
+									<def>Stun</def>
+									<amount>14</amount>
+								</li>
+							</extraMeleeDamages>
+						</surpriseAttack>
+					</li>
+					<li>
+						<label>head</label>
+						<capacities>
+							<li>Blunt</li>
+						</capacities>
+						<power>8</power>
+						<armorPenetration>0.12</armorPenetration>
+						<cooldownTime>2</cooldownTime>
 						<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
 						<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
 						<chanceFactor>0.2</chanceFactor>
