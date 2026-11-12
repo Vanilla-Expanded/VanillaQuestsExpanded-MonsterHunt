@@ -19,32 +19,32 @@
 		<headAttachmentPoints>
 			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
 			<dataNorth>
-				<offset>(0, 0, 1)</offset>
+				<offset>(0, 0, 0.625)</offset>
 			</dataNorth>
 			<dataSouth>
-				<offset>(0, 0, -1)</offset>
+				<offset>(0, 0, -0.625)</offset>
 			</dataSouth>
 			<dataEast>
-				<offset>(1.15, 0, 0.65)</offset>
+				<offset>(0.71875, 0, 0.40625)</offset>
 			</dataEast>
 			<dataWest>
-				<offset>(-1.15, 0, 0.65)</offset>
+				<offset>(-0.71875, 0, 0.40625)</offset>
 			</dataWest>
 		</headAttachmentPoints>
 		<headAttachmentScale>0.65</headAttachmentScale>
 		<tailAttachmentPoints>
 			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
 			<dataNorth>
-				<offset>(0, 0, -1)</offset>
+				<offset>(0, 0, -0.625)</offset>
 			</dataNorth>
 			<dataSouth>
-				<offset>(0, 0, 1)</offset>
+				<offset>(0, 0, 0.625)</offset>
 			</dataSouth>
 			<dataEast>
-				<offset>(-1.6, 0, -0.35)</offset>
+				<offset>(-1, 0, -0.21875)</offset>
 			</dataEast>
 			<dataWest>
-				<offset>(1.6, 0, -0.35)</offset>
+				<offset>(1, 0, -0.21875)</offset>
 			</dataWest>
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.75</tailAttachmentScale>
@@ -106,13 +106,13 @@
 				<offset>(0, 0, 1)</offset>
 			</dataNorth>
 			<dataSouth>
-				<offset>(0, 0, -1)</offset>
+				<offset>(0, 0, -0.8)</offset>
 			</dataSouth>
 			<dataEast>
-				<offset>(1.15, 0, 0.65)</offset>
+				<offset>(1, 0, 0.65)</offset>
 			</dataEast>
 			<dataWest>
-				<offset>(-1.15, 0, 0.65)</offset>
+				<offset>(-1, 0, 0.65)</offset>
 			</dataWest>
 		</headAttachmentPoints>
 		<headAttachmentScale>0.65</headAttachmentScale>
@@ -125,10 +125,10 @@
 				<offset>(0, 0, 1)</offset>
 			</dataSouth>
 			<dataEast>
-				<offset>(-1.6, 0, -0.35)</offset>
+				<offset>(-1.2, 0, -0.35)</offset>
 			</dataEast>
 			<dataWest>
-				<offset>(1.6, 0, -0.35)</offset>
+				<offset>(1.2, 0, -0.35)</offset>
 			</dataWest>
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.75</tailAttachmentScale>
@@ -165,6 +165,89 @@
 				<li>brute</li>
 				<li>grizzly</li>
 				<li>crusher</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_SerpentineBody</defName>
+		<label>serpentine body</label>
+		<description>An enormous, limbless serpentine frame designed for sinuous pursuit, crushing muscular strength, and devastating lashes of its coiled body.</description>
+		<category>VQEMH_Body</category>
+		<iconPath>UI/Attributes/Body/Attribute_Body_Serpentine</iconPath>
+		<powerLevel>4</powerLevel>
+		<commonality>2</commonality>
+		<uiOrder>0</uiOrder>
+		<attributeTags>
+			<li>Scaly</li>
+			<li>Limbless</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_Serpentine</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_Serpentine_Outline</outlinePath>
+		<headAttachmentPoints>
+			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+			<dataNorth>
+				<offset>(0, 0, 1)</offset>
+			</dataNorth>
+			<dataSouth>
+				<offset>(0, 0, -1)</offset>
+			</dataSouth>
+			<dataEast>
+				<offset>(1.25, 0, 0.85)</offset>
+			</dataEast>
+			<dataWest>
+				<offset>(-1.25, 0, 0.85)</offset>
+			</dataWest>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.65</headAttachmentScale>
+		<tailAttachmentPoints>
+			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+			<dataNorth>
+				<offset>(0, 0, -1)</offset>
+			</dataNorth>
+			<dataSouth>
+				<offset>(0, 0, 1)</offset>
+			</dataSouth>
+			<dataEast>
+				<offset>(-1.6, 0, -0.35)</offset>
+			</dataEast>
+			<dataWest>
+				<offset>(1.6, 0, -0.35)</offset>
+			</dataWest>
+		</tailAttachmentPoints>
+		<tailAttachmentScale>0.75</tailAttachmentScale>
+		<symbolPacks>
+			<adjectives>
+				<li>serpentine</li>
+				<li>coiling</li>
+				<li>sinuous</li>
+				<li>slithering</li>
+				<li>scaled</li>
+				<li>immense</li>
+				<li>constricting</li>
+				<li>undulating</li>
+				<li>relentless</li>
+				<li>primeval</li>
+				<li>writhing</li>
+			</adjectives>
+			<traits>
+				<li>thick muscular coils</li>
+				<li>overlapping scales</li>
+				<li>limbless body</li>
+				<li>long tapering rear</li>
+			</traits>
+			<prefixSymbols>
+				<li>Coil</li>
+				<li>Serpent</li>
+				<li>Wyrm</li>
+				<li>Python</li>
+				<li>Slither</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>serpent</li>
+				<li>wyrm</li>
+				<li>python</li>
+				<li>constrictor</li>
+				<li>boa</li>
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>

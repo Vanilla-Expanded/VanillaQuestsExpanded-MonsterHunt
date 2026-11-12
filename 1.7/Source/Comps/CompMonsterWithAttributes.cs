@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Linq;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -9,45 +10,61 @@ namespace VEF.Monsters
 {
     public class CompMonsterWithAttributes : ThingComp
     {
-       
+
         public List<MonsterAttributeDef> attributes = new List<MonsterAttributeDef>();
-    
+
 
         public CompProperties_MonsterWithAttributes Props => (CompProperties_MonsterWithAttributes)props;
 
-      
+
 
         public override void PostSpawnSetup(bool respawningAfterLoad)
         {
             base.PostSpawnSetup(respawningAfterLoad);
-
+           
             if (!respawningAfterLoad)
             {
-                if (!Props.forcedAttributes.NullOrEmpty())
+                if (Props.forcedBodyAttribute != null)
                 {
-                    foreach (MonsterAttributeDef attribute in Props.forcedAttributes) {
-                        if (!attributes.Contains(attribute)) {
-                            MonsterAttributeUtility.AddAttribute(this,attribute);
+                    MonsterAttributeUtility.AddAttribute(this, Props.forcedBodyAttribute);
+                }
+                if (!Props.extraForcedAttributes.NullOrEmpty())
+                {
+                    foreach (MonsterAttributeDef attribute in Props.extraForcedAttributes)
+                    {
+                        if (!attributes.Contains(attribute))
+                        {
+                            MonsterAttributeUtility.AddAttribute(this, attribute);
                         }
-                    
                     }
                 }
-            }
+                if (attributes.Where(x => x.category == InternalDefOf.VQEMH_Body).ToList().Count < 1)
+                {
+                    MonsterAttributeUtility.AddRandomAttribute(this, InternalDefOf.VQEMH_Body);
+                }
+                if (attributes.Where(x=>x.category== InternalDefOf.VQEMH_Head).ToList().Count < 1)
+                {
+                    MonsterAttributeUtility.AddRandomAttribute(this, InternalDefOf.VQEMH_Head);
+                }
+                if (attributes.Where(x => x.category == InternalDefOf.VQEMH_Leather).ToList().Count < 1)
+                {
+                    MonsterAttributeUtility.AddRandomAttribute(this, InternalDefOf.VQEMH_Leather);
 
+                }
+            }
         }
 
-      
         public override void PostExposeData()
         {
             base.PostExposeData();
-          
+
             Scribe_Collections.Look(ref attributes, "attributes", LookMode.Def);
-          
+
         }
 
-       
 
-     
+
+
 
 
     }

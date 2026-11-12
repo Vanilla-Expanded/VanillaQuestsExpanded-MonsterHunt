@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 	<ThingDef ParentName="AnimalThingBase">
-		<defName>VQEMH_CanineBody</defName>
-		<label>monster</label>
+		<defName>VQEMH_CanineMonster</defName>
+		<label>canine monster</label>
 		<description>This will generate dynamically.</description>
 		<statBases>
 			<MoveSpeed>5.5</MoveSpeed>
@@ -18,12 +18,7 @@
 		</inspectorTabs>
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
-				<forcedAttributes>
-					<li>VQEMH_CanineBody</li>
-					<li>VQEMH_CanineHead</li>
-					<li>VQEMH_CanineTail</li>
-					<li>VQEMH_Lightleathered</li>
-				</forcedAttributes>
+				<forcedBodyAttribute>VQEMH_CanineBody</forcedBodyAttribute>
 			</li>
 		</comps>
 		<tools>
@@ -74,7 +69,6 @@
 			<baseHungerRate>0.64</baseHungerRate>
 			<baseHealthScale>2</baseHealthScale>
 			<foodType>CarnivoreAnimal, OvivoreAnimal</foodType>
-			
 			<trainability>Advanced</trainability>
 			<manhunterOnTameFailChance>0.3</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>1.00</manhunterOnDamageChance>
@@ -106,9 +100,9 @@
 		</race>
 	</ThingDef>
 	<PawnKindDef ParentName="AnimalKindBase">
-		<defName>VQEMH_CanineBody</defName>
-		<label>monster</label>
-		<race>VQEMH_CanineBody</race>
+		<defName>VQEMH_CanineMonster</defName>
+		<label>canine monster</label>
+		<race>VQEMH_CanineMonster</race>
 		<combatPower>500</combatPower>
 		<canArriveManhunter>false</canArriveManhunter>
 		<ecoSystemWeight>1</ecoSystemWeight>
@@ -116,8 +110,7 @@
 			<li>
 				<bodyGraphicData>
 					<texPath>Things/Mote/Transparent</texPath>
-					
-					<drawSize>2.5</drawSize>
+					<drawSize>2</drawSize>
 					<shadowData>
 						<volume>(0.4, 0.3, 0.3)</volume>
 						<offset>(0,0,-0.2)</offset>
@@ -127,8 +120,7 @@
 			<li>
 				<bodyGraphicData>
 					<texPath>Things/Mote/Transparent</texPath>
-					
-					<drawSize>4.0</drawSize>
+					<drawSize>2.5</drawSize>
 					<shadowData>
 						<volume>(0.7, 0.6, 0.4)</volume>
 						<offset>(0,0,-0.25)</offset>
@@ -138,8 +130,7 @@
 			<li>
 				<bodyGraphicData>
 					<texPath>Things/Mote/Transparent</texPath>
-					
-					<drawSize>4.8</drawSize>
+					<drawSize>3</drawSize>
 					<shadowData>
 						<volume>(1, 0.8, 0.5)</volume>
 						<offset>(0,0,-0.5)</offset>
@@ -148,18 +139,20 @@
 			</li>
 		</lifeStages>
 	</PawnKindDef>
-	
 	<ThingDef ParentName="AnimalThingBase">
-		<defName>VQEMH_CanineBodyTwo</defName>
-		<label>monster 2</label>
+		<defName>VQEMH_UrsineMonster</defName>
+		<label>ursine monster</label>
 		<description>This will generate dynamically.</description>
 		<statBases>
-			<MoveSpeed>5.5</MoveSpeed>
+			<MoveSpeed>5</MoveSpeed>
 			<MarketValue>1</MarketValue>
 			<ComfyTemperatureMin>-50</ComfyTemperatureMin>
 			<ComfyTemperatureMax>40</ComfyTemperatureMax>
-			<FilthRate>2</FilthRate>
+			<FilthRate>8</FilthRate>
 			<Wildness>1</Wildness>
+			<ArmorRating_Sharp>0.65</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.3</ArmorRating_Heat>
 		</statBases>
 		<uiIconScale>1.75</uiIconScale>
 		<inspectorTabs>
@@ -167,12 +160,7 @@
 		</inspectorTabs>
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
-				<forcedAttributes>
-					<li>VQEMH_CanineBody</li>
-					<li>VQEMH_BoarHead</li>
-					<li>VQEMH_CanineTail</li>
-					<li>VQEMH_Lightleathered</li>
-				</forcedAttributes>
+				<forcedBodyAttribute>VQEMH_UrsineBody</forcedBodyAttribute>
 			</li>
 		</comps>
 		<tools>
@@ -219,17 +207,16 @@
 			<renderTree>VQEMH_MainRenderTree</renderTree>
 			<body>QuadrupedAnimalWithPaws</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
-			<baseBodySize>3</baseBodySize>
-			<baseHungerRate>0.64</baseHungerRate>
-			<baseHealthScale>2</baseHealthScale>
+			<baseBodySize>4</baseBodySize>
+			<baseHungerRate>2</baseHungerRate>
+			<baseHealthScale>9</baseHealthScale>
 			<foodType>CarnivoreAnimal, OvivoreAnimal</foodType>
-			
 			<trainability>Advanced</trainability>
 			<manhunterOnTameFailChance>0.3</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>1.00</manhunterOnDamageChance>
 			<gestationPeriodDays>20</gestationPeriodDays>
 			<manhunterOnDamageChance>1.00</manhunterOnDamageChance>
-			<lifeExpectancy>30</lifeExpectancy>
+			<lifeExpectancy>18</lifeExpectancy>
 			<lifeStageAges>
 				<li>
 					<def>AnimalBaby</def>
@@ -242,31 +229,30 @@
 				<li>
 					<def>AnimalAdult</def>
 					<minAge>1.332</minAge>
-					<soundWounded>Pawn_Dog_Injured</soundWounded>
-					<soundDeath>Pawn_Dog_Death</soundDeath>
-					<soundCall>Pawn_Dog_Call</soundCall>
-					<soundAngry>Pawn_Dog_Angry</soundAngry>
+					<soundWounded>Pawn_Bear_Injured</soundWounded>
+					<soundDeath>Pawn_Bear_Death</soundDeath>
+					<soundCall>Pawn_Bear_Call</soundCall>
+					<soundAngry>Pawn_Bear_Angry</soundAngry>
 				</li>
 			</lifeStageAges>
-			<soundMeleeHitPawn>Pawn_Melee_SmallScratch_HitPawn</soundMeleeHitPawn>
-			<soundMeleeHitBuilding>Pawn_Melee_SmallScratch_HitBuilding</soundMeleeHitBuilding>
-			<soundMeleeMiss>Pawn_Melee_SmallScratch_Miss</soundMeleeMiss>
+			<soundMeleeHitPawn>Pawn_Melee_BigBash_HitPawn</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+			<soundMeleeMiss>Pawn_Melee_BigBash_Miss</soundMeleeMiss>
 			<soundEating>PredatorLarge_Eat</soundEating>
 		</race>
 	</ThingDef>
 	<PawnKindDef ParentName="AnimalKindBase">
-		<defName>VQEMH_CanineBodyTwo</defName>
-		<label>monster</label>
-		<race>VQEMH_CanineBodyTwo</race>
-		<combatPower>500</combatPower>
+		<defName>VQEMH_UrsineMonster</defName>
+		<label>ursine monster</label>
+		<race>VQEMH_UrsineMonster</race>
+		<combatPower>600</combatPower>
 		<canArriveManhunter>false</canArriveManhunter>
 		<ecoSystemWeight>1</ecoSystemWeight>
 		<lifeStages>
 			<li>
 				<bodyGraphicData>
 					<texPath>Things/Mote/Transparent</texPath>
-					
-					<drawSize>2.5</drawSize>
+					<drawSize>3</drawSize>
 					<shadowData>
 						<volume>(0.4, 0.3, 0.3)</volume>
 						<offset>(0,0,-0.2)</offset>
@@ -276,8 +262,7 @@
 			<li>
 				<bodyGraphicData>
 					<texPath>Things/Mote/Transparent</texPath>
-					
-					<drawSize>4.0</drawSize>
+					<drawSize>3.5</drawSize>
 					<shadowData>
 						<volume>(0.7, 0.6, 0.4)</volume>
 						<offset>(0,0,-0.25)</offset>
@@ -287,8 +272,131 @@
 			<li>
 				<bodyGraphicData>
 					<texPath>Things/Mote/Transparent</texPath>
-					
-					<drawSize>4.8</drawSize>
+					<drawSize>4</drawSize>
+					<shadowData>
+						<volume>(1, 0.8, 0.5)</volume>
+						<offset>(0,0,-0.5)</offset>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+		</lifeStages>
+	</PawnKindDef>
+	<ThingDef ParentName="AnimalThingBase">
+		<defName>VQEMH_SerpentineMonster</defName>
+		<label>serpentine monster</label>
+		<description>This will generate dynamically.</description>
+		<statBases>
+			<MoveSpeed>5.8</MoveSpeed>
+			<MarketValue>1</MarketValue>
+			<ComfyTemperatureMin>0</ComfyTemperatureMin>
+			<ComfyTemperatureMax>55</ComfyTemperatureMax>
+			<FilthRate>4</FilthRate>
+			<Wildness>1</Wildness>
+			<ArmorRating_Sharp>0.65</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.35</ArmorRating_Heat>
+		</statBases>
+		<uiIconScale>1.75</uiIconScale>
+		<inspectorTabs>
+			<li>VEF.Monsters.ITab_MonsterAttributes</li>
+		</inspectorTabs>
+		<comps>
+			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
+				<forcedBodyAttribute>VQEMH_SerpentineBody</forcedBodyAttribute>
+			</li>
+		</comps>
+		<tools>
+			<li>
+				<label>coil crush</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>42</power>
+				<cooldownTime>2.6</cooldownTime>
+				<armorPenetration>0.63</armorPenetration>
+				<chanceFactor>0.7</chanceFactor>
+			</li>
+			<li>
+				<label>body lash</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>30</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>0.45</armorPenetration>
+				<chanceFactor>0.5</chanceFactor>
+			</li>
+		</tools>
+		<race>
+			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<body>Snake</body>
+			<herdMigrationAllowed>false</herdMigrationAllowed>
+			<baseBodySize>5</baseBodySize>
+			<baseHungerRate>2.4</baseHungerRate>
+			<baseHealthScale>10</baseHealthScale>
+			<foodType>CarnivoreAnimal, OvivoreAnimal</foodType>
+			<trainability>Advanced</trainability>
+			<manhunterOnTameFailChance>0.3</manhunterOnTameFailChance>
+			<manhunterOnDamageChance>1.00</manhunterOnDamageChance>
+			<gestationPeriodDays>20</gestationPeriodDays>
+			<manhunterOnDamageChance>1.00</manhunterOnDamageChance>
+			<lifeExpectancy>100</lifeExpectancy>
+			<lifeStageAges>
+				<li>
+					<def>AnimalBaby</def>
+					<minAge>0</minAge>
+				</li>
+				<li>
+					<def>AnimalJuvenile</def>
+					<minAge>0.75</minAge>
+				</li>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>1.332</minAge>
+					<soundWounded>Pawn_Bear_Injured</soundWounded>
+					<soundDeath>Pawn_Bear_Death</soundDeath>
+					<soundCall>Pawn_Bear_Call</soundCall>
+					<soundAngry>Pawn_Bear_Angry</soundAngry>
+				</li>
+			</lifeStageAges>
+			<soundMeleeHitPawn>Pawn_Melee_BigBash_HitPawn</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+			<soundMeleeMiss>Pawn_Melee_BigBash_Miss</soundMeleeMiss>
+			<soundEating>PredatorLarge_Eat</soundEating>
+		</race>
+	</ThingDef>
+	<PawnKindDef ParentName="AnimalKindBase">
+		<defName>VQEMH_SerpentineMonster</defName>
+		<label>serpentine monster</label>
+		<race>VQEMH_SerpentineMonster</race>
+		<combatPower>650</combatPower>
+		<canArriveManhunter>false</canArriveManhunter>
+		<ecoSystemWeight>1</ecoSystemWeight>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Mote/Transparent</texPath>
+					<drawSize>4</drawSize>
+					<shadowData>
+						<volume>(0.4, 0.3, 0.3)</volume>
+						<offset>(0,0,-0.2)</offset>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Mote/Transparent</texPath>
+					<drawSize>4.5</drawSize>
+					<shadowData>
+						<volume>(0.7, 0.6, 0.4)</volume>
+						<offset>(0,0,-0.25)</offset>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Mote/Transparent</texPath>
+					<drawSize>5</drawSize>
 					<shadowData>
 						<volume>(1, 0.8, 0.5)</volume>
 						<offset>(0,0,-0.5)</offset>

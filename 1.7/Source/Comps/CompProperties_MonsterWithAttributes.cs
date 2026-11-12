@@ -9,7 +9,9 @@ namespace VEF.Monsters
 {
     public class CompProperties_MonsterWithAttributes : CompProperties
     {
-        public List<MonsterAttributeDef> forcedAttributes;
+        public MonsterAttributeDef forcedBodyAttribute;
+
+        public List<MonsterAttributeDef> extraForcedAttributes;
 
         public CompProperties_MonsterWithAttributes()
         {

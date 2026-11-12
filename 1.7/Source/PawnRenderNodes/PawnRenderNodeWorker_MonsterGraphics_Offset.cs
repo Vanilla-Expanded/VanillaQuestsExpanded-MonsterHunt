@@ -8,16 +8,10 @@ namespace VEF.Monsters
     public class PawnRenderNodeWorker_MonsterGraphics_Offset
         : PawnRenderNodeWorker
     {
-        public MonsterAttributeDef cachedAttribute;
-
         public MonsterAttributeDef GetAttribute(PawnDrawParms parms)
         {
-            if (cachedAttribute is null)
-            {
-                CompMonsterWithAttributes comp = parms.pawn.GetComp<CompMonsterWithAttributes>();
-                cachedAttribute = comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Body).FirstOrDefault();
-            }
-            return cachedAttribute;
+            CompMonsterWithAttributes comp = parms.pawn.GetComp<CompMonsterWithAttributes>();
+            return comp.attributes.FirstOrFallback(x => x.category == InternalDefOf.VQEMH_Body);
         }
 
         public override Vector3 OffsetFor(PawnRenderNode node, PawnDrawParms parms, out Vector3 pivot)

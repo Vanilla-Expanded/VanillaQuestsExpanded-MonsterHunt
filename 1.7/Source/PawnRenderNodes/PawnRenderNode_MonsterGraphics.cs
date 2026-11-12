@@ -1,4 +1,5 @@
 ﻿using RimWorld;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
@@ -29,26 +30,32 @@ namespace VEF.Monsters
         {
             if (cachedTexPath.NullOrEmpty())
             {
-                CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();
-                MonsterAttributeDef attribute = comp.attributes.Where(x => x.category == Props.category)?.First(); 
-                if(Props.graphicType == GraphicOutlineType.Outline)
+                CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();            
+               
+                MonsterAttributeDef attribute = comp.attributes.FirstOrFallback(x => x.category == Props.category);
+
+                if (attribute != null)
                 {
-                    cachedTexPath = attribute?.outlinePath;
-                }
-                else
-                {
-                    cachedTexPath = attribute?.texturePath;
-                }
-                if (attribute?.shaderOverride != null)
-                {
-                    cachedShader = attribute.shaderOverride;
-                }
+                    if (Props.graphicType == GraphicOutlineType.Outline)
+                    {
+                        cachedTexPath = attribute.outlinePath;
+                    }
+                    else
+                    {
+                        cachedTexPath = attribute.texturePath;
+                    }
+                    if (attribute.shaderOverride != null)
+                    {
+                        cachedShader = attribute.shaderOverride;
+                    }
+                }              
 
             }
             if (cachedTexPath.NullOrEmpty())
             {
-                cachedTexPath = "Things/Mote/Transparent";
+                cachedTexPath = "Invalid";
             }
+           
             return cachedTexPath;
         }
 
@@ -80,10 +87,7 @@ namespace VEF.Monsters
                 CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();
                 cachedColor = comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Leather).Select(x => x.colorOverride).FirstOrDefault().ToColor;
             }
-            if (cachedColor == Color.white)
-            {
-                cachedColor = new Color(1f,1f,0.98f,1f);
-            }
+            
             return cachedColor;
         }
 
@@ -94,11 +98,13 @@ namespace VEF.Monsters
 
         public override Graphic GraphicFor(Pawn pawn)
         {
+            string partGraphic = PartGraphic(pawn);
+            if (partGraphic == "Invalid") { return null; }
 
             PawnKindLifeStage curKindLifeStage = pawn.ageTracker.CurKindLifeStage;
             Graphic OGgraphic = pawn.ageTracker.CurKindLifeStage.bodyGraphicData.Graphic;
 
-            Graphic graphic = GraphicDatabase.Get<Graphic_Multi>(PartGraphic(pawn),cachedShader!=null? cachedShader.Shader:OGgraphic.Shader, PartScale(pawn)* OGgraphic.drawSize, PartColor(pawn));
+            Graphic graphic = GraphicDatabase.Get<Graphic_Multi>(partGraphic, cachedShader!=null? cachedShader.Shader:OGgraphic.Shader, PartScale(pawn)* OGgraphic.drawSize, PartColor(pawn));
             if ((pawn.Dead || (pawn.IsMutant && pawn.mutant.Def.useCorpseGraphics)) && curKindLifeStage.corpseGraphicData != null)
             {
                 graphic = ((pawn.gender == Gender.Female && curKindLifeStage.femaleCorpseGraphicData != null) ? curKindLifeStage.femaleCorpseGraphicData.Graphic.GetColoredVersion(curKindLifeStage.femaleCorpseGraphicData.Graphic.Shader, graphic.Color, graphic.ColorTwo) : curKindLifeStage.corpseGraphicData.Graphic.GetColoredVersion(curKindLifeStage.corpseGraphicData.Graphic.Shader, graphic.Color, graphic.ColorTwo));
