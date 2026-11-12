@@ -30,6 +30,8 @@ namespace VEF.Monsters
 
         public List<string> exclusionTags;
 
+        public List<string> prerequisiteTags;
+
         public List<string> attributeTags;
 
         public List<StatModifier> statOffsets = new List<StatModifier>();

@@ -10,14 +10,110 @@
 		<commonality>5</commonality>
 		<uiOrder>2</uiOrder>
 		<attributeTags>
-			<li>Furry</li>	
+			<li>Furry</li>
 			<li>Tail</li>
 		</attributeTags>
+		<exclusionTags>
+			<li>Limbless</li>
+		</exclusionTags>
+		<prerequisiteTags>
+			<li>TailSocket</li>
+		</prerequisiteTags>
 		<texturePath>Things/BodyParts/Tails/BeastTail_Canine</texturePath>
 		<outlinePath>Things/BodyParts/Tails/BeastTail_Canine_Outline</outlinePath>
 		<statOffsets>
 			<MoveSpeed>0.5</MoveSpeed>
-			
 		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>furry</li>
+				<li>bushy</li>
+				<li>fluffy</li>
+				<li>shaggy</li>
+				<li>tufted</li>
+				<li>thick</li>
+				<li>swaying</li>
+				<li>twitching</li>
+				<li>sleek</li>
+				<li>feathered</li>
+				<li>ringed</li>
+				<li>long</li>
+				<li>soft</li>
+				<li>coiling</li>
+			</adjectives>
+			<traits>
+				<li>furry tail</li>
+				<li>bushy canine tail</li>
+				<li>twitching tail</li>
+				<li>sleek furry appendage</li>
+			</traits>
+			<prefixSymbols>
+				<li>fur</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>tail</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_SmoothTail</defName>
+		<label>smooth tail</label>
+		<description>A long, smooth-skinned tail that tapers to a fine point, flexing with the beast’s movements to aid balance and quick changes of direction.</description>
+		<category>VQEMH_Tail</category>
+		<iconPath>UI/Attributes/Tail/Attribute_Tail_Smooth</iconPath>
+		<powerLevel>0</powerLevel>
+		<commonality>5</commonality>
+		<uiOrder>2</uiOrder>
+		<attributeTags>
+			<li>Tail</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>Limbless</li>
+		</exclusionTags>
+		<prerequisiteTags>
+			<li>TailSocket</li>
+		</prerequisiteTags>
+		<texturePath>Things/BodyParts/Tails/BeastTail_Smooth</texturePath>
+		<outlinePath>Things/BodyParts/Tails/BeastTail_Smooth_Outline</outlinePath>
+		<statOffsets>
+			<MoveSpeed>0.3</MoveSpeed>
+		</statOffsets>
+		<statFactors>
+			<MeleeCooldownFactor>0.95</MeleeCooldownFactor>
+		</statFactors>
+		<symbolPacks>
+			<adjectives>
+				<li>smooth</li>
+				<li>sleek</li>
+				<li>supple</li>
+				<li>tapering</li>
+				<li>sinuous</li>
+				<li>flexible</li>
+				<li>swaying</li>
+				<li>slender</li>
+				<li>unadorned</li>
+				<li>flowing</li>
+			</adjectives>
+			<traits>
+				<li>smooth-skinned tail</li>
+				<li>finely tapering tip</li>
+				<li>supple tail muscles</li>
+				<li>sleek balancing appendage</li>
+			</traits>
+			<prefixSymbols>
+				<li>silk</li>
+				<li>sleek</li>
+				<li>glide</li>
+				<li>sway</li>
+				<li>ribbon</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>tail</li>
+				<li>sway</li>
+				<li>ribbon</li>
+				<li>glider</li>
+				<li>coil</li>
+			</suffixSymbols>
+		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
 </Defs>

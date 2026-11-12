@@ -11,10 +11,38 @@
 		<uiOrder>3</uiOrder>
 		<colorOverride>(140, 85, 36)</colorOverride>
 		<leatherOverride>Leather_Light</leatherOverride>
+		<symbolPacks>
+			<adjectives>
+				<li>lightleathered</li>
+			</adjectives>
+			<traits>
+				<li>light leather</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Plainleathered</defName>
+		<label>plainleathered</label>
+		<description>Average, resilient leather, capable of absorbing moderate damage.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Leather_Plainleather</iconPath>
+		<powerLevel>1</powerLevel>
+		<commonality>5</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(162,106,57)</colorOverride>
+		<leatherOverride>Leather_Plain</leatherOverride>
 		<statOffsets>
-			<ArmorRating_Sharp>0.54</ArmorRating_Sharp>
-			<ArmorRating_Blunt>0.14</ArmorRating_Blunt>
-			<ArmorRating_Heat>1.5</ArmorRating_Heat>
+			<ArmorRating_Sharp>0.27</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+			
 		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>plainleathered</li>
+			</adjectives>
+			<traits>
+				<li>plain leather</li>
+			</traits>
+		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
 </Defs>

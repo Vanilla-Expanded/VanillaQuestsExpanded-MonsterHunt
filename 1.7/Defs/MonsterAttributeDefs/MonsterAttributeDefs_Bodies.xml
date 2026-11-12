@@ -49,39 +49,123 @@
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.75</tailAttachmentScale>
 		<symbolPacks>
-		<adjectives>
-			<li><symbol>furious</symbol></li>
-			<li><symbol>predatory</symbol></li>
-			<li><symbol>lupine</symbol></li>
-			<li><symbol>snarling</symbol></li>
-			<li><symbol>feral</symbol></li>
-			<li><symbol>ravenous</symbol></li>
-			<li><symbol>bloodthirsty</symbol></li>
-			<li><symbol>untamed</symbol></li>
-			<li><symbol>prowling</symbol></li>
-			<li><symbol>menacing</symbol></li>
-			<li><symbol>vicious</symbol></li>
-		  </adjectives>
-		  <traits>
-			<li><symbol>huge paws</symbol></li>
-			<li><symbol>razor-sharp claws</symbol></li>
-			<li><symbol>muscular build</symbol></li>
-			<li><symbol>agile bounds</symbol></li>
-		  </traits>
+			<adjectives>
+				<li>furious</li>
+				<li>predatory</li>
+				<li>lupine</li>
+				<li>snarling</li>
+				<li>feral</li>
+				<li>ravenous</li>
+				<li>bloodthirsty</li>
+				<li>untamed</li>
+				<li>prowling</li>
+				<li>menacing</li>
+				<li>vicious</li>
+			</adjectives>
+			<traits>
+				<li>huge paws</li>
+				<li>razor-sharp claws</li>
+				<li>muscular build</li>
+				<li>agile bounds</li>
+			</traits>
 			<prefixSymbols>
-			<li><symbol>Wolf</symbol></li>
-			<li><symbol>Warg</symbol></li>
-			<li><symbol>Hound</symbol></li>
-			<li><symbol>Pack</symbol></li>
-			<li><symbol>Howl</symbol></li>     
-		  </prefixSymbols>
-		  <suffixSymbols>
-			<li><symbol>wolf</symbol></li>
-			<li><symbol>warg</symbol></li>
-			<li><symbol>hound</symbol></li>
-			<li><symbol>howler</symbol></li>
-			 <li><symbol>stalker</symbol></li>
-		  </suffixSymbols>		
+				<li>Wolf</li>
+				<li>Warg</li>
+				<li>Hound</li>
+				<li>Pack</li>
+				<li>Howl</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>wolf</li>
+				<li>warg</li>
+				<li>hound</li>
+				<li>howler</li>
+				<li>stalker</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_UrsineBody</defName>
+		<label>ursine body</label>
+		<description>A hulking, four-legged ursine frame built for crushing strength, thick-skinned endurance, and devastating claw strikes.</description>
+		<category>VQEMH_Body</category>
+		<iconPath>UI/Attributes/Body/Attribute_Body_Ursine</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>5</commonality>
+		<uiOrder>0</uiOrder>
+		<attributeTags>
+			<li>Furry</li>
+			<li>Legged</li>
+			<li>TailSocket</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_Ursine</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_Ursine_Outline</outlinePath>
+		<headAttachmentPoints>
+			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+			<dataNorth>
+				<offset>(0, 0, 1)</offset>
+			</dataNorth>
+			<dataSouth>
+				<offset>(0, 0, -1)</offset>
+			</dataSouth>
+			<dataEast>
+				<offset>(1.15, 0, 0.65)</offset>
+			</dataEast>
+			<dataWest>
+				<offset>(-1.15, 0, 0.65)</offset>
+			</dataWest>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.65</headAttachmentScale>
+		<tailAttachmentPoints>
+			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+			<dataNorth>
+				<offset>(0, 0, -1)</offset>
+			</dataNorth>
+			<dataSouth>
+				<offset>(0, 0, 1)</offset>
+			</dataSouth>
+			<dataEast>
+				<offset>(-1.6, 0, -0.35)</offset>
+			</dataEast>
+			<dataWest>
+				<offset>(1.6, 0, -0.35)</offset>
+			</dataWest>
+		</tailAttachmentPoints>
+		<tailAttachmentScale>0.75</tailAttachmentScale>
+		<symbolPacks>
+			<adjectives>
+				<li>hulking</li>
+				<li>brutish</li>
+				<li>ursine</li>
+				<li>ferocious</li>
+				<li>shaggy</li>
+				<li>relentless</li>
+				<li>towering</li>
+				<li>savage</li>
+				<li>thunderous</li>
+				<li>rampaging</li>
+				<li>formidable</li>
+			</adjectives>
+			<traits>
+				<li>massive shoulders</li>
+				<li>enormous clawed paws</li>
+				<li>thick fur</li>
+				<li>lumbering strength</li>
+			</traits>
+			<prefixSymbols>
+				<li>Bear</li>
+				<li>Ursa</li>
+				<li>Maul</li>
+				<li>Brawn</li>
+				<li>Grizzle</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>bear</li>
+				<li>mauler</li>
+				<li>brute</li>
+				<li>grizzly</li>
+				<li>crusher</li>
+			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
 </Defs>

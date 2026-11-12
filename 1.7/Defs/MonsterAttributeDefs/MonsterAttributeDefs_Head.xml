@@ -23,6 +23,41 @@
 			<PainShockThreshold>0.1</PainShockThreshold>
 		</statOffsets>
 		<hediffToAdd>VQEMH_CanineHead</hediffToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>furious</li>
+				<li>predatory</li>
+				<li>lupine</li>
+				<li>snarling</li>
+				<li>feral</li>
+				<li>ravenous</li>
+				<li>bloodthirsty</li>
+				<li>untamed</li>
+				<li>prowling</li>
+				<li>menacing</li>
+				<li>vicious</li>
+			</adjectives>
+			<traits>
+				<li>dense coarse fur</li>
+				<li>elongated muzzle</li>
+				<li>powerful jaw musculature</li>
+				<li>sharp forward-facing ears</li>
+			</traits>
+			<prefixSymbols>
+				<li>Wolf</li>
+				<li>Warg</li>
+				<li>Hound</li>
+				<li>Pack</li>
+				<li>Howl</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>wolf</li>
+				<li>warg</li>
+				<li>hound</li>
+				<li>howler</li>
+				<li>stalker</li>
+			</suffixSymbols>
+		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
 	<VEF.Monsters.MonsterAttributeDef>
 		<defName>VQEMH_BoarHead</defName>
@@ -39,5 +74,49 @@
 		<texturePath>Things/BodyParts/Heads/BeastHead_Boar</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Boar_Outline</outlinePath>
 		<shaderOverride>CutoutComplex</shaderOverride>
+		<statFactors>
+			<MoveSpeed>1.05</MoveSpeed>
+			<VQEMH_HungerRateFactor>1.2</VQEMH_HungerRateFactor>
+		</statFactors>
+		<statOffsets>
+			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+			<PainShockThreshold>0.15</PainShockThreshold>
+		</statOffsets>
+		<hediffToAdd>VQEMH_BoarHead</hediffToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>tusked</li>
+				<li>bristling</li>
+				<li>porcine</li>
+				<li>furious</li>
+				<li>snorting</li>
+				<li>feral</li>
+				<li>savage</li>
+				<li>stubborn</li>
+				<li>rampaging</li>
+				<li>ill-tempered</li>
+				<li>relentless</li>
+			</adjectives>
+			<traits>
+				<li>giant curved tusks</li>
+				<li>reinforced snout</li>
+				<li>coarse facial bristles</li>
+				<li>small furious eyes</li>
+			</traits>
+			<prefixSymbols>
+				<li>boar</li>
+				<li>tusk</li>
+				<li>bristle</li>
+				<li>snout</li>
+				<li>razor</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>boar</li>
+				<li>tusk</li>
+				<li>gorer</li>
+				<li>mauler</li>
+				<li>razorback</li>
+			</suffixSymbols>
+		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
 </Defs>

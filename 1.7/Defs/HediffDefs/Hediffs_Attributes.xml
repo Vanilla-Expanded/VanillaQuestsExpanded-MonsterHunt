@@ -26,7 +26,6 @@
 						</capacities>
 						<power>22</power>
 						<cooldownTime>2</cooldownTime>
-						<linkedBodyPartsGroup>Teeth</linkedBodyPartsGroup>
 						<chanceFactor>0.9</chanceFactor>
 						<surpriseAttack>
 							<extraMeleeDamages>
@@ -43,6 +42,51 @@
 							<li>Blunt</li>
 						</capacities>
 						<power>8</power>
+						<cooldownTime>2</cooldownTime>
+						<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+						<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+						<chanceFactor>0.2</chanceFactor>
+					</li>
+				</tools>
+			</li>
+		</comps>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_BoarHead</defName>
+		<label>boar head</label>
+		<description>A broad, bristly boar head with a reinforced snout, furious eyes, and giant upward-curving tusks built for tearing into anything in its path.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<minSeverity>0</minSeverity>
+				<hungerRateFactor>1.2</hungerRateFactor>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_VerbGiver">
+				<tools>
+					<li>
+						<label>tusks</label>
+						<capacities>
+							<li>Stab</li>
+						</capacities>
+						<power>30</power>
+						<armorPenetration>0.5</armorPenetration>
+						<cooldownTime>2.4</cooldownTime>
+						<chanceFactor>0.9</chanceFactor>
+					</li>
+					<li>
+						<label>head</label>
+						<capacities>
+							<li>Blunt</li>
+						</capacities>
+						<armorPenetration>0.21</armorPenetration>
+						<power>14</power>
 						<cooldownTime>2</cooldownTime>
 						<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
 						<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
