@@ -53,9 +53,9 @@ namespace VEF.Monsters
             }
         }
 
-        public static void AddRandomAttribute(CompMonsterWithAttributes comp, MonsterAttributeCategoryDef attributeCategory)
+        public static void AddRandomAttribute(CompMonsterWithAttributes comp, MonsterAttributeCategoryDef attributeCategory, string partsPack)
         {
-            MonsterAttributeDef attribute = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.category == attributeCategory).RandomElementByWeight(x => x.commonality);
+            MonsterAttributeDef attribute = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.category == attributeCategory && x.belongsToPartsPack==partsPack).RandomElementByWeight(x => x.commonality);
             AddAttribute(comp, attribute);
 
         }
@@ -120,7 +120,8 @@ namespace VEF.Monsters
 
             //Select head attribute
 
-            List<MonsterAttributeDef> possibleHeadsInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.powerLevel <= powerLevelBudget && x.category==InternalDefOf.VQEMH_Head).ToList();
+            List<MonsterAttributeDef> possibleHeadsInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.powerLevel <= powerLevelBudget && 
+            x.category==InternalDefOf.VQEMH_Head && x.belongsToPartsPack == comp.Props.partsPack).ToList();
             MonsterAttributeDef chosenHead = possibleHeadsInBudget.RandomElementByWeight(x => x.commonality);
             AddAttribute(comp, chosenHead);
 
@@ -131,7 +132,8 @@ namespace VEF.Monsters
 
             //Select leather attribute
 
-            List<MonsterAttributeDef> possibleLeathersInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.powerLevel <= powerLevelBudget && x.category == InternalDefOf.VQEMH_Leather).ToList();
+            List<MonsterAttributeDef> possibleLeathersInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.powerLevel <= powerLevelBudget && 
+            x.category == InternalDefOf.VQEMH_Leather && x.belongsToPartsPack == comp.Props.partsPack).ToList();
             MonsterAttributeDef chosenLeather = possibleLeathersInBudget.RandomElementByWeight(x => x.commonality);
             AddAttribute(comp, chosenLeather);
 
@@ -144,7 +146,8 @@ namespace VEF.Monsters
 
             if (comp.Props.forcedBodyAttribute.attributeTags.Contains("TailSocket"))
             {
-                List<MonsterAttributeDef> possibleTailsInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.powerLevel <= powerLevelBudget && x.category == InternalDefOf.VQEMH_Tail).ToList();
+                List<MonsterAttributeDef> possibleTailsInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.powerLevel <= powerLevelBudget && 
+                x.category == InternalDefOf.VQEMH_Tail && x.belongsToPartsPack == comp.Props.partsPack).ToList();
                 MonsterAttributeDef chosenTail = possibleTailsInBudget.RandomElementByWeight(x => x.commonality);
                 AddAttribute(comp, chosenTail);
 

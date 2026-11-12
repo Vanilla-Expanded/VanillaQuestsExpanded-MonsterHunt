@@ -25,13 +25,13 @@
 				<offset>(0, 0, -0.625)</offset>
 			</dataSouth>
 			<dataEast>
-				<offset>(0.71875, 0, 0.40625)</offset>
+				<offset>(0.8, 0, 0.3)</offset>
 			</dataEast>
 			<dataWest>
-				<offset>(-0.71875, 0, 0.40625)</offset>
+				<offset>(-0.8, 0, 0.3)</offset>
 			</dataWest>
 		</headAttachmentPoints>
-		<headAttachmentScale>0.65</headAttachmentScale>
+		<headAttachmentScale>0.7</headAttachmentScale>
 		<tailAttachmentPoints>
 			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
 			<dataNorth>
@@ -106,7 +106,7 @@
 				<offset>(0, 0, 1)</offset>
 			</dataNorth>
 			<dataSouth>
-				<offset>(0, 0, -0.8)</offset>
+				<offset>(0, 0, 0)</offset>
 			</dataSouth>
 			<dataEast>
 				<offset>(1, 0, 0.65)</offset>
@@ -169,6 +169,426 @@
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
 	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_ColossalBody</defName>
+		<label>colossal body</label>
+		<description>A towering, four-legged frame built for immense weight, near-impenetrable hide, and bone-crushing stomps.</description>
+		<category>VQEMH_Body</category>
+		<iconPath>UI/Attributes/Body/Attribute_Body_Colossal</iconPath>
+		<powerLevel>5</powerLevel>
+		<commonality>1</commonality>
+		<uiOrder>0</uiOrder>
+		<attributeTags>
+			<li>Furry</li>
+			<li>Legged</li>
+			<li>TailSocket</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_Colossal</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_Colossal_Outline</outlinePath>
+		<headAttachmentPoints>
+			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+			<dataNorth>
+				<offset>(0, 0, 1.9)</offset>
+			</dataNorth>
+			<dataSouth>
+				<offset>(0, 0, 1.8)</offset>
+			</dataSouth>
+			<dataEast>
+				<offset>(1.1, 0, 2.1)</offset>
+			</dataEast>
+			<dataWest>
+				<offset>(-1.1, 0, 2.1)</offset>
+			</dataWest>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.8</headAttachmentScale>
+		<tailAttachmentPoints>
+			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+			<dataNorth>
+				<offset>(0, 0, -1)</offset>
+			</dataNorth>
+			<dataSouth>
+				<offset>(0, 0, 1)</offset>
+			</dataSouth>
+			<dataEast>
+				<offset>(-2.2, 0, -0.35)</offset>
+			</dataEast>
+			<dataWest>
+				<offset>(2.2, 0, -0.35)</offset>
+			</dataWest>
+		</tailAttachmentPoints>
+		<tailAttachmentScale>0.75</tailAttachmentScale>
+		<symbolPacks>
+			<adjectives>
+				<li>colossal</li>
+				<li>titanic</li>
+				<li>ancient</li>
+				<li>mountainous</li>
+				<li>monumental</li>
+				<li>ponderous</li>
+				<li>imposing</li>
+				<li>indomitable</li>
+				<li>earth-shaking</li>
+				<li>immense</li>
+				<li>majestic</li>
+			</adjectives>
+			<traits>
+				<li>pillar-like legs</li>
+				<li>immense bulk</li>
+				<li>towering shoulders</li>
+				<li>thunderous footsteps</li>
+			</traits>
+			<prefixSymbols>
+				<li>Titan</li>
+				<li>Coloss</li>
+				<li>Mammoth</li>
+				<li>Thunder</li>
+				<li>Mountain</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>colossus</li>
+				<li>titan</li>
+				<li>behemoth</li>
+				<li>giant</li>
+				<li>stomper</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_AvianBody</defName>
+		<label>avian body</label>
+		<description>A giant, two-legged avian frame designed for rapid pursuit, powerful running strides, and disembowelling talon strikes.</description>
+		<category>VQEMH_Body</category>
+		<iconPath>UI/Attributes/Body/Attribute_Body_Avian</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>0</uiOrder>
+		<attributeTags>
+			<li>Feathered</li>
+			<li>Legged</li>
+			<li>TailSocket</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_Avian</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_Avian_Outline</outlinePath>
+		<headAttachmentPoints>
+			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+			<dataNorth>
+				<offset>(0, 0, 1)</offset>
+			</dataNorth>
+			<dataSouth>
+				<offset>(0, 0, .5)</offset>
+			</dataSouth>
+			<dataEast>
+				<offset>(1, 0, 0.85)</offset>
+			</dataEast>
+			<dataWest>
+				<offset>(-1, 0, 0.85)</offset>
+			</dataWest>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.9</headAttachmentScale>
+		<tailAttachmentPoints>
+			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+			<dataNorth>
+				<offset>(0, 0, -1)</offset>
+			</dataNorth>
+			<dataSouth>
+				<offset>(0, 0, 1)</offset>
+			</dataSouth>
+			<dataEast>
+				<offset>(-1.2, 0, -0.35)</offset>
+			</dataEast>
+			<dataWest>
+				<offset>(1.2, 0, -0.35)</offset>
+			</dataWest>
+		</tailAttachmentPoints>
+		<tailAttachmentScale>0.9</tailAttachmentScale>
+		<symbolPacks>
+			<adjectives>
+				<li>striding</li>
+				<li>feathered</li>
+				<li>fleet-footed</li>
+				<li>avian</li>
+				<li>screeching</li>
+				<li>stalking</li>
+				<li>predatory</li>
+				<li>taloned</li>
+				<li>vigilant</li>
+				<li>swift</li>
+				<li>relentless</li>
+			</adjectives>
+			<traits>
+				<li>hooked talons</li>
+				<li>towering legs</li>
+				<li>dense plumage</li>
+				<li>long bounding strides</li>
+			</traits>
+			<prefixSymbols>
+				<li>Raptor</li>
+				<li>Talon</li>
+				<li>Plume</li>
+				<li>Quill</li>
+				<li>Strider</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>raptor</li>
+				<li>strider</li>
+				<li>talon</li>
+				<li>terror</li>
+				<li>runner</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_MegaBody</defName>
+		<label>mega body</label>
+		<description>A massive, shaggy frame built for exceptional resilience, immense forelimb strength, and slow, devastating sweeps of its giant claws.</description>
+		<category>VQEMH_Body</category>
+		<iconPath>UI/Attributes/Body/Attribute_Body_Mega</iconPath>
+		<powerLevel>4</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>0</uiOrder>
+		<attributeTags>
+			<li>Furry</li>
+			<li>Legged</li>
+			<li>TailSocket</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_Mega</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_Mega_Outline</outlinePath>
+		<headAttachmentPoints>
+			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+			<dataNorth>
+				<offset>(0, 0, 1.2)</offset>
+			</dataNorth>
+			<dataSouth>
+				<offset>(0, 0, .5)</offset>
+			</dataSouth>
+			<dataEast>
+				<offset>(2.05, 0, 0.85)</offset>
+			</dataEast>
+			<dataWest>
+				<offset>(-2.05, 0, 0.85)</offset>
+			</dataWest>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.8</headAttachmentScale>
+		<tailAttachmentPoints>
+			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+			<dataNorth>
+				<offset>(0, 0, -1)</offset>
+			</dataNorth>
+			<dataSouth>
+				<offset>(0, 0, 1)</offset>
+			</dataSouth>
+			<dataEast>
+				<offset>(-2.4, 0, -0.35)</offset>
+			</dataEast>
+			<dataWest>
+				<offset>(2.4, 0, -0.35)</offset>
+			</dataWest>
+		</tailAttachmentPoints>
+		<tailAttachmentScale>0.9</tailAttachmentScale>
+		<symbolPacks>
+			<adjectives>
+				<li>shaggy</li>
+				<li>hulking</li>
+				<li>primeval</li>
+				<li>ponderous</li>
+				<li>massive</li>
+				<li>relentless</li>
+				<li>heavyset</li>
+				<li>formidable</li>
+				<li>lumbering</li>
+				<li>thick-skinned</li>
+				<li>implacable</li>
+			</adjectives>
+			<traits>
+				<li>giant curved claws</li>
+				<li>dense shaggy fur</li>
+				<li>oversized forelimbs</li>
+				<li>immense rounded bulk</li>
+			</traits>
+			<prefixSymbols>
+				<li>Mega</li>
+				<li>Shag</li>
+				<li>Shamble</li>
+				<li>Hulk</li>
+				<li>Sloth</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>sloth</li>
+				<li>hulk</li>
+				<li>shambler</li>
+				<li>megatherium</li>
+				<li>raker</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_FelineBody</defName>
+		<label>feline body</label>
+		<description>A powerful, four-legged feline frame designed for explosive speed, muscular agility, and rapid, flesh-rending claw strikes.</description>
+		<category>VQEMH_Body</category>
+		<iconPath>UI/Attributes/Body/Attribute_Body_Feline</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>5</commonality>
+		<uiOrder>0</uiOrder>
+		<attributeTags>
+			<li>Furry</li>
+			<li>Legged</li>
+			<li>TailSocket</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_Feline</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_Feline_Outline</outlinePath>
+		<headAttachmentPoints>
+			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+			<dataNorth>
+				<offset>(0, 0, 0.75)</offset>
+			</dataNorth>
+			<dataSouth>
+				<offset>(0, 0, -.5)</offset>
+			</dataSouth>
+			<dataEast>
+				<offset>(0.95, 0, 0.25)</offset>
+			</dataEast>
+			<dataWest>
+				<offset>(-0.95, 0, 0.25)</offset>
+			</dataWest>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.7</headAttachmentScale>
+		<tailAttachmentPoints>
+			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+			<dataNorth>
+				<offset>(0, 0, -1)</offset>
+			</dataNorth>
+			<dataSouth>
+				<offset>(0, 0, 0.5)</offset>
+			</dataSouth>
+			<dataEast>
+				<offset>(-1.3, 0, -0.2)</offset>
+			</dataEast>
+			<dataWest>
+				<offset>(1.3, 0, -0.2)</offset>
+			</dataWest>
+		</tailAttachmentPoints>
+		<tailAttachmentScale>0.7</tailAttachmentScale>
+		<symbolPacks>
+			<adjectives>
+				<li>leonine</li>
+				<li>regal</li>
+				<li>prowling</li>
+				<li>ferocious</li>
+				<li>sinewy</li>
+				<li>predatory</li>
+				<li>stalking</li>
+				<li>graceful</li>
+				<li>savage</li>
+				<li>swift</li>
+				<li>bloodthirsty</li>
+			</adjectives>
+			<traits>
+				<li>powerful hindquarters</li>
+				<li>broad muscular shoulders</li>
+				<li>retractile claws</li>
+				<li>long balancing tail</li>
+			</traits>
+			<prefixSymbols>
+				<li>Lion</li>
+				<li>Leo</li>
+				<li>Panther</li>
+				<li>Pride</li>
+				<li>Pounce</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>lion</li>
+				<li>panther</li>
+				<li>cat</li>
+				<li>pouncer</li>
+				<li>prowler</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_ReptilianBody</defName>
+		<label>reptilian body</label>
+		<description>A gigantic, four-legged reptilian frame built for armoured endurance, powerful crawling strides, and vicious claw strikes.</description>
+		<category>VQEMH_Body</category>
+		<iconPath>UI/Attributes/Body/Attribute_Body_Reptilian</iconPath>
+		<powerLevel>4</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>0</uiOrder>
+		<attributeTags>
+			<li>Scaly</li>
+			<li>Legged</li>
+			<li>TailSocket</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_Reptilian</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_Reptilian_Outline</outlinePath>
+		<headAttachmentPoints>
+			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+			<dataNorth>
+				<offset>(0, 0, 0.75)</offset>
+			</dataNorth>
+			<dataSouth>
+				<offset>(0, 0, 0.3)</offset>
+			</dataSouth>
+			<dataEast>
+				<offset>(1.45, 0, 0.75)</offset>
+			</dataEast>
+			<dataWest>
+				<offset>(-1.45, 0, 0.75)</offset>
+			</dataWest>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.7</headAttachmentScale>
+		<tailAttachmentPoints>
+			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+			<dataNorth>
+				<offset>(0, 0, -1)</offset>
+			</dataNorth>
+			<dataSouth>
+				<offset>(0, 0, 0.5)</offset>
+			</dataSouth>
+			<dataEast>
+				<offset>(-1.7, 0, -0.5)</offset>
+			</dataEast>
+			<dataWest>
+				<offset>(1.7, 0, -0.5)</offset>
+			</dataWest>
+		</tailAttachmentPoints>
+		<tailAttachmentScale>1</tailAttachmentScale>
+		<symbolPacks>
+			<adjectives>
+				<li>reptilian</li>
+				<li>scaled</li>
+				<li>primeval</li>
+				<li>armoured</li>
+				<li>hulking</li>
+				<li>crawling</li>
+				<li>cold-blooded</li>
+				<li>predatory</li>
+				<li>relentless</li>
+				<li>lumbering</li>
+				<li>draconic</li>
+			</adjectives>
+			<traits>
+				<li>pebbled scales</li>
+				<li>sprawling muscular legs</li>
+				<li>curved claws</li>
+				<li>long heavy tail</li>
+			</traits>
+			<prefixSymbols>
+				<li>Komodo</li>
+				<li>Monitor</li>
+				<li>Drake</li>
+				<li>Scale</li>
+				<li>Saur</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>drake</li>
+				<li>monitor</li>
+				<li>lizard</li>
+				<li>saur</li>
+				<li>stalker</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
 		<defName>VQEMH_SerpentineBody</defName>
 		<label>serpentine body</label>
 		<description>An enormous, limbless serpentine frame designed for sinuous pursuit, crushing muscular strength, and devastating lashes of its coiled body.</description>
@@ -186,10 +606,10 @@
 		<headAttachmentPoints>
 			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
 			<dataNorth>
-				<offset>(0, 0, 1)</offset>
+				<offset>(0, 0, 1.45)</offset>
 			</dataNorth>
 			<dataSouth>
-				<offset>(0, 0, -1)</offset>
+				<offset>(0, 0, 1)</offset>
 			</dataSouth>
 			<dataEast>
 				<offset>(1.25, 0, 0.85)</offset>

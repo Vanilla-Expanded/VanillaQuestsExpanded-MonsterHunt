@@ -40,15 +40,15 @@ namespace VEF.Monsters
                 }
                 if (attributes.Where(x => x.category == InternalDefOf.VQEMH_Body).ToList().Count < 1)
                 {
-                    MonsterAttributeUtility.AddRandomAttribute(this, InternalDefOf.VQEMH_Body);
+                    MonsterAttributeUtility.AddRandomAttribute(this, InternalDefOf.VQEMH_Body, Props.partsPack);
                 }
                 if (attributes.Where(x=>x.category== InternalDefOf.VQEMH_Head).ToList().Count < 1)
                 {
-                    MonsterAttributeUtility.AddRandomAttribute(this, InternalDefOf.VQEMH_Head);
+                    MonsterAttributeUtility.AddRandomAttribute(this, InternalDefOf.VQEMH_Head, Props.partsPack);
                 }
                 if (attributes.Where(x => x.category == InternalDefOf.VQEMH_Leather).ToList().Count < 1)
                 {
-                    MonsterAttributeUtility.AddRandomAttribute(this, InternalDefOf.VQEMH_Leather);
+                    MonsterAttributeUtility.AddRandomAttribute(this, InternalDefOf.VQEMH_Leather, Props.partsPack);
 
                 }
             }

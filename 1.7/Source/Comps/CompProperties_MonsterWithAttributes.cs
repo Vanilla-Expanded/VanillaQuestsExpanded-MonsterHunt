@@ -13,6 +13,8 @@ namespace VEF.Monsters
 
         public List<MonsterAttributeDef> extraForcedAttributes;
 
+        public string partsPack = "VQE-MonsterHunt";
+
         public CompProperties_MonsterWithAttributes()
         {
             compClass = typeof(CompMonsterWithAttributes);

@@ -68,6 +68,8 @@ namespace VEF.Monsters
 
         public AttributeSymbolPack symbolPacks;
 
+        public string belongsToPartsPack = "VQE-MonsterHunt";
+
 
         public override IEnumerable<string> ConfigErrors()
         {
