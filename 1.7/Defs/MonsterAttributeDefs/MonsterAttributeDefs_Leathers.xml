@@ -34,7 +34,6 @@
 		<statOffsets>
 			<ArmorRating_Sharp>0.27</ArmorRating_Sharp>
 			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
-			
 		</statOffsets>
 		<symbolPacks>
 			<adjectives>
@@ -42,6 +41,571 @@
 			</adjectives>
 			<traits>
 				<li>plain leather</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Birdskinned</defName>
+		<label>birdskinned</label>
+		<description>Quite delicate leather covered in feathers. Provides some protection from heat or cold.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Leather_Birdskin</iconPath>
+		<powerLevel>0</powerLevel>
+		<commonality>5</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(76, 83, 99)</colorOverride>
+		<leatherOverride>Leather_Bird</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.13</ArmorRating_Sharp>
+			<ComfyTemperatureMin>-10</ComfyTemperatureMin>
+			<ComfyTemperatureMax>5</ComfyTemperatureMax>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>birdskinned</li>
+			</adjectives>
+			<traits>
+				<li>plumage</li>
+				<li>feathers</li>
+				<li>birdskin</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_ElephantLeathered</defName>
+		<label>elephant leathered</label>
+		<description>A thick leather akin to that of an elephant. While quite tough, it is a poor insulator.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Leather_ElephantLeather</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>4</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(130, 126, 119)</colorOverride>
+		<leatherOverride>Leather_Elephant</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.58</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>elephant-leathered</li>
+			</adjectives>
+			<traits>
+				<li>thick skin</li>
+				<li>elephant-like leather</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_DogLeathered</defName>
+		<label>dog leathered</label>
+		<description>Supple, lightly furred leather. Offers modest protection and some insulation against changes in temperature.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Leather_DogLeathered</iconPath>
+		<powerLevel>1</powerLevel>
+		<commonality>5</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(209, 168, 39)</colorOverride>
+		<leatherOverride>Leather_Dog</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.27</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+			<ComfyTemperatureMin>-2</ComfyTemperatureMin>
+			<ComfyTemperatureMax>4</ComfyTemperatureMax>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>dog-leathered</li>
+			</adjectives>
+			<traits>
+				<li>supple dog leather</li>
+				<li>short coarse fur</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Wolfskinned</defName>
+		<label>wolfskinned</label>
+		<description>A dense, soft wolf-like pelt. Difficult to pierce and well suited to enduring cold weather.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Leather_Wolfskinned</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(115, 110, 100)</colorOverride>
+		<leatherOverride>Leather_Wolf</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.48</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+			<ComfyTemperatureMin>-12</ComfyTemperatureMin>
+			<ComfyTemperatureMax>4</ComfyTemperatureMax>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>dog-leathered</li>
+			</adjectives>
+			<traits>
+				<li>wolfskinned</li>
+				<li>thick insulating fur</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_PantheraFurred</defName>
+		<label>panthera furred</label>
+		<description>A sleek, dark pelt resembling that of a large cat. Resists sharp attacks and protects particularly well against heat.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Fur_PantheraFurred</iconPath>
+		<powerLevel>1</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(60, 60, 60)</colorOverride>
+		<leatherOverride>Leather_Panthera</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.39</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+			<ComfyTemperatureMin>-4</ComfyTemperatureMin>
+			<ComfyTemperatureMax>12</ComfyTemperatureMax>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>panthera-furred</li>
+			</adjectives>
+			<traits>
+				<li>sleek panthera fur</li>
+				<li>dense dark pelt</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Camelhided</defName>
+		<label>camelhided</label>
+		<description>Resilient, sandy-coloured hide. Its strong temperature regulation helps the beast withstand hot climates.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Leather_Camelhided</iconPath>
+		<powerLevel>1</powerLevel>
+		<commonality>5</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(204, 180, 150)</colorOverride>
+		<leatherOverride>Leather_Camel</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.27</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+			<ComfyTemperatureMin>-4</ComfyTemperatureMin>
+			<ComfyTemperatureMax>12</ComfyTemperatureMax>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>camelhided</li>
+			</adjectives>
+			<traits>
+				<li>sandy camelhide</li>
+				<li>resilient skin</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Bluefurred</defName>
+		<label>bluefurred</label>
+		<description>A thick pelt with a distinctive blue-grey tint. Provides moderate protection and good insulation against the cold.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Fur_BlueFurred</iconPath>
+		<powerLevel>1</powerLevel>
+		<commonality>5</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(152, 170, 174)</colorOverride>
+		<leatherOverride>Leather_Bluefur</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.27</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+			<ComfyTemperatureMin>-8</ComfyTemperatureMin>
+			<ComfyTemperatureMax>4</ComfyTemperatureMax>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>bluefurred</li>
+			</adjectives>
+			<traits>
+				<li>thick bluefur</li>
+				<li>blue-grey pelt</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Bearskinned</defName>
+		<label>bearskinned</label>
+		<description>Strong leather covered in dense bear-like fur. Tougher than ordinary leather and effective at regulating both heat and cold.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Leather_Bearskinned</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(112, 82, 65)</colorOverride>
+		<leatherOverride>Leather_Bear</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.58</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+			<ComfyTemperatureMin>-8</ComfyTemperatureMin>
+			<ComfyTemperatureMax>8</ComfyTemperatureMax>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>bearskinned</li>
+			</adjectives>
+			<traits>
+				<li>strong bearskin</li>
+				<li>dense coarse fur</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_HumanLeathered</defName>
+		<label>human leathered</label>
+		<description>Unsettling, human-like skin stretched across the beast. Provides modest protection and little insulation.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Leather_HumanLeathered</iconPath>
+		<powerLevel>0</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(211, 194, 143)</colorOverride>
+		<leatherOverride>Leather_Human</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>human-leathered</li>
+			</adjectives>
+			<traits>
+				<li>human-like skin</li>
+				<li>pale leathery hide</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Pigskinned</defName>
+		<label>pigskinned</label>
+		<description>Smooth, lightly bristled skin. Offers modest protection, but does little to shield the beast from extreme temperatures.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Leather_Pigskinned</iconPath>
+		<powerLevel>0</powerLevel>
+		<commonality>5</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(174, 150, 126)</colorOverride>
+		<leatherOverride>Leather_Pig</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>pigskinned</li>
+			</adjectives>
+			<traits>
+				<li>sparse coarse bristles</li>
+				<li>smooth pigskin</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Foxfurred</defName>
+		<label>foxfurred</label>
+		<description>A rich, reddish pelt with a soft undercoat. Provides decent protection and keeps the beast warm in cold weather.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Fur_FoxFurred</iconPath>
+		<powerLevel>1</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(178, 100, 34)</colorOverride>
+		<leatherOverride>Leather_Fox</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.27</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.07</ArmorRating_Blunt>
+			<ComfyTemperatureMin>-8</ComfyTemperatureMin>
+			<ComfyTemperatureMax>4</ComfyTemperatureMax>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>foxfurred</li>
+			</adjectives>
+			<traits>
+				<li>rich foxfur</li>
+				<li>soft insulating undercoat</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Lizardskinned</defName>
+		<label>lizardskinned</label>
+		<description>Tough, greenish reptile skin. Resists both sharp and blunt attacks, but offers little insulation.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Scales_Lizardskin</iconPath>
+		<powerLevel>1</powerLevel>
+		<commonality>5</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(101, 116, 58)</colorOverride>
+		<leatherOverride>Leather_Lizard</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.27</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.13</ArmorRating_Blunt>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>lizardskinned</li>
+			</adjectives>
+			<traits>
+				<li>tough lizardskin</li>
+				<li>greenish reptile hide</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_ThickLizardskinned</defName>
+		<label>thick lizardskinned</label>
+		<description>Thick, dark green reptile skin with heavy protective scales. Considerably tougher than ordinary lizardskin, but offers little insulation.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Scales_ThickLizardskin</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(86, 99, 49)</colorOverride>
+		<leatherOverride>Leather_Lizard</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.5</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>thick-lizardskinned</li>
+			</adjectives>
+			<traits>
+				<li>thick dark lizardskin</li>
+				<li>heavy protective scales</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Snakeskinned</defName>
+		<label>snakeskinned</label>
+		<description>Supple, yellow-green reptile skin with smooth overlapping scales. Flexes easily with the beast’s movements, allowing it to move more swiftly.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Scales_Snakeskin</iconPath>
+		<powerLevel>2</powerLevel>
+		<attributeTags>
+			<li>Scaly</li>
+		</attributeTags>
+		<commonality>3</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(118, 124, 58)</colorOverride>
+		<leatherOverride>Leather_Lizard</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.27</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.13</ArmorRating_Blunt>
+			<MoveSpeed>0.5</MoveSpeed>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>snakeskinned</li>
+			</adjectives>
+			<traits>
+				<li>yellow-green snakeskin</li>
+				<li>smooth overlapping scales</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_HeavyFurred</defName>
+		<label>heavy furred</label>
+		<description>Thick leather covered in a long, rugged mat of fur. Provides strong protection and excellent insulation against cold.</description>
+		<category>VQEMH_Leather</category>
+		<attributeTags>
+			<li>Furry</li>
+		</attributeTags>
+		<iconPath>UI/Attributes/Leather/Attribute_Fur_HeavyFurred</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(189, 161, 116)</colorOverride>
+		<leatherOverride>Leather_Heavy</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.7</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+			<ComfyTemperatureMin>-18</ComfyTemperatureMin>
+			<ComfyTemperatureMax>2</ComfyTemperatureMax>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>heavy-furred</li>
+			</adjectives>
+			<traits>
+				<li>thick heavy fur</li>
+				<li>long rugged pelt</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_RhinocerosLeathered</defName>
+		<label>rhinoceros leathered</label>
+		<description>Exceptionally durable, grey hide. Highly resistant to sharp attacks, but only a modest insulator.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Leather_RhinocerosLeathered</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(150, 150, 150)</colorOverride>
+		<leatherOverride>Leather_Rhinoceros</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.75</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+			<ComfyTemperatureMin>-2</ComfyTemperatureMin>
+			<ComfyTemperatureMax>2</ComfyTemperatureMax>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>rhinoceros-leathered</li>
+			</adjectives>
+			<traits>
+				<li>thick rhinoceros leather</li>
+				<li>durable grey hide</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_ThrumboFurred</defName>
+		<label>thrumbofurred</label>
+		<description>A luxurious, pale pelt of extraordinary strength. Exceptionally difficult to pierce and highly effective at regulating temperature.</description>
+		<category>VQEMH_Leather</category>
+		<attributeTags>
+			<li>Furry</li>
+		</attributeTags>
+		<iconPath>UI/Attributes/Leather/Attribute_Fur_ThrumboFurred</iconPath>
+		<powerLevel>5</powerLevel>
+		<commonality>1</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(233, 233, 233)</colorOverride>
+		<leatherOverride>Leather_Thrumbo</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>1.54</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.22</ArmorRating_Blunt>
+			<ComfyTemperatureMin>-22</ComfyTemperatureMin>
+			<ComfyTemperatureMax>10</ComfyTemperatureMax>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>thrumbofurred</li>
+			</adjectives>
+			<traits>
+				<li>luxurious thrumbofur</li>
+				<li>extraordinarily strong pale pelt</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef MayRequire="Ludeon.RimWorld.Anomaly">
+		<defName>VQEMH_DreadLeathered</defName>
+		<label>dread leathered</label>
+		<description>Thick, monstrous leather covered in ugly scars and whorls. Highly resistant to sharp attacks and reasonably insulating against cold.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Leather_DreadLeathered</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(84, 91, 90)</colorOverride>
+		<leatherOverride>Leather_Dread</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.73</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+			<ComfyTemperatureMin>-8</ComfyTemperatureMin>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>dread-leathered</li>
+			</adjectives>
+			<traits>
+				<li>scarred dread leather</li>
+				<li>ugly whorled hide</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Beasthided</defName>
+		<label>beasthided</label>
+		<description>Rugged, scarred hide with a coarse texture and a faint odor of decay. Resists sharp attacks and provides some insulation against cold.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Leather_Beasthided</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(131, 76, 76)</colorOverride>
+		<leatherOverride>VQEMH_Leather_Beasthide</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.73</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+			<ComfyTemperatureMin>-8</ComfyTemperatureMin>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>beasthided</li>
+			</adjectives>
+			<traits>
+				<li>scarred beasthide</li>
+				<li>coarse rugged skin</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_ThickBeasthided</defName>
+		<label>thick beasthided</label>
+		<description>Dense layers of thick, dark beasthide. Provides substantial protection against sharp and blunt attacks, with some resistance to heat.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Leather_ThickBeasthided</iconPath>
+		<powerLevel>4</powerLevel>
+		<commonality>2</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(112, 63, 63)</colorOverride>
+		<leatherOverride>VQEMH_Leather_ThickBeasthide</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>1.11</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.18</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.15</ArmorRating_Heat>
+			<ComfyTemperatureMin>-12</ComfyTemperatureMin>
+			<ComfyTemperatureMax>2</ComfyTemperatureMax>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>thick-beasthided</li>
+			</adjectives>
+			<traits>
+				<li>thick dark beasthide</li>
+				<li>dense protective skin</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_ArmouredBeasthided</defName>
+		<label>armoured beasthided</label>
+		<description>Naturally hardened, plate-like beasthide. Offers exceptional protection against sharp attacks, strong resistance to blunt blows, and improved protection from heat.</description>
+		<category>VQEMH_Leather</category>
+		<iconPath>UI/Attributes/Leather/Attribute_Leather_ThickBeasthided</iconPath>
+		<powerLevel>5</powerLevel>
+		<commonality>1</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(96, 78, 78)</colorOverride>
+		<leatherOverride>VQEMH_Leather_ArmouredBeasthide</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>1.66</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.31</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.3</ArmorRating_Heat>
+			<ComfyTemperatureMin>-16</ComfyTemperatureMin>
+			<ComfyTemperatureMax>4</ComfyTemperatureMax>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>armoured-beasthided</li>
+			</adjectives>
+			<traits>
+				<li>armoured beasthide</li>
+				<li>naturally hardened hide plates</li>
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>

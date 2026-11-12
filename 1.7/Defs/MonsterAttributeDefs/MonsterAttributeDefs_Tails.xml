@@ -116,4 +116,66 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_WhipTail</defName>
+		<label>whip tail</label>
+		<description>An elongated, cord-like tail with a powerful muscular base and a tough, tapering tip, capable of delivering rapid, bone-bruising lashes.</description>
+		<category>VQEMH_Tail</category>
+		<iconPath>UI/Attributes/Tail/Attribute_Tail_Whip</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>2</uiOrder>
+		<attributeTags>
+			<li>Tail</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>Limbless</li>
+		</exclusionTags>
+		<prerequisiteTags>
+			<li>TailSocket</li>
+		</prerequisiteTags>
+		<texturePath>Things/BodyParts/Tails/BeastTail_Whip</texturePath>
+		<outlinePath>Things/BodyParts/Tails/BeastTail_Whip_Outline</outlinePath>
+		<statOffsets>
+			<MoveSpeed>0.2</MoveSpeed>
+		</statOffsets>
+		<statFactors>
+			<VQEMH_HungerRateFactor>1.1</VQEMH_HungerRateFactor>
+		</statFactors>
+		<hediffToAdd>VQEMH_WhipTail</hediffToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>whiplike</li>
+				<li>lashing</li>
+				<li>sinuous</li>
+				<li>snapping</li>
+				<li>supple</li>
+				<li>elongated</li>
+				<li>muscular</li>
+				<li>tapering</li>
+				<li>restless</li>
+				<li>striking</li>
+			</adjectives>
+			<traits>
+				<li>long whip-like tail</li>
+				<li>powerful muscular tail base</li>
+				<li>tough tapering tip</li>
+				<li>cord-like tail muscles</li>
+			</traits>
+			<prefixSymbols>
+				<li>whip</li>
+				<li>lash</li>
+				<li>scourge</li>
+				<li>snap</li>
+				<li>flail</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>whip</li>
+				<li>lash</li>
+				<li>scourge</li>
+				<li>snapper</li>
+				<li>flail</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
 </Defs>
