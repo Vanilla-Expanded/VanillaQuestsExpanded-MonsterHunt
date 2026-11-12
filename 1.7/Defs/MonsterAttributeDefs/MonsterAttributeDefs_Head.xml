@@ -10,7 +10,7 @@
 		<commonality>5</commonality>
 		<uiOrder>1</uiOrder>
 		<attributeTags>
-			<li>Furry</li>			
+			<li>Furry</li>
 		</attributeTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Canine</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Canine_Outline</outlinePath>
@@ -69,7 +69,7 @@
 		<commonality>5</commonality>
 		<uiOrder>1</uiOrder>
 		<attributeTags>
-			<li>Furry</li>			
+			<li>Furry</li>
 		</attributeTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Boar</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Boar_Outline</outlinePath>
@@ -116,6 +116,245 @@
 				<li>gorer</li>
 				<li>mauler</li>
 				<li>razorback</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_AvianHead</defName>
+		<label>avian head</label>
+		<description>A fierce avian head with watchful predatory eyes, a swept feather crest, and a sharp hooked beak capable of punching through flesh.</description>
+		<category>VQEMH_Head</category>
+		<iconPath>UI/Attributes/Head/Attribute_Head_Avian</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>5</commonality>
+		<uiOrder>1</uiOrder>
+		<attributeTags>
+			<li>Feathered</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Heads/BeastHead_Avian</texturePath>
+		<outlinePath>Things/BodyParts/Heads/BeastHead_Avian_Outline</outlinePath>
+		<shaderOverride>CutoutComplex</shaderOverride>
+		<statFactors>
+			<MoveSpeed>1.1</MoveSpeed>
+			<MeleeCooldownFactor>0.9</MeleeCooldownFactor>
+			<VQEMH_HungerRateFactor>1.15</VQEMH_HungerRateFactor>
+		</statFactors>
+		<statOffsets>
+			<ArmorRating_Blunt>-0.05</ArmorRating_Blunt>
+		</statOffsets>
+		<hediffToAdd>VQEMH_AvianHead</hediffToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>avian</li>
+				<li>sharp-eyed</li>
+				<li>crested</li>
+				<li>screeching</li>
+				<li>watchful</li>
+				<li>hooked-beaked</li>
+				<li>predatory</li>
+				<li>shrill</li>
+				<li>alert</li>
+				<li>imperious</li>
+				<li>keen</li>
+			</adjectives>
+			<traits>
+				<li>sharp hooked beak</li>
+				<li>piercing predatory eyes</li>
+				<li>swept feather crest</li>
+				<li>angular skull</li>
+			</traits>
+			<prefixSymbols>
+				<li>beak</li>
+				<li>hawk</li>
+				<li>shriek</li>
+				<li>crest</li>
+				<li>razor</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>beak</li>
+				<li>hawk</li>
+				<li>shriker</li>
+				<li>raptor</li>
+				<li>screecher</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_ChargerHead</defName>
+		<label>charger head</label>
+		<description>A bulky, thick-skinned head with a reinforced brow and a huge forward-pointing horn, built to meet resistance with a devastating headlong impact.</description>
+		<category>VQEMH_Head</category>
+		<iconPath>UI/Attributes/Head/Attribute_Head_Charger</iconPath>
+		<powerLevel>5</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>1</uiOrder>
+		<attributeTags>
+			<li>Leathery</li>
+			<li>Charging</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Heads/BeastHead_Charger</texturePath>
+		<outlinePath>Things/BodyParts/Heads/BeastHead_Charger_Outline</outlinePath>
+		<shaderOverride>CutoutComplex</shaderOverride>
+		<statFactors>
+			<MoveSpeed>1.15</MoveSpeed>
+			<MeleeCooldownFactor>1.1</MeleeCooldownFactor>
+			<VQEMH_HungerRateFactor>1.25</VQEMH_HungerRateFactor>
+		</statFactors>
+		<statOffsets>
+			<ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+		</statOffsets>
+		<hediffToAdd>VQEMH_ChargerHead</hediffToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>horned</li>
+				<li>charging</li>
+				<li>thick-skinned</li>
+				<li>blunt-browed</li>
+				<li>headstrong</li>
+				<li>formidable</li>
+				<li>rampaging</li>
+				<li>relentless</li>
+				<li>brutal</li>
+				<li>battering</li>
+				<li>implacable</li>
+			</adjectives>
+			<traits>
+				<li>huge forward-pointing horn</li>
+				<li>reinforced brow</li>
+				<li>thick folded hide</li>
+				<li>broad heavy skull</li>
+			</traits>
+			<prefixSymbols>
+				<li>horn</li>
+				<li>ram</li>
+				<li>rhino</li>
+				<li>brow</li>
+				<li>batter</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>horn</li>
+				<li>ram</li>
+				<li>charger</li>
+				<li>gorer</li>
+				<li>Basher</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_UrsineHead</defName>
+		<label>ursine head</label>
+		<description>A large bear head with a broad muzzle, dense coarse fur, and powerful jaws, built to withstand punishment and deliver crushing bites.</description>
+		<category>VQEMH_Head</category>
+		<iconPath>UI/Attributes/Head/Attribute_Head_Ursine</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>5</commonality>
+		<uiOrder>1</uiOrder>
+		<attributeTags>
+			<li>Furry</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Heads/BeastHead_Ursine</texturePath>
+		<outlinePath>Things/BodyParts/Heads/BeastHead_Ursine_Outline</outlinePath>
+		<statFactors>
+			<MoveSpeed>0.95</MoveSpeed>
+			<MeleeDamageFactor>1.1</MeleeDamageFactor>
+			<VQEMH_HungerRateFactor>1.25</VQEMH_HungerRateFactor>
+		</statFactors>
+		<statOffsets>
+			<PainShockThreshold>0.15</PainShockThreshold>
+		</statOffsets>
+		<hediffToAdd>VQEMH_UrsineHead</hediffToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>ursine</li>
+				<li>broad-muzzled</li>
+				<li>shaggy</li>
+				<li>ferocious</li>
+				<li>brutish</li>
+				<li>growling</li>
+				<li>heavy-jawed</li>
+				<li>stubborn</li>
+				<li>ravenous</li>
+				<li>savage</li>
+				<li>formidable</li>
+			</adjectives>
+			<traits>
+				<li>broad muzzle</li>
+				<li>crushing jaws</li>
+				<li>dense coarse facial fur</li>
+				<li>small rounded ears</li>
+			</traits>
+			<prefixSymbols>
+				<li>bear</li>
+				<li>grizzle</li>
+				<li>maul</li>
+				<li>growl</li>
+				<li>ursa</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>bear</li>
+				<li>grizzly</li>
+				<li>mauler</li>
+				<li>brute</li>
+				<li>crusher</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_ReptilianHead</defName>
+		<label>reptilian head</label>
+		<description>A dinosaur-like head with a long, heavily scaled skull, a bony brow, and rows of serrated teeth designed to rip large chunks from its prey.</description>
+		<category>VQEMH_Head</category>
+		<iconPath>UI/Attributes/Head/Attribute_Head_Reptilian</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>1</uiOrder>
+		<attributeTags>
+			<li>Scaly</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Heads/BeastHead_Reptilian</texturePath>
+		<outlinePath>Things/BodyParts/Heads/BeastHead_Reptilian_Outline</outlinePath>
+		<statFactors>
+			<MeleeCooldownFactor>1.05</MeleeCooldownFactor>
+			<MeleeDamageFactor>1.1</MeleeDamageFactor>
+			<VQEMH_HungerRateFactor>1.2</VQEMH_HungerRateFactor>
+		</statFactors>
+		<statOffsets>
+			<ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+		</statOffsets>
+		<hediffToAdd>VQEMH_ReptilianHead</hediffToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>reptilian</li>
+				<li>saurian</li>
+				<li>scaled</li>
+				<li>primeval</li>
+				<li>toothy</li>
+				<li>predatory</li>
+				<li>cold-eyed</li>
+				<li>ravenous</li>
+				<li>heavy-jawed</li>
+				<li>savage</li>
+				<li>draconic</li>
+			</adjectives>
+			<traits>
+				<li>serrated teeth</li>
+				<li>long scaled skull</li>
+				<li>bony brow ridges</li>
+				<li>powerful jaw muscles</li>
+			</traits>
+			<prefixSymbols>
+				<li>drake</li>
+				<li>saur</li>
+				<li>scale</li>
+				<li>jaw</li>
+				<li>rend</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>drake</li>
+				<li>saur</li>
+				<li>snapper</li>
+				<li>maw</li>
+				<li>ripper</li>
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
