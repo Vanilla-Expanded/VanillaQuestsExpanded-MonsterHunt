@@ -2,7 +2,7 @@
 <Defs>
 	<ThingDef ParentName="AnimalThingBase">
 		<defName>VQEMH_CanineMonster</defName>
-		<label>canine monster</label>
+		<label>monster</label>
 		<description>This will generate dynamically.</description>
 		<statBases>
 			<MoveSpeed>5.5</MoveSpeed>
@@ -208,6 +208,8 @@
 			<body>QuadrupedAnimalWithPaws</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>4</baseBodySize>
+			<linkedCorpseKind>VQEMH_CanineMonster</linkedCorpseKind>
+			<useMeatFrom>VQEMH_CanineMonster</useMeatFrom>
 			<baseHungerRate>2</baseHungerRate>
 			<baseHealthScale>9</baseHealthScale>
 			<foodType>CarnivoreAnimal, OvivoreAnimal</foodType>
@@ -334,6 +336,8 @@
 			<baseBodySize>5</baseBodySize>
 			<baseHungerRate>2.4</baseHungerRate>
 			<baseHealthScale>10</baseHealthScale>
+			<linkedCorpseKind>VQEMH_CanineMonster</linkedCorpseKind>
+			<useMeatFrom>VQEMH_CanineMonster</useMeatFrom>
 			<foodType>CarnivoreAnimal, OvivoreAnimal</foodType>
 			<trainability>Advanced</trainability>
 			<manhunterOnTameFailChance>0.3</manhunterOnTameFailChance>
