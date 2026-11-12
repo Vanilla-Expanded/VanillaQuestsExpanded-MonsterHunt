@@ -66,6 +66,8 @@
 			<body>QuadrupedAnimalWithPaws</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>3</baseBodySize>
+			<specificMeatDef>VQEMH_Beastflesh</specificMeatDef>
+			<fleshType>VQEMH_Beastflesh</fleshType>
 			<baseHungerRate>0.64</baseHungerRate>
 			<baseHealthScale>2</baseHealthScale>
 			<foodType>CarnivoreAnimal, OvivoreAnimal</foodType>
@@ -210,6 +212,7 @@
 			<baseBodySize>4</baseBodySize>
 			<linkedCorpseKind>VQEMH_CanineMonster</linkedCorpseKind>
 			<useMeatFrom>VQEMH_CanineMonster</useMeatFrom>
+			<fleshType>VQEMH_Beastflesh</fleshType>
 			<baseHungerRate>2</baseHungerRate>
 			<baseHealthScale>9</baseHealthScale>
 			<foodType>CarnivoreAnimal, OvivoreAnimal</foodType>
@@ -337,6 +340,7 @@
 			<baseHungerRate>2.4</baseHungerRate>
 			<baseHealthScale>10</baseHealthScale>
 			<linkedCorpseKind>VQEMH_CanineMonster</linkedCorpseKind>
+			<fleshType>VQEMH_Beastflesh</fleshType>
 			<useMeatFrom>VQEMH_CanineMonster</useMeatFrom>
 			<foodType>CarnivoreAnimal, OvivoreAnimal</foodType>
 			<trainability>Advanced</trainability>
