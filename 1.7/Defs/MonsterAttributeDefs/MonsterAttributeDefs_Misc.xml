@@ -256,4 +256,30 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_PsychicallyDeaf</defName>
+		<label>psychically deaf</label>
+		<description>The beast doesn’t respond to psychic influence.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_PsychicallyDeaf</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Psychic</li>
+		</attributeTags>
+		
+		<statFactors>
+			<PsychicSensitivity>0</PsychicSensitivity>
+		</statFactors>
+		<symbolPacks>
+			<adjectives>
+				<li>psychically-deaf</li>
+			</adjectives>
+			<traits>
+				<li>dull psychic presence</li>
+				<li>muted psychic response</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
 </Defs>
