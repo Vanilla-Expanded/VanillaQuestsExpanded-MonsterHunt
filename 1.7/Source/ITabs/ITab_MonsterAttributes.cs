@@ -156,26 +156,21 @@ namespace VEF.Monsters
             Widgets.DrawMenuSection(rect2);
             float num2 = (rect.width - 12f - 530f - 36f) / 2f;
             curY += num2;
-            int num3 = 0;
-            int num4 = 0;
+
             for (int i = 0; i < count; i++)
             {
-                if (num4 >= 6)
-                {
-                    num4 = 0;
-                    num3++;
-                }
-                else if (i > 0)
-                {
-                    num4++;
-                }
-                Rect rect3 = new Rect(num2 + (float)num4 * 90f + (float)num4 * 6f, curY + (float)num3 * 90f + (float)num3 * 6f, 90f, 90f);
+                int column = i % 6;
+                int row = i / 6;
+
+                Rect rect3 = new Rect(num2 + column * 96f, curY + row * 96f, 90f, 90f);
                 if (containingRect.Overlaps(rect3))
                 {
                     drawer(i, rect3);
                 }
             }
-            curY += (float)(num3 + 1) * 90f + (float)num3 * 6f + num2;
+
+            int num3 = (count - 1) / 6;
+            curY += (num3 + 1) * 90f + num3 * 6f + num2;
 
             if (Event.current.type == EventType.Layout)
             {

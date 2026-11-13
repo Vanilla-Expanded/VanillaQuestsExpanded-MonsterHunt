@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Xml.Linq;
-using VEF.Monsters;
+using VEF.AestheticScaling;
 using Verse;
 using Verse.AI.Group;
 
@@ -33,6 +33,7 @@ namespace VEF.Monsters
                 foreach (StatModifier statModifier in attribute.statFactors)
                 {
                     statModifier.stat.Worker.ClearCacheForThing(pawn);
+                   
                 }
                 foreach (StatModifier statModifier2 in attribute.statOffsets)
                 {

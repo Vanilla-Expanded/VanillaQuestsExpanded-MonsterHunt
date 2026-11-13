@@ -16,6 +16,7 @@
 			<li>Regeneration</li>
 		</exclusionTags>
 		<hediffToAdd>VQEMH_Regeneration</hediffToAdd>
+		<extraDescriptions>Automatically tends all wounds every 16 seconds at 20 to 70% tend quality</extraDescriptions>
 		<symbolPacks>
 			<adjectives>
 				<li>self-regenerating</li>
@@ -41,6 +42,7 @@
 		<exclusionTags>
 			<li>Regeneration</li>
 		</exclusionTags>
+		<extraDescriptions>Automatically tends all wounds every 6 seconds at 20 to 70% tend quality and completely heals 3 random tended wounds</extraDescriptions>
 		<hediffToAdd>VQEMH_StrongRegeneration</hediffToAdd>
 		<symbolPacks>
 			<adjectives>
@@ -81,6 +83,176 @@
 				<li>swift strides</li>
 				<li>tireless pursuit</li>
 				<li>fast</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Hulking</defName>
+		<label>hulking</label>
+		<description>An oversized frame gives the beast greater bulk and tougher body parts.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_Hulking</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>4</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Size</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>Size</li>
+		</exclusionTags>
+		<statFactors>
+			<VEF_BodySize_Multiplier>1.5</VEF_BodySize_Multiplier>
+		</statFactors>
+		<symbolPacks>
+			<adjectives>
+				<li>hulking</li>
+			</adjectives>
+			<traits>
+				<li>oversized frame</li>
+				<li>hulking bulk</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Gargantuan</defName>
+		<label>gargantuan</label>
+		<description>A towering frame turns the beast into an immense, slow-moving threat.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_Gargantuan</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>1</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Size</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>Size</li>
+		</exclusionTags>
+		<statFactors>
+			<VEF_BodySize_Multiplier>2</VEF_BodySize_Multiplier>
+			<MoveSpeed>0.8</MoveSpeed>
+			<VQEMH_HungerRateFactor>2</VQEMH_HungerRateFactor>
+		</statFactors>
+		<hediffToAdd>VQEMH_Gargantuan</hediffToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>gargantuan</li>
+			</adjectives>
+			<traits>
+				<li>towering frame</li>
+				<li>immense bulk</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Powerful</defName>
+		<label>powerful</label>
+		<description>Dense muscles make every natural melee attack hit harder, with a longer recovery between blows.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_Powerful</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>5</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Attacks</li>
+		</attributeTags>
+		<statFactors>
+			<MeleeDamageFactor>1.3</MeleeDamageFactor>
+			<MeleeCooldownFactor>1.1</MeleeCooldownFactor>
+			<VQEMH_HungerRateFactor>1.2</VQEMH_HungerRateFactor>
+		</statFactors>
+		<hediffToAdd>VQEMH_Powerful</hediffToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>muscular</li>
+			</adjectives>
+			<traits>
+				<li>dense muscles</li>
+				<li>powerful blows</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Frenzied</defName>
+		<label>frenzied</label>
+		<description>The beast attacks in a reckless flurry, leaving itself more exposed to damage.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_Frenzied</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Attacks</li>
+		</attributeTags>
+		<statFactors>
+			<IncomingDamageFactor>1.15</IncomingDamageFactor>
+			<MeleeCooldownFactor>0.7</MeleeCooldownFactor>
+			<VQEMH_HungerRateFactor>1.3</VQEMH_HungerRateFactor>
+		</statFactors>
+		<hediffToAdd>VQEMH_Frenzied</hediffToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>frenzied</li>
+			</adjectives>
+			<traits>
+				<li>reckless flurries</li>
+				<li>frenzied movements</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Juggernaut</defName>
+		<label>juggernaut</label>
+		<description>A dense, resilient body absorbs punishment, but moves more slowly.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_Juggernaut</iconPath>
+		<powerLevel>5</powerLevel>
+		<commonality>2</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Defence</li>
+		</attributeTags>
+		<statFactors>
+			<IncomingDamageFactor>0.5</IncomingDamageFactor>
+			<StaggerDurationFactor>0</StaggerDurationFactor>
+		</statFactors>
+		<symbolPacks>
+			<adjectives>
+				<li>juggernaut</li>
+			</adjectives>
+			<traits>
+				<li>dense resilient body</li>
+				<li>implacable advance</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Painless</defName>
+		<label>painless</label>
+		<description>No sensitivity to pain allows the beast to keep fighting through severe injuries.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_Painless</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Pain</li>
+		</attributeTags>
+		<hediffToAdd>VQEMH_Painless</hediffToAdd>
+		<statOffsets>
+			<PainShockThreshold>1</PainShockThreshold>
+		</statOffsets>
+		<statFactors>
+			<VQEMH_PainFactor>0</VQEMH_PainFactor>
+		</statFactors>
+		<symbolPacks>
+			<adjectives>
+				<li>pain-dulled</li>
+			</adjectives>
+			<traits>
+				<li>dulled pain response</li>
+				<li>unflinching aggression</li>
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>

@@ -13,7 +13,6 @@
 		<stages>
 			<li>
 				<becomeVisible>false</becomeVisible>
-				
 			</li>
 		</stages>
 		<comps>
@@ -38,18 +37,16 @@
 		<stages>
 			<li>
 				<becomeVisible>false</becomeVisible>
-				
 			</li>
 		</stages>
 		<comps>
 			<li Class="VEF.AnimalBehaviours.HediffCompProperties_Regeneration">
-				<rateInTicks>360</rateInTicks>		
-				<healRandomXTended>3</healRandomXTended>				
+				<rateInTicks>360</rateInTicks>
+				<healRandomXTended>3</healRandomXTended>
 				<onlyTendButNotHeal>true</onlyTendButNotHeal>
 				<tendMin>0.2</tendMin>
 				<tendMax>0.7</tendMax>
 			</li>
-			
 		</comps>
 	</HediffDef>
 	<HediffDef>
@@ -69,6 +66,77 @@
 				<hungerRateFactor>1.2</hungerRateFactor>
 			</li>
 		</stages>
-		
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_Gargantuan</defName>
+		<label>gargantuan</label>
+		<description>A towering frame turns the beast into an immense, slow-moving threat.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+				<minSeverity>0</minSeverity>
+				<hungerRateFactor>2</hungerRateFactor>
+			</li>
+		</stages>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_Powerful</defName>
+		<label>powerful</label>
+		<description>Dense muscles make every natural melee attack hit harder, with a longer recovery between blows.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+				<minSeverity>0</minSeverity>
+				<hungerRateFactor>1.2</hungerRateFactor>
+			</li>
+		</stages>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_Frenzied</defName>
+		<label>frenzied</label>
+		<description>The beast attacks in a reckless flurry, leaving itself more exposed to damage.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+				<minSeverity>0</minSeverity>
+				<hungerRateFactor>1.3</hungerRateFactor>
+			</li>
+		</stages>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_Painless</defName>
+		<label>painless</label>
+		<description>No sensitivity to pain allows the beast to keep fighting through severe injuries.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+				<minSeverity>0</minSeverity>
+				<painFactor>0</painFactor>
+			</li>
+		</stages>
 	</HediffDef>
 </Defs>

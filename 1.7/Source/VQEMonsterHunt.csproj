@@ -32,6 +32,10 @@
 	   <CopyLocal>false</CopyLocal>
       <Private>False</Private>
     </Reference>
+    <Reference Include="VEF">
+      <HintPath>..\..\..\VanillaExpandedFramework\1.7\Assemblies\VEF.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Waylith">
       <HintPath>..\..\..\..\Waylith.dll</HintPath>
 	   <CopyLocal>false</CopyLocal>
