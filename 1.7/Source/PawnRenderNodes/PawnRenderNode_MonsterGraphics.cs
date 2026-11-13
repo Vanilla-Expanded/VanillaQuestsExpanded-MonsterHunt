@@ -32,7 +32,7 @@ namespace VEF.Monsters
             {
                 CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();            
                
-                MonsterAttributeDef attribute = comp.attributes.FirstOrFallback(x => x.category == Props.category);
+                MonsterAttributeDef attribute = comp.attributes.FirstOrFallback(x => x.category == Props.category && x.doDraw);
 
                 if (attribute != null)
                 {
@@ -71,6 +71,10 @@ namespace VEF.Monsters
                 if (Props.category == InternalDefOf.VQEMH_Tail)
                 {
                     cachedScale = comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Body).Select(x => x.tailAttachmentScale).FirstOrDefault();
+                }
+                if (Props.category == InternalDefOf.VQEMH_Attachment)
+                {
+                    cachedScale = comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Attachment).Select(x => x.genericAttachmentScale).FirstOrDefault();
                 }
             }
             if (cachedScale == 0)

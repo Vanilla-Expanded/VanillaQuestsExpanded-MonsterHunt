@@ -123,6 +123,50 @@
 								</dataWest>
 							</drawData>
 						</li>
+						<li Class="VEF.Monsters.PawnRenderNodeProperties_MonsterGraphics">
+							<debugLabel>Attachment Outline</debugLabel>
+							<nodeClass>VEF.Monsters.PawnRenderNode_MonsterGraphics</nodeClass>
+							<workerClass>VEF.Monsters.PawnRenderNodeWorker_MonsterGraphics_Offset</workerClass>
+							<category>VQEMH_Attachment</category>
+							<graphicType>Outline</graphicType>
+							<useRottenColor>true</useRottenColor>
+							<drawData>
+								<dataNorth>
+									<layer>6</layer>
+								</dataNorth>
+								<dataSouth>
+									<layer>8</layer>
+								</dataSouth>
+								<dataEast>
+									<layer>10</layer>
+								</dataEast>
+								<dataWest>
+									<layer>10</layer>
+								</dataWest>
+							</drawData>
+						</li>
+						<li Class="VEF.Monsters.PawnRenderNodeProperties_MonsterGraphics">
+							<debugLabel>Attachment</debugLabel>
+							<nodeClass>VEF.Monsters.PawnRenderNode_MonsterGraphics</nodeClass>
+							<workerClass>VEF.Monsters.PawnRenderNodeWorker_MonsterGraphics_Offset</workerClass>
+							<category>VQEMH_Attachment</category>
+							<graphicType>Main</graphicType>
+							<useRottenColor>true</useRottenColor>
+							<drawData>
+								<dataNorth>
+									<layer>14</layer>
+								</dataNorth>
+								<dataSouth>
+									<layer>14</layer>
+								</dataSouth>
+								<dataEast>
+									<layer>16</layer>
+								</dataEast>
+								<dataWest>
+									<layer>16</layer>
+								</dataWest>
+							</drawData>
+						</li>
 						<li>
 							<debugLabel>Wounds</debugLabel>
 							<nodeClass>PawnRenderNode_AnimalPart</nodeClass>

@@ -28,11 +28,11 @@ namespace VEF.Monsters
 
         public int uiOrder;
 
-        public List<string> exclusionTags;
+        public List<string> exclusionTags = new List<string>();
 
-        public List<string> prerequisiteTags;
+        public List<string> prerequisiteTags = new List<string>();
 
-        public List<string> attributeTags;
+        public List<string> attributeTags = new List<string>();
 
         public List<StatModifier> statOffsets = new List<StatModifier>();
 
@@ -60,6 +60,10 @@ namespace VEF.Monsters
 
         public float tailAttachmentScale;
 
+        public DrawData genericAttachmentPoints;
+
+        public float genericAttachmentScale = 1;
+
         public ColorInt colorOverride;
 
         public ShaderTypeDef shaderOverride;
@@ -69,6 +73,8 @@ namespace VEF.Monsters
         public AttributeSymbolPack symbolPacks;
 
         public string belongsToPartsPack = "VQE-MonsterHunt";
+
+        public bool doDraw = true;
 
 
         public override IEnumerable<string> ConfigErrors()

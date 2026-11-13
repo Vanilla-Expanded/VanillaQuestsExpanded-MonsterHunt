@@ -15,6 +15,10 @@ namespace VEF.Monsters
 
         public string partsPack = "VQE-MonsterHunt";
 
+        public int maxAmountOfAttributes = 12;
+
+        public bool goManhunterOnSpawn = true;
+
         public CompProperties_MonsterWithAttributes()
         {
             compClass = typeof(CompMonsterWithAttributes);

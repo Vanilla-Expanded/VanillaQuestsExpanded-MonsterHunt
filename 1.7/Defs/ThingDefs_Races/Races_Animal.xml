@@ -20,6 +20,11 @@
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_CanineBody</forcedBodyAttribute>
 			</li>
+			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
+				<message>VQEMH_MonsterNotTameable</message>
+				<sendMessage>true</sendMessage>
+				<goesManhunter>true</goesManhunter>
+			</li>
 		</comps>
 		<tools>
 			<li>
@@ -163,6 +168,11 @@
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_UrsineBody</forcedBodyAttribute>
+			</li>
+			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
+				<message>VQEMH_MonsterNotTameable</message>
+				<sendMessage>true</sendMessage>
+				<goesManhunter>true</goesManhunter>
 			</li>
 		</comps>
 		<tools>
@@ -309,6 +319,11 @@
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_ColossalBody</forcedBodyAttribute>
 			</li>
+			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
+				<message>VQEMH_MonsterNotTameable</message>
+				<sendMessage>true</sendMessage>
+				<goesManhunter>true</goesManhunter>
+			</li>
 		</comps>
 		<tools>
 			<li>
@@ -446,6 +461,11 @@
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_AvianBody</forcedBodyAttribute>
+			</li>
+			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
+				<message>VQEMH_MonsterNotTameable</message>
+				<sendMessage>true</sendMessage>
+				<goesManhunter>true</goesManhunter>
 			</li>
 		</comps>
 		<tools>
@@ -594,6 +614,11 @@
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_MegaBody</forcedBodyAttribute>
 			</li>
+			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
+				<message>VQEMH_MonsterNotTameable</message>
+				<sendMessage>true</sendMessage>
+				<goesManhunter>true</goesManhunter>
+			</li>
 		</comps>
 		<tools>
 			<li>
@@ -724,6 +749,11 @@
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_FelineBody</forcedBodyAttribute>
+			</li>
+			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
+				<message>VQEMH_MonsterNotTameable</message>
+				<sendMessage>true</sendMessage>
+				<goesManhunter>true</goesManhunter>
 			</li>
 		</comps>
 		<tools>
@@ -871,6 +901,11 @@
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_ReptilianBody</forcedBodyAttribute>
 			</li>
+			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
+				<message>VQEMH_MonsterNotTameable</message>
+				<sendMessage>true</sendMessage>
+				<goesManhunter>true</goesManhunter>
+			</li>
 		</comps>
 		<tools>
 			<li>
@@ -1011,6 +1046,11 @@
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_SerpentineBody</forcedBodyAttribute>
+			</li>
+			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
+				<message>VQEMH_MonsterNotTameable</message>
+				<sendMessage>true</sendMessage>
+				<goesManhunter>true</goesManhunter>
 			</li>
 		</comps>
 		<tools>

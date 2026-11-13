@@ -9,5 +9,6 @@
 	<VQEMH_MonsterAttributes>Monster attributes</VQEMH_MonsterAttributes>
 	<VQEMH_MonsterAttributes_Desc>A list of the attributes that modify the characteristics of this monster</VQEMH_MonsterAttributes_Desc>
 	<VQEMH_LeatherType>Leather type</VQEMH_LeatherType>
+	<VQEMH_MonsterNotTameable>The monster refuses to be tamed!</VQEMH_MonsterNotTameable>
 	
 </LanguageData>

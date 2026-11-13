@@ -21,7 +21,13 @@ namespace VEF.Monsters
         public override void PostSpawnSetup(bool respawningAfterLoad)
         {
             base.PostSpawnSetup(respawningAfterLoad);
-           
+
+            if (Props.goManhunterOnSpawn)
+            {
+                Pawn pawn = parent as Pawn;
+                pawn?.mindState.mentalStateHandler.TryStartMentalState(MentalStateDefOf.ManhunterPermanent);
+            }
+
             if (!respawningAfterLoad)
             {
                 if (Props.forcedBodyAttribute != null)

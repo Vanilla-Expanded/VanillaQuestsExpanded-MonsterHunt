@@ -12,6 +12,7 @@
 		<maxSeverity>1.0</maxSeverity>
 		<stages>
 			<li>
+				<becomeVisible>false</becomeVisible>
 				<minSeverity>0</minSeverity>
 				<hungerRateFactor>1.2</hungerRateFactor>
 			</li>
@@ -63,6 +64,7 @@
 		<maxSeverity>1.0</maxSeverity>
 		<stages>
 			<li>
+				<becomeVisible>false</becomeVisible>
 				<minSeverity>0</minSeverity>
 				<hungerRateFactor>1.2</hungerRateFactor>
 			</li>
@@ -108,6 +110,7 @@
 		<maxSeverity>1.0</maxSeverity>
 		<stages>
 			<li>
+				<becomeVisible>false</becomeVisible>
 				<minSeverity>0</minSeverity>
 				<hungerRateFactor>1.15</hungerRateFactor>
 			</li>
@@ -161,6 +164,7 @@
 		<maxSeverity>1.0</maxSeverity>
 		<stages>
 			<li>
+				<becomeVisible>false</becomeVisible>
 				<minSeverity>0</minSeverity>
 				<hungerRateFactor>1.25</hungerRateFactor>
 			</li>
@@ -214,6 +218,7 @@
 		<maxSeverity>1.0</maxSeverity>
 		<stages>
 			<li>
+				<becomeVisible>false</becomeVisible>
 				<minSeverity>0</minSeverity>
 				<hungerRateFactor>1.25</hungerRateFactor>
 			</li>
@@ -267,6 +272,7 @@
 		<maxSeverity>1.0</maxSeverity>
 		<stages>
 			<li>
+				<becomeVisible>false</becomeVisible>
 				<minSeverity>0</minSeverity>
 				<hungerRateFactor>1.2</hungerRateFactor>
 			</li>
@@ -312,6 +318,7 @@
 		<maxSeverity>1.0</maxSeverity>
 		<stages>
 			<li>
+				<becomeVisible>false</becomeVisible>
 				<minSeverity>0</minSeverity>
 				<hungerRateFactor>1.2</hungerRateFactor>
 			</li>
@@ -357,6 +364,7 @@
 		<maxSeverity>1.0</maxSeverity>
 		<stages>
 			<li>
+				<becomeVisible>false</becomeVisible>
 				<minSeverity>0</minSeverity>
 				<hungerRateFactor>1.4</hungerRateFactor>
 			</li>
@@ -412,6 +420,7 @@
 		<maxSeverity>1.0</maxSeverity>
 		<stages>
 			<li>
+				<becomeVisible>false</becomeVisible>
 				<minSeverity>0</minSeverity>
 				<hungerRateFactor>1.3</hungerRateFactor>
 			</li>
@@ -475,6 +484,7 @@
 		<maxSeverity>1.0</maxSeverity>
 		<stages>
 			<li>
+				<becomeVisible>false</becomeVisible>
 				<minSeverity>0</minSeverity>
 				<hungerRateFactor>1.1</hungerRateFactor>
 			</li>
