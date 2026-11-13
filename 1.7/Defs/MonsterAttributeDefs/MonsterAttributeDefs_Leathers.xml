@@ -609,4 +609,294 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Steelscale</defName>
+		<label>steelscale</label>
+		<description>Overlapping scales of dull grey steel. Provides dependable protection against cuts and impacts, with moderate resistance to heat.</description>
+		<category>VQEMH_Leather</category>
+		<attributeTags>
+			<li>Scaly</li>
+		</attributeTags>
+		<iconPath>UI/Attributes/Leather/Attribute_Scales_Steelscale</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(105, 105, 105)</colorOverride>
+		<leatherOverride>Steel</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.6</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.6</ArmorRating_Heat>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>steelscaled</li>
+			</adjectives>
+			<traits>
+				<li>overlapping steel scales</li>
+				<li>dull metallic plates</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Plasteelscale</defName>
+		<label>plasteelscale</label>
+		<description>Pale metallic scales reinforced with plasteel. Exceptionally durable and highly resistant to both physical blows and heat.</description>
+		<category>VQEMH_Leather</category>
+		<attributeTags>
+			<li>Scaly</li>
+		</attributeTags>
+		<iconPath>UI/Attributes/Leather/Attribute_Scales_Plasteelscale</iconPath>
+		<powerLevel>5</powerLevel>
+		<commonality>1</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(160, 178, 181)</colorOverride>
+		<leatherOverride>Plasteel</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>1.68</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.84</ArmorRating_Blunt>
+			<ArmorRating_Heat>1</ArmorRating_Heat>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>plasteelscaled</li>
+			</adjectives>
+			<traits>
+				<li>pale plasteel scales</li>
+				<li>exceptionally durable metallic plates</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Granitescale</defName>
+		<label>granitescale</label>
+		<description>Thick, interlocking scales of hard granite. Provides the strongest physical protection among ordinary stone scales and excellent resistance to heat.</description>
+		<category>VQEMH_Leather</category>
+		<attributeTags>
+			<li>Scaly</li>
+		</attributeTags>
+		<iconPath>UI/Attributes/Leather/Attribute_Scales_Granitescale</iconPath>
+		<powerLevel>4</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(105, 95, 97)</colorOverride>
+		<leatherOverride>BlocksGranite</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.51</ArmorRating_Blunt>
+			<ArmorRating_Heat>1</ArmorRating_Heat>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>granitescaled</li>
+			</adjectives>
+			<traits>
+				<li>hard granite scales</li>
+				<li>thick interlocking stone plates</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Marblescale</defName>
+		<label>marblescale</label>
+		<description>Smooth, pale scales of veined marble. Less durable than granite, but still provides substantial protection and excellent resistance to heat.</description>
+		<category>VQEMH_Leather</category>
+		<attributeTags>
+			<li>Scaly</li>
+		</attributeTags>
+		<iconPath>UI/Attributes/Leather/Attribute_Scales_Marblescale</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(132, 135, 132)</colorOverride>
+		<leatherOverride>BlocksMarble</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.72</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+			<ArmorRating_Heat>1</ArmorRating_Heat>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>marblescaled</li>
+			</adjectives>
+			<traits>
+				<li>pale marble scales</li>
+				<li>smooth veined stone plates</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Sandstonescale</defName>
+		<label>sandstonescale</label>
+		<description>Coarse, earthy scales of layered sandstone. Offers solid protection and excellent resistance to heat, though individual scales can chip under repeated blows.</description>
+		<category>VQEMH_Leather</category>
+		<attributeTags>
+			<li>Scaly</li>
+		</attributeTags>
+		<iconPath>UI/Attributes/Leather/Attribute_Scales_Sandstonescale</iconPath>
+		<powerLevel>4</powerLevel>
+		<commonality>4</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(126, 104, 94)</colorOverride>
+		<leatherOverride>BlocksSandstone</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.84</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.42</ArmorRating_Blunt>
+			<ArmorRating_Heat>1</ArmorRating_Heat>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>sandstonescaled</li>
+			</adjectives>
+			<traits>
+				<li>coarse sandstone scales</li>
+				<li>earthy layered plates</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Slatescale</defName>
+		<label>slatescale</label>
+		<description>Dark, flat scales of layered slate. Deflects cuts and resists heat, but the thin stone layers can split under heavy impacts.</description>
+		<category>VQEMH_Leather</category>
+		<attributeTags>
+			<li>Scaly</li>
+		</attributeTags>
+		<iconPath>UI/Attributes/Leather/Attribute_Scales_Slatescale</iconPath>
+		<powerLevel>4</powerLevel>
+		<commonality>4</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(70, 70, 70)</colorOverride>
+		<leatherOverride>BlocksSlate</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.78</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.39</ArmorRating_Blunt>
+			<ArmorRating_Heat>1</ArmorRating_Heat>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>slatescaled</li>
+			</adjectives>
+			<traits>
+				<li>dark slate scales</li>
+				<li>flat layered stone plates</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Goldscale</defName>
+		<label>goldscale</label>
+		<description>Gleaming golden scales covering the beast. The soft metal offers modest physical protection and some resistance to heat, while making the hide exceptionally valuable.</description>
+		<category>VQEMH_Leather</category>
+		<attributeTags>
+			<li>Scaly</li>
+		</attributeTags>
+		<iconPath>UI/Attributes/Leather/Attribute_Scales_Goldscale</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>1</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(255, 235, 122)</colorOverride>
+		<leatherOverride>Gold</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.36</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.18</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.6</ArmorRating_Heat>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>goldscaled</li>
+			</adjectives>
+			<traits>
+				<li>gleaming gold scales</li>
+				<li>soft golden plates</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Silverscale</defName>
+		<label>silverscale</label>
+		<description>Closely overlapping scales of pale silver. Slightly tougher than gold scales, with moderate protection against attacks and heat.</description>
+		<category>VQEMH_Leather</category>
+		<attributeTags>
+			<li>Scaly</li>
+		</attributeTags>
+		<iconPath>UI/Attributes/Leather/Attribute_Scales_Silverscale</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>2</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(180, 173, 150)</colorOverride>
+		<leatherOverride>Silver</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.42</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.21</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.6</ArmorRating_Heat>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>silverscaled</li>
+			</adjectives>
+			<traits>
+				<li>pale silver scales</li>
+				<li>overlapping silver plates</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Jadescale</defName>
+		<label>jadescale</label>
+		<description>Polished green scales of dense jade. Their brittle construction offers limited physical protection, but excellent resistance to heat.</description>
+		<category>VQEMH_Leather</category>
+		<attributeTags>
+			<li>Scaly</li>
+		</attributeTags>
+		<iconPath>UI/Attributes/Leather/Attribute_Scales_Jadescale</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>2</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(85, 118, 69)</colorOverride>
+		<leatherOverride>Jade</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.3</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+			<ArmorRating_Heat>1</ArmorRating_Heat>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>jadescaled</li>
+			</adjectives>
+			<traits>
+				<li>polished jade scales</li>
+				<li>brittle green stone plates</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef MayRequire="Ludeon.RimWorld.Odyssey">
+		<defName>VQEMH_Obsidianscale</defName>
+		<label>obsidianscale</label>
+		<description>Glossy black scales of volcanic obsidian. The glassy plates are brittle under impact, but provide excellent resistance to heat.</description>
+		<category>VQEMH_Leather</category>
+		<attributeTags>
+			<li>Scaly</li>
+		</attributeTags>
+		<iconPath>UI/Attributes/Leather/Attribute_Scales_Obsidianscale</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>2</commonality>
+		<uiOrder>3</uiOrder>
+		<colorOverride>(50, 50, 50)</colorOverride>
+		<leatherOverride>Obsidian</leatherOverride>
+		<statOffsets>
+			<ArmorRating_Sharp>0.3</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+			<ArmorRating_Heat>1</ArmorRating_Heat>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>obsidianscaled</li>
+			</adjectives>
+			<traits>
+				<li>glossy obsidian scales</li>
+				<li>brittle black glassy plates</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
 </Defs>
