@@ -74,8 +74,6 @@ namespace VEF.Monsters
 
         public string belongsToPartsPack = "VQE-MonsterHunt";
 
-        public bool doDraw = true;
-
 
         public override IEnumerable<string> ConfigErrors()
         {

@@ -32,7 +32,7 @@ namespace VEF.Monsters
             {
                 CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();            
                
-                MonsterAttributeDef attribute = comp.attributes.FirstOrFallback(x => x.category == Props.category && x.doDraw);
+                MonsterAttributeDef attribute = comp.attributes.FirstOrFallback(x => x.category == Props.category);
 
                 if (attribute != null)
                 {

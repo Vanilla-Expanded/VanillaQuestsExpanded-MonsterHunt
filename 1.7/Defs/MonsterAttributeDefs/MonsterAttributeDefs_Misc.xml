@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Regeneration</defName>
+		<label>regeneration</label>
+		<description>Coagulating factors in the blood that periodically stop the bleeding from the wounds, preventing the beast from bleeding out.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_Regeneration</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>4</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Regeneration</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>Regeneration</li>
+		</exclusionTags>
+		<hediffToAdd>VQEMH_Regeneration</hediffToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>self-regenerating</li>
+			</adjectives>
+			<traits>
+				<li>natural wound regeneration</li>
+				<li>regeneration ability</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_StrongRegeneration</defName>
+		<label>strong regeneration</label>
+		<description>Incredibly strong coagulating factors in the blood that stop the bleeding from the wounds, preventing the beast from bleeding out and actively regenerating wounded body parts.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_StrongRegeneration</iconPath>
+		<powerLevel>5</powerLevel>
+		<commonality>2</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Regeneration</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>Regeneration</li>
+		</exclusionTags>
+		<hediffToAdd>VQEMH_StrongRegeneration</hediffToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>self-regenerating</li>
+			</adjectives>
+			<traits>
+				<li>rapid wound regeneration</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Agile</defName>
+		<label>agile</label>
+		<description>Long, efficient strides allow the beast to pursue prey at a much greater speed.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_Agile</iconPath>
+		<powerLevel>4</powerLevel>
+		<commonality>5</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Speed</li>
+		</attributeTags>
+		<hediffToAdd>VQEMH_Agile</hediffToAdd>
+		<statFactors>
+			<MoveSpeed>1.7</MoveSpeed>
+			<VQEMH_HungerRateFactor>1.2</VQEMH_HungerRateFactor>
+			<StaggerDurationFactor>0.75</StaggerDurationFactor>
+		</statFactors>
+		<statOffsets>
+			<MeleeDodgeChance>10</MeleeDodgeChance>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>fleet-footed</li>
+				<li>agile</li>
+			</adjectives>
+			<traits>
+				<li>swift strides</li>
+				<li>tireless pursuit</li>
+				<li>fast</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+</Defs>

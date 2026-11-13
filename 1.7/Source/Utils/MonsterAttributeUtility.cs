@@ -176,7 +176,7 @@ namespace VEF.Monsters
 
             while(powerLevelBudget>0 && comp.attributes.Count < comp.Props.maxAmountOfAttributes)
             {
-                List<MonsterAttributeDef> possibleMiscsInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.powerLevel <= powerLevelBudget &&
+                List<MonsterAttributeDef> possibleMiscsInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => !comp.attributes.Contains(x) &&x.powerLevel <= powerLevelBudget &&
                 (x.category == InternalDefOf.VQEMH_Misc|| x.category == InternalDefOf.VQEMH_Attachment) && x.belongsToPartsPack == comp.Props.partsPack
                 && collatedTags.ContainsNone(x.exclusionTags) && collatedTags.ContainsAll(x.prerequisiteTags)).ToList();
                 if (possibleMiscsInBudget.Count > 0)
