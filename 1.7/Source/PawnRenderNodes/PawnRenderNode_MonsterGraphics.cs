@@ -1,8 +1,10 @@
 ﻿using RimWorld;
+using RimWorld.Planet;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
+using VEF.AestheticScaling;
 using VEF.AnimalBehaviours;
 using Verse;
 
@@ -21,19 +23,24 @@ namespace VEF.Monsters
 
         public string cachedTexPath;
 
-        public float cachedScale=0;
+        public float cachedScale = 0;
 
-        public Color cachedColor=Color.white;
+        public Color cachedColor = Color.white;
 
-        public ShaderTypeDef cachedShader;     
+        public ShaderTypeDef cachedShader;
 
         public string PartGraphic(Pawn pawn)
         {
             if (cachedTexPath.NullOrEmpty())
             {
-                CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();            
-               
-                MonsterAttributeDef attribute = comp.attributes.FirstOrFallback(x => x.category == Props.category);
+                CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();
+                MonsterAttributeDef attribute;
+                List<MonsterAttributeDef> attributes = comp.attributes.Where(x => x.category == Props.category).ToList();
+                if (attributes.Count > 0)
+                {
+                    attribute = attributes[Props.partIndex - 1];
+                }
+                else attribute = null;
 
                 if (attribute != null)
                 {
@@ -49,33 +56,33 @@ namespace VEF.Monsters
                     {
                         cachedShader = attribute.shaderOverride;
                     }
-                }              
+                }
 
             }
             if (cachedTexPath.NullOrEmpty())
             {
                 cachedTexPath = "Invalid";
             }
-           
+
             return cachedTexPath;
         }
 
         public float PartScale(Pawn pawn)
         {
-            if (cachedScale==0)
+            if (cachedScale == 0)
             {
                 CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();
                 if (Props.category == InternalDefOf.VQEMH_Head)
                 {
-                    cachedScale = comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Body).Select(x => x.headAttachmentScale).FirstOrDefault();
+                    return comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Body).Select(x => x.headAttachmentScale).FirstOrDefault();
                 }
                 if (Props.category == InternalDefOf.VQEMH_Tail)
                 {
-                    cachedScale = comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Body).Select(x => x.tailAttachmentScale).FirstOrDefault();
+                    return comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Body).Select(x => x.tailAttachmentScale).FirstOrDefault();
                 }
                 if (Props.category == InternalDefOf.VQEMH_Attachment)
                 {
-                    cachedScale = comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Attachment).Select(x => x.genericAttachmentScale).FirstOrDefault();
+                    return comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Attachment).Select(x => x.genericAttachmentScale).FirstOrDefault();
                 }
             }
             if (cachedScale == 0)
@@ -92,7 +99,7 @@ namespace VEF.Monsters
                 CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();
                 cachedColor = comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Leather).Select(x => x.colorOverride).FirstOrDefault().ToColor;
             }
-            
+
             return cachedColor;
         }
 
@@ -108,8 +115,9 @@ namespace VEF.Monsters
 
             PawnKindLifeStage curKindLifeStage = pawn.ageTracker.CurKindLifeStage;
             Graphic OGgraphic = pawn.ageTracker.CurKindLifeStage.bodyGraphicData.Graphic;
+            float extraOutlineScale = Props.tagDef == InternalDefOf.Root ? pawn.GetCachePrePatched().bodyRenderSize : 1;
 
-            Graphic graphic = GraphicDatabase.Get<Graphic_Multi>(partGraphic, cachedShader!=null? cachedShader.Shader:OGgraphic.Shader, PartScale(pawn)* OGgraphic.drawSize, PartColor(pawn));
+            Graphic graphic = GraphicDatabase.Get<Graphic_Multi>(partGraphic, cachedShader != null ? cachedShader.Shader : OGgraphic.Shader, PartScale(pawn) * OGgraphic.drawSize* extraOutlineScale, PartColor(pawn));
             if ((pawn.Dead || (pawn.IsMutant && pawn.mutant.Def.useCorpseGraphics)) && curKindLifeStage.corpseGraphicData != null)
             {
                 graphic = ((pawn.gender == Gender.Female && curKindLifeStage.femaleCorpseGraphicData != null) ? curKindLifeStage.femaleCorpseGraphicData.Graphic.GetColoredVersion(curKindLifeStage.femaleCorpseGraphicData.Graphic.Shader, graphic.Color, graphic.ColorTwo) : curKindLifeStage.corpseGraphicData.Graphic.GetColoredVersion(curKindLifeStage.corpseGraphicData.Graphic.Shader, graphic.Color, graphic.ColorTwo));

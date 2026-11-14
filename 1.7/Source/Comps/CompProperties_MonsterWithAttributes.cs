@@ -11,13 +11,17 @@ namespace VEF.Monsters
     {
         public MonsterAttributeDef forcedBodyAttribute;
 
-        public List<MonsterAttributeDef> extraForcedAttributes;
-
         public string partsPack = "VQE-MonsterHunt";
 
         public int maxAmountOfAttributes = 12;
 
         public bool goManhunterOnSpawn = true;
+
+        public int headAmount = 1;
+
+        public int tailAmount = 1;
+
+        public int attachmentAmount = 1;
 
         public CompProperties_MonsterWithAttributes()
         {

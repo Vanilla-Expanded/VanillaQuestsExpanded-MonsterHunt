@@ -282,4 +282,82 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_ThickBlooded</defName>
+		<label>thick-blooded</label>
+		<description>Unusually viscous blood slows the rate at which injuries drain the beast’s blood supply.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_ThickBlooded</iconPath>
+		<powerLevel>1</powerLevel>
+		<commonality>4</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Blood</li>
+		</attributeTags>
+		<hediffToAdd>VQEMH_ThickBlooded</hediffToAdd>
+		<statFactors>
+			<VQEMH_BleedFactor>0.25</VQEMH_BleedFactor>
+		</statFactors>
+		<symbolPacks>
+			<adjectives>
+				<li>thick-blooded</li>
+			</adjectives>
+			<traits>
+				<li>thick blood</li>
+				<li>slow bleeding</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Tireless</defName>
+		<label>tireless</label>
+		<description>The beast requires no further rest and recovers quickly from damage-induced stagger.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_Tireless</iconPath>
+		<powerLevel>1</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Endurance</li>
+		</attributeTags>
+		<hediffToAdd>VQEMH_Tireless</hediffToAdd>
+		<statFactors>
+			<VQEMH_HungerRateFactor>1.2</VQEMH_HungerRateFactor>
+			<RestFallRateFactor>0</RestFallRateFactor>
+			<StaggerDurationFactor>0.5</StaggerDurationFactor>
+		</statFactors>
+		<symbolPacks>
+			<adjectives>
+				<li>tireless</li>
+			</adjectives>
+			<traits>
+				<li>tireless movements</li>
+				<li>relentless endurance</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_BloodFrenzy</defName>
+		<label>blood frenzy</label>
+		<description>The smell of fresh blood drives the beast into a predatory rush.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_BloodFrenzy</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Blood</li>
+		</attributeTags>
+		<hediffToAdd>VQEMH_BloodFrenzy_Controller</hediffToAdd>
+		
+		<symbolPacks>
+			<adjectives>
+				<li>blood-frenzied</li>
+			</adjectives>
+			<traits>
+				<li>blood-driven aggression</li>
+				<li>restless pursuit</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
 </Defs>

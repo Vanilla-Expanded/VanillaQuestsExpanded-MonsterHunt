@@ -139,4 +139,89 @@
 			</li>
 		</stages>
 	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_ThickBlooded</defName>
+		<label>thick-blooded</label>
+		<description>Unusually viscous blood slows the rate at which injuries drain the beast’s blood supply.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+				<minSeverity>0</minSeverity>
+				<totalBleedFactor>0.25</totalBleedFactor>
+			</li>
+		</stages>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_Tireless</defName>
+		<label>tireless</label>
+		<description>The beast requires no further rest and recovers quickly from damage-induced stagger.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+				<minSeverity>0</minSeverity>
+				<hungerRateFactor>1.2</hungerRateFactor>
+			</li>
+		</stages>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_BloodFrenzy_Controller</defName>
+		<label>blood frenzy</label>
+		<description>The smell of fresh blood drives the beast into a predatory rush.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+			</li>
+		</stages>
+		<comps>
+			<li Class="VEF.AnimalBehaviours.HediffCompProperties_HediffCauserByOthersBleeding">
+				<radius>10</radius>
+				<tickInterval>100</tickInterval>
+				<newHediff>VQEMH_BloodFrenzy</newHediff>
+			</li>
+		</comps>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_BloodFrenzy</defName>
+		<label>blood frenzy</label>
+		<description>The scent of blood is making the beast agitated and a lot more aggressive.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<statFactors>
+					<MoveSpeed>1.5</MoveSpeed>
+					<MeleeDamageFactor>1.2</MeleeDamageFactor>
+				</statFactors>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_DisappearsOnDeath"/>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>7500</disappearsAfterTicks>
+				<showRemainingTime>true</showRemainingTime>
+			</li>
+		</comps>
+	</HediffDef>
 </Defs>

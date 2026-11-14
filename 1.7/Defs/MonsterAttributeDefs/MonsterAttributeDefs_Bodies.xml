@@ -17,35 +17,39 @@
 		<texturePath>Things/BodyParts/Bodies/BeastBody_Canine</texturePath>
 		<outlinePath>Things/BodyParts/Bodies/BeastBody_Canine_Outline</outlinePath>
 		<headAttachmentPoints>
-			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
-			<dataNorth>
-				<offset>(0, 0, 0.625)</offset>
-			</dataNorth>
-			<dataSouth>
-				<offset>(0, 0, -0.2)</offset>
-			</dataSouth>
-			<dataEast>
-				<offset>(0.8, 0, 0.3)</offset>
-			</dataEast>
-			<dataWest>
-				<offset>(-0.8, 0, 0.3)</offset>
-			</dataWest>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 0.625)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, -0.2)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(0.8, 0, 0.3)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.8, 0, 0.3)</offset>
+				</dataWest>
+			</li>
 		</headAttachmentPoints>
 		<headAttachmentScale>0.7</headAttachmentScale>
 		<tailAttachmentPoints>
-			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
-			<dataNorth>
-				<offset>(0, 0, -0.625)</offset>
-			</dataNorth>
-			<dataSouth>
-				<offset>(0, 0, 0.625)</offset>
-			</dataSouth>
-			<dataEast>
-				<offset>(-1, 0, -0.21875)</offset>
-			</dataEast>
-			<dataWest>
-				<offset>(1, 0, -0.21875)</offset>
-			</dataWest>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, -0.625)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.625)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(-1, 0, -0.21875)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(1, 0, -0.21875)</offset>
+				</dataWest>
+			</li>
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.75</tailAttachmentScale>
 		<symbolPacks>
@@ -101,35 +105,39 @@
 		<texturePath>Things/BodyParts/Bodies/BeastBody_Ursine</texturePath>
 		<outlinePath>Things/BodyParts/Bodies/BeastBody_Ursine_Outline</outlinePath>
 		<headAttachmentPoints>
-			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
-			<dataNorth>
-				<offset>(0, 0, 1)</offset>
-			</dataNorth>
-			<dataSouth>
-				<offset>(0, 0, 0)</offset>
-			</dataSouth>
-			<dataEast>
-				<offset>(1, 0, 0.65)</offset>
-			</dataEast>
-			<dataWest>
-				<offset>(-1, 0, 0.65)</offset>
-			</dataWest>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 1)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(1, 0, 0.65)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-1, 0, 0.65)</offset>
+				</dataWest>
+			</li>
 		</headAttachmentPoints>
 		<headAttachmentScale>0.65</headAttachmentScale>
 		<tailAttachmentPoints>
-			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
-			<dataNorth>
-				<offset>(0, 0, -1)</offset>
-			</dataNorth>
-			<dataSouth>
-				<offset>(0, 0, 1)</offset>
-			</dataSouth>
-			<dataEast>
-				<offset>(-1.2, 0, -0.35)</offset>
-			</dataEast>
-			<dataWest>
-				<offset>(1.2, 0, -0.35)</offset>
-			</dataWest>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, -1)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 1)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(-1.2, 0, -0.35)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(1.2, 0, -0.35)</offset>
+				</dataWest>
+			</li>
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.75</tailAttachmentScale>
 		<symbolPacks>
@@ -185,35 +193,39 @@
 		<texturePath>Things/BodyParts/Bodies/BeastBody_Colossal</texturePath>
 		<outlinePath>Things/BodyParts/Bodies/BeastBody_Colossal_Outline</outlinePath>
 		<headAttachmentPoints>
-			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
-			<dataNorth>
-				<offset>(0, 0, 1.52)</offset>
-			</dataNorth>
-			<dataSouth>
-				<offset>(0, 0, 1.44)</offset>
-			</dataSouth>
-			<dataEast>
-				<offset>(0.88, 0, 1.68)</offset>
-			</dataEast>
-			<dataWest>
-				<offset>(-0.88, 0, 1.68)</offset>
-			</dataWest>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 1.52)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 1.44)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(0.88, 0, 1.68)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.88, 0, 1.68)</offset>
+				</dataWest>
+			</li>
 		</headAttachmentPoints>
 		<headAttachmentScale>0.8</headAttachmentScale>
 		<tailAttachmentPoints>
-			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
-			<dataNorth>
-				<offset>(0, 0, -0.8)</offset>
-			</dataNorth>
-			<dataSouth>
-				<offset>(0, 0, 0.8)</offset>
-			</dataSouth>
-			<dataEast>
-				<offset>(-1.76, 0, -0.28)</offset>
-			</dataEast>
-			<dataWest>
-				<offset>(1.76, 0, -0.28)</offset>
-			</dataWest>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, -0.8)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.8)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(-1.76, 0, -0.28)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(1.76, 0, -0.28)</offset>
+				</dataWest>
+			</li>
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.75</tailAttachmentScale>
 		<symbolPacks>
@@ -269,35 +281,39 @@
 		<texturePath>Things/BodyParts/Bodies/BeastBody_Avian</texturePath>
 		<outlinePath>Things/BodyParts/Bodies/BeastBody_Avian_Outline</outlinePath>
 		<headAttachmentPoints>
-			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
-			<dataNorth>
-				<offset>(0, 0, 1)</offset>
-			</dataNorth>
-			<dataSouth>
-				<offset>(0, 0, .5)</offset>
-			</dataSouth>
-			<dataEast>
-				<offset>(1, 0, 0.85)</offset>
-			</dataEast>
-			<dataWest>
-				<offset>(-1, 0, 0.85)</offset>
-			</dataWest>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 1)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, .5)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(1, 0, 0.85)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-1, 0, 0.85)</offset>
+				</dataWest>
+			</li>
 		</headAttachmentPoints>
 		<headAttachmentScale>0.9</headAttachmentScale>
 		<tailAttachmentPoints>
-			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
-			<dataNorth>
-				<offset>(0, 0, -1)</offset>
-			</dataNorth>
-			<dataSouth>
-				<offset>(0, 0, 1)</offset>
-			</dataSouth>
-			<dataEast>
-				<offset>(-1.2, 0, -0.35)</offset>
-			</dataEast>
-			<dataWest>
-				<offset>(1.2, 0, -0.35)</offset>
-			</dataWest>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, -1)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 1)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(-1.2, 0, -0.35)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(1.2, 0, -0.35)</offset>
+				</dataWest>
+			</li>
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.9</tailAttachmentScale>
 		<symbolPacks>
@@ -353,35 +369,39 @@
 		<texturePath>Things/BodyParts/Bodies/BeastBody_Mega</texturePath>
 		<outlinePath>Things/BodyParts/Bodies/BeastBody_Mega_Outline</outlinePath>
 		<headAttachmentPoints>
-			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
-			<dataNorth>
-				<offset>(0, 0, 0.756)</offset>
-			</dataNorth>
-			<dataSouth>
-				<offset>(0, 0, 0.315)</offset>
-			</dataSouth>
-			<dataEast>
-				<offset>(1.5, 0, 0.5355)</offset>
-			</dataEast>
-			<dataWest>
-				<offset>(-1.5, 0, 0.5355)</offset>
-			</dataWest>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 0.756)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.315)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(1.5, 0, 0.5355)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-1.5, 0, 0.5355)</offset>
+				</dataWest>
+			</li>
 		</headAttachmentPoints>
 		<headAttachmentScale>0.8</headAttachmentScale>
 		<tailAttachmentPoints>
-			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
-			<dataNorth>
-				<offset>(0, 0, -0.63)</offset>
-			</dataNorth>
-			<dataSouth>
-				<offset>(0, 0, 0.63)</offset>
-			</dataSouth>
-			<dataEast>
-				<offset>(-1.512, 0, -0.2205)</offset>
-			</dataEast>
-			<dataWest>
-				<offset>(1.512, 0, -0.2205)</offset>
-			</dataWest>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, -0.63)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.63)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(-1.512, 0, -0.2205)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(1.512, 0, -0.2205)</offset>
+				</dataWest>
+			</li>
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.9</tailAttachmentScale>
 		<symbolPacks>
@@ -437,35 +457,39 @@
 		<texturePath>Things/BodyParts/Bodies/BeastBody_Feline</texturePath>
 		<outlinePath>Things/BodyParts/Bodies/BeastBody_Feline_Outline</outlinePath>
 		<headAttachmentPoints>
-			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
-			<dataNorth>
-				<offset>(0, 0, 0.75)</offset>
-			</dataNorth>
-			<dataSouth>
-				<offset>(0, 0, -.5)</offset>
-			</dataSouth>
-			<dataEast>
-				<offset>(0.95, 0, 0.25)</offset>
-			</dataEast>
-			<dataWest>
-				<offset>(-0.95, 0, 0.25)</offset>
-			</dataWest>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 0.75)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, -.5)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(0.95, 0, 0.25)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.95, 0, 0.25)</offset>
+				</dataWest>
+			</li>
 		</headAttachmentPoints>
 		<headAttachmentScale>0.7</headAttachmentScale>
 		<tailAttachmentPoints>
-			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
-			<dataNorth>
-				<offset>(0, 0, -1)</offset>
-			</dataNorth>
-			<dataSouth>
-				<offset>(0, 0, 0.5)</offset>
-			</dataSouth>
-			<dataEast>
-				<offset>(-1.3, 0, -0.2)</offset>
-			</dataEast>
-			<dataWest>
-				<offset>(1.3, 0, -0.2)</offset>
-			</dataWest>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, -1)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.5)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(-1.3, 0, -0.2)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(1.3, 0, -0.2)</offset>
+				</dataWest>
+			</li>
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.7</tailAttachmentScale>
 		<symbolPacks>
@@ -521,35 +545,39 @@
 		<texturePath>Things/BodyParts/Bodies/BeastBody_Reptilian</texturePath>
 		<outlinePath>Things/BodyParts/Bodies/BeastBody_Reptilian_Outline</outlinePath>
 		<headAttachmentPoints>
-			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
-			<dataNorth>
-				<offset>(0, 0, 0.75)</offset>
-			</dataNorth>
-			<dataSouth>
-				<offset>(0, 0, 0.3)</offset>
-			</dataSouth>
-			<dataEast>
-				<offset>(1.45, 0, 0.75)</offset>
-			</dataEast>
-			<dataWest>
-				<offset>(-1.45, 0, 0.75)</offset>
-			</dataWest>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 0.75)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.3)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(1.45, 0, 0.75)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-1.45, 0, 0.75)</offset>
+				</dataWest>
+			</li>
 		</headAttachmentPoints>
 		<headAttachmentScale>0.7</headAttachmentScale>
 		<tailAttachmentPoints>
-			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
-			<dataNorth>
-				<offset>(0, 0, -1)</offset>
-			</dataNorth>
-			<dataSouth>
-				<offset>(0, 0, 0.5)</offset>
-			</dataSouth>
-			<dataEast>
-				<offset>(-1.7, 0, -0.5)</offset>
-			</dataEast>
-			<dataWest>
-				<offset>(1.7, 0, -0.5)</offset>
-			</dataWest>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, -1)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.5)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(-1.7, 0, -0.5)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(1.7, 0, -0.5)</offset>
+				</dataWest>
+			</li>
 		</tailAttachmentPoints>
 		<tailAttachmentScale>1</tailAttachmentScale>
 		<symbolPacks>
@@ -604,19 +632,21 @@
 		<texturePath>Things/BodyParts/Bodies/BeastBody_Serpentine</texturePath>
 		<outlinePath>Things/BodyParts/Bodies/BeastBody_Serpentine_Outline</outlinePath>
 		<headAttachmentPoints>
-			<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
-			<dataNorth>
-				<offset>(0, 0, 0.812)</offset>
-			</dataNorth>
-			<dataSouth>
-				<offset>(0, 0, 0.56)</offset>
-			</dataSouth>
-			<dataEast>
-				<offset>(0.7, 0, 0.476)</offset>
-			</dataEast>
-			<dataWest>
-				<offset>(-0.7, 0, 0.476)</offset>
-			</dataWest>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 0.812)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.56)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(0.7, 0, 0.476)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.7, 0, 0.476)</offset>
+				</dataWest>
+			</li>
 		</headAttachmentPoints>
 		<headAttachmentScale>0.65</headAttachmentScale>
 		<symbolPacks>

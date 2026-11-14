@@ -8,6 +8,7 @@ namespace VEF.Monsters
 
         public MonsterAttributeCategoryDef category;
         public GraphicOutlineType graphicType;
+        public int partIndex = 1;
 
     }
 }

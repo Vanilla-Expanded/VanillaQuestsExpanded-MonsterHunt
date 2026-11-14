@@ -51,6 +51,7 @@ namespace VEF.Monsters
                     }
                     pawn.abilities.GainAbility(attribute.abilityToAdd);
                 }
+                
             }
         }
 
@@ -91,7 +92,7 @@ namespace VEF.Monsters
             }
         }
 
-        public static void SpawnRandomMonster(IntVec3 pos, Map map, int basePowerLevelBudget = -1, bool doPostSpawn = false)
+        public static void SpawnRandomMonster(IntVec3 pos, Map map, int basePowerLevelBudget = -1, bool doPostSpawn = false, Pawn existingPawn = null)
         {
 
             int powerLevelBudget = basePowerLevelBudget;
@@ -101,44 +102,54 @@ namespace VEF.Monsters
             }
 
             List<string> collatedTags = new List<string>();
-
+            CompMonsterWithAttributes comp;
+            Pawn pawn=null;
             //Choosing the body, which also chooses the ThingDef of the monster
 
-            List<ThingDef> possibleBaseAnimalsWithBodyInBudget = StaticCollections.monsters.Where(x => x.GetCompProperties<CompProperties_MonsterWithAttributes>() is CompProperties_MonsterWithAttributes compProperties &&
-            compProperties.forcedBodyAttribute.powerLevel <= powerLevelBudget).ToList();
+            if (existingPawn is null) {
+                List<ThingDef> possibleBaseAnimalsWithBodyInBudget = StaticCollections.monsters.Where(x => x.GetCompProperties<CompProperties_MonsterWithAttributes>() is CompProperties_MonsterWithAttributes compProperties &&
+                compProperties.forcedBodyAttribute.powerLevel <= powerLevelBudget).ToList();
 
-            ThingDef chosenMonster = possibleBaseAnimalsWithBodyInBudget.RandomElementByWeight(x =>
-                x.GetCompProperties<CompProperties_MonsterWithAttributes>() is CompProperties_MonsterWithAttributes compProperties
-                    ? compProperties.forcedBodyAttribute.commonality
-                    : 0f);
-            PawnKindDef chosenMonsterPawnKind = DefDatabase<PawnKindDef>.AllDefsListForReading.Where(x => x.race == chosenMonster).First();
-            Faction faction = FactionUtility.DefaultFactionFrom(chosenMonsterPawnKind.defaultFactionDef);
-            Pawn pawn = PawnGenerator.GeneratePawn(chosenMonsterPawnKind, faction, Find.CurrentMap.Tile);
-            CompMonsterWithAttributes comp = pawn.TryGetComp<CompMonsterWithAttributes>();
+                ThingDef chosenMonster = possibleBaseAnimalsWithBodyInBudget.RandomElementByWeight(x =>
+                    x.GetCompProperties<CompProperties_MonsterWithAttributes>() is CompProperties_MonsterWithAttributes compProperties
+                        ? compProperties.forcedBodyAttribute.commonality
+                        : 0f);
+                PawnKindDef chosenMonsterPawnKind = DefDatabase<PawnKindDef>.AllDefsListForReading.Where(x => x.race == chosenMonster).First();
+                Faction faction = FactionUtility.DefaultFactionFrom(chosenMonsterPawnKind.defaultFactionDef);
+                pawn = PawnGenerator.GeneratePawn(chosenMonsterPawnKind, faction, Find.CurrentMap.Tile);
+                comp = pawn.TryGetComp<CompMonsterWithAttributes>();
+                               
+            }
+            else
+            {
+                comp = existingPawn.TryGetComp<CompMonsterWithAttributes>();             
+            }
             collatedTags.AddRange(comp.Props.forcedBodyAttribute.attributeTags);
-
             //Discount body level from budget
-
             powerLevelBudget -= comp.Props.forcedBodyAttribute.powerLevel;
             if (powerLevelBudget <= 0) { powerLevelBudget = 0; }
 
+
             //Select head attribute
-
-            List<MonsterAttributeDef> possibleHeadsInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.powerLevel <= powerLevelBudget &&
-            x.category == InternalDefOf.VQEMH_Head && x.belongsToPartsPack == comp.Props.partsPack
-            && collatedTags.ContainsNone(x.exclusionTags) && collatedTags.ContainsAll(x.prerequisiteTags)
-            ).ToList();
-            if (possibleHeadsInBudget.Count > 0)
+            for (int i = 0; i < comp.Props.headAmount;i++)
             {
-                MonsterAttributeDef chosenHead = possibleHeadsInBudget.RandomElementByWeight(x => x.commonality);
-                AddAttribute(comp, chosenHead);
-                collatedTags.AddRange(chosenHead.attributeTags);
+                List<MonsterAttributeDef> possibleHeadsInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.powerLevel <= powerLevelBudget &&
+                x.category == InternalDefOf.VQEMH_Head && x.belongsToPartsPack == comp.Props.partsPack
+                && collatedTags.ContainsNone(x.exclusionTags) && collatedTags.ContainsAll(x.prerequisiteTags)
+                ).ToList();
+                if (possibleHeadsInBudget.Count > 0)
+                {
+                    MonsterAttributeDef chosenHead = possibleHeadsInBudget.RandomElementByWeight(x => x.commonality);
+                    AddAttribute(comp, chosenHead);
+                    collatedTags.AddRange(chosenHead.attributeTags);
 
-                //Discount head level from budget
+                    //Discount head level from budget
 
-                powerLevelBudget -= chosenHead.powerLevel;
-                if (powerLevelBudget <= 0) { powerLevelBudget = 0; }
+                    powerLevelBudget -= chosenHead.powerLevel;
+                    if (powerLevelBudget <= 0) { powerLevelBudget = 0; }
+                }
             }
+            
             //Select leather attribute
 
             List<MonsterAttributeDef> possibleLeathersInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.powerLevel <= powerLevelBudget &&
@@ -155,31 +166,35 @@ namespace VEF.Monsters
                 powerLevelBudget -= chosenLeather.powerLevel;
                 if (powerLevelBudget <= 0) { powerLevelBudget = 0; }
             }
-            //Select tail attribute 
-
-            List<MonsterAttributeDef> possibleTailsInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.powerLevel <= powerLevelBudget &&
-            x.category == InternalDefOf.VQEMH_Tail && x.belongsToPartsPack == comp.Props.partsPack
-            && collatedTags.ContainsNone(x.exclusionTags) && collatedTags.ContainsAll(x.prerequisiteTags)).ToList();
-            if (possibleTailsInBudget.Count > 0)
-            {
-                MonsterAttributeDef chosenTail = possibleTailsInBudget.RandomElementByWeight(x => x.commonality);
-                AddAttribute(comp, chosenTail);
-                collatedTags.AddRange(chosenTail.attributeTags);
-
-                //Discount tail level from budget
-
-                powerLevelBudget -= chosenTail.powerLevel;
-                if (powerLevelBudget <= 0) { powerLevelBudget = 0; }
-            }
             
+            //Select tail attribute 
+            for (int i = 0; i < comp.Props.tailAmount; i++)
+            {
+                List<MonsterAttributeDef> possibleTailsInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.powerLevel <= powerLevelBudget &&
+                x.category == InternalDefOf.VQEMH_Tail && x.belongsToPartsPack == comp.Props.partsPack
+                && collatedTags.ContainsNone(x.exclusionTags) && collatedTags.ContainsAll(x.prerequisiteTags)).ToList();
+                if (possibleTailsInBudget.Count > 0)
+                {
+                    MonsterAttributeDef chosenTail = possibleTailsInBudget.RandomElementByWeight(x => x.commonality);
+                    AddAttribute(comp, chosenTail);
+                    collatedTags.AddRange(chosenTail.attributeTags);
+
+                    //Discount tail level from budget
+
+                    powerLevelBudget -= chosenTail.powerLevel;
+                    if (powerLevelBudget <= 0) { powerLevelBudget = 0; }
+                }
+            }
 
             //Do the rest of the attributes in a loop, spending the remaining budget
 
             while(powerLevelBudget>0 && comp.attributes.Count < comp.Props.maxAmountOfAttributes)
             {
                 List<MonsterAttributeDef> possibleMiscsInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => !comp.attributes.Contains(x) &&x.powerLevel <= powerLevelBudget &&
-                (x.category == InternalDefOf.VQEMH_Misc|| x.category == InternalDefOf.VQEMH_Attachment) && x.belongsToPartsPack == comp.Props.partsPack
-                && collatedTags.ContainsNone(x.exclusionTags) && collatedTags.ContainsAll(x.prerequisiteTags)).ToList();
+                (x.category == InternalDefOf.VQEMH_Misc|| (x.category == InternalDefOf.VQEMH_Attachment && (comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Attachment).Count() < comp.Props.attachmentAmount)))
+                && x.belongsToPartsPack == comp.Props.partsPack
+                && collatedTags.ContainsNone(x.exclusionTags) && collatedTags.ContainsAll(x.prerequisiteTags)                           
+                ).ToList();
                 if (possibleMiscsInBudget.Count > 0)
                 {
                     MonsterAttributeDef chosenMisc = possibleMiscsInBudget.RandomElementByWeight(x => x.commonality);
@@ -197,18 +212,18 @@ namespace VEF.Monsters
 
 
             }
-
             //Spawn finished monster
-
-            GenSpawn.Spawn(pawn, pos, map);
-            if (doPostSpawn)
+            if(existingPawn is null)
             {
-                PostPawnSpawn(pawn);
+                GenSpawn.Spawn(pawn, pos, map);
+                if (doPostSpawn)
+                {
+                    PostPawnSpawn(pawn);
+                }
+                pawn.GetCachePrePatched().RegenerateCache();
             }
-
-
-
-
+            
+  
         }
 
         public static void PostPawnSpawn(Pawn pawn)

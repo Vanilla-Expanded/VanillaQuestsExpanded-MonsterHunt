@@ -21,6 +21,8 @@ namespace VEF.Monsters
         public static ThingDef VQEMH_Leather_ThickBeasthide;
         public static ThingDef VQEMH_Leather_ArmouredBeasthide;
 
+        public static PawnRenderNodeTagDef Root;
+
 
         static InternalDefOf()
 		{

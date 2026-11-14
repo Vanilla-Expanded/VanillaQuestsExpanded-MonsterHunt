@@ -22,5 +22,16 @@
 		<toStringStyle>PercentZero</toStringStyle>
 		<displayPriorityInCategory>521</displayPriorityInCategory>
 	</StatDef>
+	
+	<StatDef>
+		<defName>VQEMH_BleedFactor</defName>
+		<label>bleed factor</label>
+		<description>A multiplier on the bleed factor of this monster.</description>
+		<category>Animals</category>
+		<defaultBaseValue>1</defaultBaseValue>
+		<hideAtValue>1</hideAtValue>
+		<toStringStyle>PercentZero</toStringStyle>
+		<displayPriorityInCategory>522</displayPriorityInCategory>
+	</StatDef>
 
 </Defs>

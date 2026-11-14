@@ -22,9 +22,10 @@ namespace VEF.Monsters
         {
             base.PostSpawnSetup(respawningAfterLoad);
 
+            Pawn pawn = parent as Pawn;
             if (Props.goManhunterOnSpawn)
             {
-                Pawn pawn = parent as Pawn;
+                
                 pawn?.mindState.mentalStateHandler.TryStartMentalState(MentalStateDefOf.ManhunterPermanent);
             }
 
@@ -34,29 +35,12 @@ namespace VEF.Monsters
                 {
                     MonsterAttributeUtility.AddAttribute(this, Props.forcedBodyAttribute);
                 }
-                if (!Props.extraForcedAttributes.NullOrEmpty())
+                
+                if (attributes.Count == 1)
                 {
-                    foreach (MonsterAttributeDef attribute in Props.extraForcedAttributes)
-                    {
-                        if (!attributes.Contains(attribute))
-                        {
-                            MonsterAttributeUtility.AddAttribute(this, attribute);
-                        }
-                    }
+                    MonsterAttributeUtility.SpawnRandomMonster(IntVec3.Zero, null, doPostSpawn:false, existingPawn: pawn);
                 }
-                if (attributes.Where(x => x.category == InternalDefOf.VQEMH_Body).ToList().Count < 1)
-                {
-                    MonsterAttributeUtility.AddRandomAttribute(this, InternalDefOf.VQEMH_Body, Props.partsPack);
-                }
-                if (attributes.Where(x=>x.category== InternalDefOf.VQEMH_Head).ToList().Count < 1)
-                {
-                    MonsterAttributeUtility.AddRandomAttribute(this, InternalDefOf.VQEMH_Head, Props.partsPack);
-                }
-                if (attributes.Where(x => x.category == InternalDefOf.VQEMH_Leather).ToList().Count < 1)
-                {
-                    MonsterAttributeUtility.AddRandomAttribute(this, InternalDefOf.VQEMH_Leather, Props.partsPack);
-
-                }
+               
             }
         }
 

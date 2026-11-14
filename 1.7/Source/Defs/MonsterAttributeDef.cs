@@ -52,15 +52,15 @@ namespace VEF.Monsters
 
         public string outlinePath;
 
-        public DrawData headAttachmentPoints;
+        public List<DrawData> headAttachmentPoints;
 
         public float headAttachmentScale;
 
-        public DrawData tailAttachmentPoints;
+        public List<DrawData> tailAttachmentPoints;
 
         public float tailAttachmentScale;
 
-        public DrawData genericAttachmentPoints;
+        public List<DrawData> genericAttachmentPoints;
 
         public float genericAttachmentScale = 1;
 
