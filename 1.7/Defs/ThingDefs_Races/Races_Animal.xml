@@ -13,6 +13,7 @@
 			<Wildness>1</Wildness>
 		</statBases>
 		<uiIconScale>1.75</uiIconScale>
+		<drawHighlight>false</drawHighlight>
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
@@ -162,6 +163,7 @@
 			<ArmorRating_Heat>0.3</ArmorRating_Heat>
 		</statBases>
 		<uiIconScale>1.75</uiIconScale>
+		<drawHighlight>false</drawHighlight>
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
@@ -312,6 +314,7 @@
 			<ArmorRating_Heat>0.4</ArmorRating_Heat>
 		</statBases>
 		<uiIconScale>1.75</uiIconScale>
+		<drawHighlight>false</drawHighlight>
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
@@ -454,6 +457,7 @@
 			<ArmorRating_Blunt>0.3</ArmorRating_Blunt>
 			<ArmorRating_Heat>0.25</ArmorRating_Heat>
 		</statBases>
+		<drawHighlight>false</drawHighlight>
 		<uiIconScale>1.75</uiIconScale>
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
@@ -607,6 +611,7 @@
 			<ArmorRating_Heat>0.35</ArmorRating_Heat>
 		</statBases>
 		<uiIconScale>1.75</uiIconScale>
+		<drawHighlight>false</drawHighlight>
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
@@ -743,6 +748,7 @@
 			<ArmorRating_Heat>0.3</ArmorRating_Heat>
 		</statBases>
 		<uiIconScale>1.75</uiIconScale>
+		<drawHighlight>false</drawHighlight>
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
@@ -894,6 +900,7 @@
 			<ArmorRating_Heat>0.4</ArmorRating_Heat>
 		</statBases>
 		<uiIconScale>1.75</uiIconScale>
+		<drawHighlight>false</drawHighlight>
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
@@ -1040,6 +1047,7 @@
 			<ArmorRating_Heat>0.35</ArmorRating_Heat>
 		</statBases>
 		<uiIconScale>1.75</uiIconScale>
+		<drawHighlight>false</drawHighlight>
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>

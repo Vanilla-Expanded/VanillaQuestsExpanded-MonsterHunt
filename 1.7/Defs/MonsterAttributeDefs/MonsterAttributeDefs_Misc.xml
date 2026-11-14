@@ -360,4 +360,106 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_PackHunter</defName>
+		<label>pack hunter</label>
+		<description>The beast exploits enemies already pressured by another beast.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_PackHunter</iconPath>
+		<powerLevel>5</powerLevel>
+		<commonality>1</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Pack</li>
+		</attributeTags>
+		<hediffToAdd>VQEMH_PackHunter</hediffToAdd>
+		<summonsAdditionalMonsters>true</summonsAdditionalMonsters>
+		<symbolPacks>
+			<adjectives>
+				<li>pack-hunter</li>
+			</adjectives>
+			<traits>
+				<li>coordinated attacks</li>
+				<li>pack instincts</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_BattleHardened</defName>
+		<label>battle-hardened</label>
+		<description>Repeated direct hits cause the beast to brace itself against further punishment.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_BattleHardened</iconPath>
+		<powerLevel>5</powerLevel>
+		<commonality>2</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Adaptation</li>
+		</attributeTags>
+		<hediffToAdd>VQEMH_BattleHardened_Controller</hediffToAdd>
+		
+		<symbolPacks>
+			<adjectives>
+				<li>battle-hardened</li>
+			</adjectives>
+			<traits>
+				<li>adaptive defences</li>
+				<li>braced stance</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_ExplosiveDeath</defName>
+		<label>explosive death</label>
+		<description>Stored chemfuel erupts from the beast and ignites when it dies, turning the killing blow into a final hazard.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_ExplosiveDeath</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>2</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>DeathBurst</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>Resurrection</li>
+		</exclusionTags>
+		<hediffToAdd>VQEMH_ExplosiveDeath</hediffToAdd>
+		
+		<symbolPacks>
+			<adjectives>
+				<li>explosive</li>
+			</adjectives>
+			<traits>
+				<li>volatile innards</li>
+				<li>unstable chemsacks</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Venomous</defName>
+		<label>venomous</label>
+		<description>Natural attacks carry a toxin that accumulates in living prey.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_Venomous</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Venom</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>Venom</li>
+		</exclusionTags>
+		<hediffToAdd>VQEMH_Venomous</hediffToAdd>
+		
+		<symbolPacks>
+			<adjectives>
+				<li>venomous</li>
+			</adjectives>
+			<traits>
+				<li>venomous attacks</li>
+				<li>toxic secretions</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
 </Defs>

@@ -188,7 +188,7 @@ namespace VEF.Monsters
 
             //Do the rest of the attributes in a loop, spending the remaining budget
 
-            while(powerLevelBudget>0 && comp.attributes.Count < comp.Props.maxAmountOfAttributes)
+            while(powerLevelBudget>0 && comp.attributes.Count < comp.Props.maxAmountOfAttributes-1)
             {
                 List<MonsterAttributeDef> possibleMiscsInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => !comp.attributes.Contains(x) &&x.powerLevel <= powerLevelBudget &&
                 (x.category == InternalDefOf.VQEMH_Misc|| (x.category == InternalDefOf.VQEMH_Attachment && (comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Attachment).Count() < comp.Props.attachmentAmount)))
@@ -220,7 +220,11 @@ namespace VEF.Monsters
                 {
                     PostPawnSpawn(pawn);
                 }
-                pawn.GetCachePrePatched().RegenerateCache();
+                PawnDataCache.GetPawnDataCache(pawn, true);
+            }
+            else
+            {
+                PawnDataCache.GetPawnDataCache(existingPawn, true);
             }
             
   
