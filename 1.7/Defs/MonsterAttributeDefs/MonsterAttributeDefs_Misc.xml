@@ -462,4 +462,54 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Fearsome</defName>
+		<label>fearsome</label>
+		<description>An oppressive presence unsettles nearby living enemies.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_Fearsome</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Fear</li>
+		</attributeTags>
+		
+		<hediffToAdd>VQEMH_Fearsome</hediffToAdd>
+		
+		<symbolPacks>
+			<adjectives>
+				<li>fearsome</li>
+			</adjectives>
+			<traits>
+				<li>oppressive presence</li>
+				<li>dreadful bearing</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Lifesteal</defName>
+		<label>lifesteal</label>
+		<description>Successful attacks sustain the beast by drawing vitality from living prey.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_Lifesteal</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>1</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Lifesteal</li>
+		</attributeTags>
+		
+		<hediffToAdd>VQEMH_Lifesteal</hediffToAdd>
+		
+		<symbolPacks>
+			<adjectives>
+				<li>lifestealer</li>
+			</adjectives>
+			<traits>
+				<li>vitality-draining attacks</li>
+				<li>unnatural appetite</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
 </Defs>

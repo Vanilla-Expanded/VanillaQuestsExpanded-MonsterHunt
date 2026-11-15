@@ -276,7 +276,7 @@
 		<scenarioCanAdd>false</scenarioCanAdd>
 		<isBad>false</isBad>
 		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
-		<maxSeverity>20</maxSeverity>
+		<maxSeverity>10</maxSeverity>
 		<stages>
 			<li>
 				<minSeverity>1</minSeverity>
@@ -338,66 +338,6 @@
 					<IncomingDamageFactor>-0.50</IncomingDamageFactor>
 				</statOffsets>
 			</li>
-			<li>
-				<minSeverity>11</minSeverity>
-				<statOffsets>
-					<IncomingDamageFactor>-0.55</IncomingDamageFactor>
-				</statOffsets>
-			</li>
-			<li>
-				<minSeverity>12</minSeverity>
-				<statOffsets>
-					<IncomingDamageFactor>-0.60</IncomingDamageFactor>
-				</statOffsets>
-			</li>
-			<li>
-				<minSeverity>13</minSeverity>
-				<statOffsets>
-					<IncomingDamageFactor>-0.65</IncomingDamageFactor>
-				</statOffsets>
-			</li>
-			<li>
-				<minSeverity>14</minSeverity>
-				<statOffsets>
-					<IncomingDamageFactor>-0.70</IncomingDamageFactor>
-				</statOffsets>
-			</li>
-			<li>
-				<minSeverity>15</minSeverity>
-				<statOffsets>
-					<IncomingDamageFactor>-0.75</IncomingDamageFactor>
-				</statOffsets>
-			</li>
-			<li>
-				<minSeverity>16</minSeverity>
-				<statOffsets>
-					<IncomingDamageFactor>-0.80</IncomingDamageFactor>
-				</statOffsets>
-			</li>
-			<li>
-				<minSeverity>17</minSeverity>
-				<statOffsets>
-					<IncomingDamageFactor>-0.85</IncomingDamageFactor>
-				</statOffsets>
-			</li>
-			<li>
-				<minSeverity>18</minSeverity>
-				<statOffsets>
-					<IncomingDamageFactor>-0.90</IncomingDamageFactor>
-				</statOffsets>
-			</li>
-			<li>
-				<minSeverity>19</minSeverity>
-				<statOffsets>
-					<IncomingDamageFactor>-0.95</IncomingDamageFactor>
-				</statOffsets>
-			</li>
-			<li>
-				<minSeverity>20</minSeverity>
-				<statOffsets>
-					<IncomingDamageFactor>-1.00</IncomingDamageFactor>
-				</statOffsets>
-			</li>
 		</stages>
 		<comps>
 			<li Class="HediffCompProperties_DisappearsOnDeath"/>
@@ -405,7 +345,6 @@
 				<disappearsAfterTicks>600</disappearsAfterTicks>
 				<showRemainingTime>true</showRemainingTime>
 			</li>
-			
 		</comps>
 	</HediffDef>
 	<HediffDef>
@@ -447,6 +386,82 @@
 				<becomeVisible>false</becomeVisible>
 			</li>
 		</stages>
-		
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_Fearsome</defName>
+		<label>fearsome</label>
+		<description>An oppressive presence unsettles nearby living enemies.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+			</li>
+		</stages>
+		<comps>
+			<li Class="VEF.AnimalBehaviours.HediffCompProperties_GiveHediffsInRangeExpanded">
+				<range>5.9</range>
+				<ticksRefresh>60</ticksRefresh>
+				<targetingParameters>
+					<canTargetBuildings>false</canTargetBuildings>
+					<canTargetAnimals>true</canTargetAnimals>
+					<canTargetMechs>false</canTargetMechs>
+					<canTargetPawns>true</canTargetPawns>
+				</targetingParameters>
+				<hediff>VQEMH_Fear</hediff>
+				<affectSameDef>false</affectSameDef>
+				<onlyItsFaction>false</onlyItsFaction>
+			</li>
+		</comps>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_Fear</defName>
+		<label>fear</label>
+		<description>This person is scared of something in close vicinity, making them move slower and have a lower chance for a successful melee strike.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1</maxSeverity>
+		<stages>
+			<li>
+				<minSeverity>0</minSeverity>
+				<statOffsets>
+					<MentalBreakThreshold>0.25</MentalBreakThreshold>
+					<MeleeHitChance>-5</MeleeHitChance>
+				</statOffsets>
+				<statFactors>
+					<MoveSpeed>0.75</MoveSpeed>
+				</statFactors>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_DisappearsOnDeath"/>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>120</disappearsAfterTicks>
+				<showRemainingTime>true</showRemainingTime>
+			</li>
+		</comps>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_Lifesteal</defName>
+		<label>lifesteal</label>
+		<description>Successful attacks sustain the beast by drawing vitality from living prey.</description>
+		<hediffClass>VEF.AnimalBehaviours.Hediff_Lifesteal</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+			</li>
+		</stages>
 	</HediffDef>
 </Defs>
