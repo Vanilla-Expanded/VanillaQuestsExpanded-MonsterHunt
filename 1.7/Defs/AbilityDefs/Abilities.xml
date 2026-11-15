@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<AbilityDef>
+		<defName>VQEMH_AcidSpit</defName>
+		<label>acid spit</label>
+		<description>The beast spits a broad cone of sticky acid that clings to anyone caught in it and continues to burn them.</description>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_AcidSpit</iconPath>
+		<cooldownTicksRange>2500</cooldownTicksRange>
+		<aiCanUse>true</aiCanUse>
+		<warmupStartSound>VQEMH_AcidSpray_Warmup</warmupStartSound>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<range>8.9</range>
+			<minRange>0.9</minRange>
+			<warmupTime>1.5</warmupTime>
+			<soundCast>VQEMH_AcidSpray_Resolve</soundCast>
+			<targetParams>
+				<canTargetLocations>true</canTargetLocations>
+				<canTargetPawns>true</canTargetPawns>
+				<canTargetBuildings>true</canTargetBuildings>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="VEF.AnimalBehaviours.CompProperties_AbilityConicalSpew">
+				<range>8.9</range>
+				<lineWidthEnd>5</lineWidthEnd>
+				<filthDef>Filth_SpentAcid</filthDef>
+				<effecterDef>VQEMH_LargeAcidSpew</effecterDef>
+				<canHitFilledCells>true</canHitFilledCells>
+				<damAmount>8</damAmount>
+				<damageDef>VQEMH_AcidSpit</damageDef>
+				<penetration>0.5</penetration>
+			</li>
+		</comps>
+	</AbilityDef>
+	<AbilityDef>
+		<defName>VQEMH_FlameSpit</defName>
+		<label>flame spit</label>
+		<description>The beast spits sticky, burning bile over a cone, igniting targets and leaving fire on the ground.</description>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_FlameSpit</iconPath>
+		<cooldownTicksRange>2500</cooldownTicksRange>
+		<aiCanUse>true</aiCanUse>
+		<warmupStartSound>VQEMH_FireSpray_Warmup</warmupStartSound>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<range>7.9</range>
+			<minRange>0.9</minRange>
+			<warmupTime>1</warmupTime>
+			<soundCast>VQEMH_FireSpray_Resolve</soundCast>
+			<targetParams>
+				<canTargetLocations>true</canTargetLocations>
+				<canTargetPawns>true</canTargetPawns>
+				<canTargetBuildings>true</canTargetBuildings>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="VEF.AnimalBehaviours.CompProperties_AbilityConicalSpew">
+				<range>7.9</range>
+				<lineWidthEnd>3</lineWidthEnd>
+				<filthDef>VQEMH_Filth_FlammableBile</filthDef>
+				<effecterDef>VQEMH_Fire_Spew</effecterDef>
+				<canHitFilledCells>true</canHitFilledCells>
+				<damAmount>20</damAmount>
+				<damageDef>Flame</damageDef>
+				<penetration>0.3</penetration>
+				<filthChance>0.5</filthChance>
+			</li>
+		</comps>
+	</AbilityDef>
+	<AbilityDef>
+		<defName>VQEMH_Fireball</defName>
+		<label>fireball</label>
+		<description>The beast launches a blazing projectile that explodes on impact, engulfing the target area in fire.</description>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_Fireball</iconPath>
+		<cooldownTicksRange>5000</cooldownTicksRange>
+		<aiCanUse>true</aiCanUse>
+		<warmupStartSound>VQEMH_FireSpray_Warmup</warmupStartSound>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<range>24.9</range>
+			<minRange>3.9</minRange>
+			<warmupTime>2</warmupTime>
+			<soundCast>VQEMH_FireSpray_Resolve</soundCast>
+			<targetParams>
+				<canTargetLocations>true</canTargetLocations>
+				<canTargetPawns>true</canTargetPawns>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="CompProperties_AbilityLaunchProjectile">
+				<projectileDef>VQEMH_Fireball</projectileDef>
+			</li>
+		</comps>
+	</AbilityDef>
+	<AbilityDef>
+		<defName>VQEMH_LongJump</defName>
+		<label>long jump</label>
+		<description>The beast leaps across a medium distance to close on its prey or reposition.</description>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_Longjump</iconPath>
+		<cooldownTicksRange>1250</cooldownTicksRange>
+		<hostile>false</hostile>
+		<aiCanUse>true</aiCanUse>
+		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+		<verbProperties>
+			<verbClass>Verb_CastAbilityJump</verbClass>
+			<label>jump</label>
+			<violent>false</violent>
+			<forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+			<warmupTime>0.5</warmupTime>
+			<minRange>0.9</minRange>
+			<range>19.9</range>
+			<requireLineOfSight>true</requireLineOfSight>
+			<soundCast>Longjump_Jump</soundCast>
+			<soundLanding>Longjump_Land</soundLanding>
+			<flyWithCarriedThing>false</flyWithCarriedThing>
+			<targetParams>
+				<canTargetLocations>true</canTargetLocations>
+				<canTargetPawns>false</canTargetPawns>
+				<canTargetBuildings>false</canTargetBuildings>
+			</targetParams>
+		</verbProperties>
+	</AbilityDef>
+	<AbilityDef>
+		<defName>VQEMH_WingedLeap</defName>
+		<label>winged leap</label>
+		<description>The beast spreads its feathered wings and makes a very long leap towards its prey.</description>
+		<iconPath>UI/Abilities/MonsterAbility_WingedLeap</iconPath>
+		<cooldownTicksRange>2500</cooldownTicksRange>
+		<hostile>false</hostile>
+		<aiCanUse>true</aiCanUse>
+		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+		<verbProperties>
+			<verbClass>Verb_CastAbilityJump</verbClass>
+			<label>jump</label>
+			<violent>false</violent>
+			<forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+			<warmupTime>1</warmupTime>
+			<minRange>0.9</minRange>
+			<range>39.9</range>
+			<requireLineOfSight>true</requireLineOfSight>
+			<soundCast>Longjump_Jump</soundCast>
+			<soundLanding>Longjump_Land</soundLanding>
+			<flyWithCarriedThing>false</flyWithCarriedThing>
+			<targetParams>
+				<canTargetLocations>true</canTargetLocations>
+				<canTargetPawns>false</canTargetPawns>
+				<canTargetBuildings>false</canTargetBuildings>
+			</targetParams>
+		</verbProperties>
+	</AbilityDef>
+</Defs>

@@ -268,7 +268,6 @@
 		<attributeTags>
 			<li>Psychic</li>
 		</attributeTags>
-		
 		<statFactors>
 			<PsychicSensitivity>0</PsychicSensitivity>
 		</statFactors>
@@ -349,7 +348,6 @@
 			<li>Blood</li>
 		</attributeTags>
 		<hediffToAdd>VQEMH_BloodFrenzy_Controller</hediffToAdd>
-		
 		<symbolPacks>
 			<adjectives>
 				<li>blood-frenzied</li>
@@ -397,7 +395,6 @@
 			<li>Adaptation</li>
 		</attributeTags>
 		<hediffToAdd>VQEMH_BattleHardened_Controller</hediffToAdd>
-		
 		<symbolPacks>
 			<adjectives>
 				<li>battle-hardened</li>
@@ -424,7 +421,6 @@
 			<li>Resurrection</li>
 		</exclusionTags>
 		<hediffToAdd>VQEMH_ExplosiveDeath</hediffToAdd>
-		
 		<symbolPacks>
 			<adjectives>
 				<li>explosive</li>
@@ -451,7 +447,6 @@
 			<li>Venom</li>
 		</exclusionTags>
 		<hediffToAdd>VQEMH_Venomous</hediffToAdd>
-		
 		<symbolPacks>
 			<adjectives>
 				<li>venomous</li>
@@ -474,9 +469,7 @@
 		<attributeTags>
 			<li>Fear</li>
 		</attributeTags>
-		
 		<hediffToAdd>VQEMH_Fearsome</hediffToAdd>
-		
 		<symbolPacks>
 			<adjectives>
 				<li>fearsome</li>
@@ -499,9 +492,7 @@
 		<attributeTags>
 			<li>Lifesteal</li>
 		</attributeTags>
-		
 		<hediffToAdd>VQEMH_Lifesteal</hediffToAdd>
-		
 		<symbolPacks>
 			<adjectives>
 				<li>lifestealer</li>
@@ -509,6 +500,105 @@
 			<traits>
 				<li>vitality-draining attacks</li>
 				<li>unnatural appetite</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_AcidSpit</defName>
+		<label>acid spit</label>
+		<description>Acid-producing glands let the beast coat nearby prey in a lingering, corrosive spray.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_AcidSpit</iconPath>
+		<powerLevel>4</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Acid</li>
+		</attributeTags>
+		<abilityToAdd>VQEMH_AcidSpit</abilityToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>acid-spitting</li>
+			</adjectives>
+			<traits>
+				<li>acid-producing glands</li>
+				<li>corrosive spit</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_FlameSpit</defName>
+		<label>flame spit</label>
+		<description>The beast stores flammable bile in its neck and spits it out as a stream of sticky flame.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_FlameSpit</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Fire</li>
+		</attributeTags>
+		<abilityToAdd>VQEMH_FlameSpit</abilityToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>flame-spitting</li>
+			</adjectives>
+			<traits>
+				<li>flammable bile sacs</li>
+				<li>fiery breath</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_Fireball</defName>
+		<label>fireball</label>
+		<description>The beast can hurl a concentrated ball of burning material that explodes among its enemies.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_Fireball</iconPath>
+		<powerLevel>4</powerLevel>
+		<commonality>2</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Fire</li>
+		</attributeTags>
+		<abilityToAdd>VQEMH_Fireball</abilityToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>fireball-spitting</li>
+			</adjectives>
+			<traits>
+				<li>explosive fireballs</li>
+				<li>blazing mouth</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef>
+		<defName>VQEMH_LongJump</defName>
+		<label>long jump</label>
+		<description>Powerful muscles let the beast leap across a medium distance and quickly close on distant prey.</description>
+		<category>VQEMH_Misc</category>
+		<iconPath>UI/Attributes/Misc/Attribute_Misc_Longjump</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>3</commonality>
+		<uiOrder>10</uiOrder>
+		<attributeTags>
+			<li>Jump</li>
+			<li>LeggedMovement</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>Wings</li>
+		</exclusionTags>
+		<prerequisiteTags>
+			<li>Legged</li>
+		</prerequisiteTags>
+		<abilityToAdd>VQEMH_LongJump</abilityToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>leaping</li><li>long-jumping</li>
+			</adjectives>
+			<traits>
+				<li>powerful jumping muscles</li>
+				<li>long leaps</li>
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>

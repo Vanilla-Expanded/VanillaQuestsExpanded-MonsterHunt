@@ -19,6 +19,7 @@
 		<prerequisiteTags>
 			<li>Feathered</li>
 		</prerequisiteTags>
+		<abilityToAdd>VQEMH_WingedLeap</abilityToAdd>
 		<texturePath>Things/BodyParts/Wings/BeastWings_Feather</texturePath>
 		<outlinePath>Things/BodyParts/Wings/BeastWings_Feather_Outline</outlinePath>
 		<symbolPacks>

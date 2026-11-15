@@ -23,6 +23,8 @@ namespace VEF.Monsters
 
         public static PawnRenderNodeTagDef Root;
 
+    
+
 
         static InternalDefOf()
 		{
