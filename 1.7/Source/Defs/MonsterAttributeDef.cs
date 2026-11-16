@@ -72,7 +72,7 @@ namespace VEF.Monsters
 
         public AttributeSymbolPack symbolPacks;
 
-        public string belongsToPartsPack = "VQE-MonsterHunt";
+        public List<string> belongsToPartsPacks;
 
         public bool summonsAdditionalMonsters = false;
 
@@ -138,6 +138,11 @@ namespace VEF.Monsters
                 sb.AppendLineTagged("VQEMH_LeatherType".Translate().Colorize(ColoredText.TipSectionTitleColor) + ": " + leatherOverride.LabelCap);
                 sb.AppendLine();
             }
+            if (abilityToAdd != null)
+            {
+                sb.AppendLineTagged("VQEMH_AbilityAdded".Translate().Colorize(ColoredText.TipSectionTitleColor) + ": " + abilityToAdd.LabelCap);
+                sb.AppendLine();
+            }
 
             bool effectsTitleWritten = false;
             if (!statFactors.NullOrEmpty())
@@ -170,8 +175,7 @@ namespace VEF.Monsters
                 sb.AppendLine();
                 sb.AppendLineTagged(extraDescriptions);
             }
-           // sb.AppendLine();
-            //sb.AppendLineTagged("VRE_FamilyTag".Translate().Colorize(ColoredText.TipSectionTitleColor) + ": " + familyTag.LabelCap);
+          
 
             return sb.ToString().TrimEndNewlines();
             void AppendEffectLine(string text)

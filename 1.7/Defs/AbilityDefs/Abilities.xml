@@ -148,4 +148,63 @@
 			</targetParams>
 		</verbProperties>
 	</AbilityDef>
+	<AbilityDef>
+		<defName>VQEMH_Charge</defName>
+		<label>charge</label>
+		<aiCanUse>true</aiCanUse>
+		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+		<hostile>true</hostile>
+		<description>Beast charges towards the target, dealing significant damage to anything on the path. Will destroy any sort of defenses with ease.</description>
+		<iconPath>UI/Abilities/MonsterAbility_Charge</iconPath>
+		<cooldownTicksRange>5000</cooldownTicksRange>
+		<verbProperties>
+			<verbClass>VEF.AnimalBehaviours.Verb_CastAbilityCharge</verbClass>
+			<meleeDamageBaseAmount>10</meleeDamageBaseAmount>
+			<violent>true</violent>
+			<forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+			<requireLineOfSight>false</requireLineOfSight>
+			<targetParams>
+				<canTargetLocations>true</canTargetLocations>
+				<canTargetPawns>true</canTargetPawns>
+				<canTargetBuildings>false</canTargetBuildings>
+			</targetParams>
+			<label>charge</label>
+			<warmupTime>3</warmupTime>
+			<range>12.9</range>
+			<minRange>1.9</minRange>
+		</verbProperties>
+		<jobDef>CastJump</jobDef>
+	</AbilityDef>
+	<AbilityDef>
+		<defName>VQEMH_TailWhipStrike</defName>
+		<label>tail whip strike</label>
+		<description>The beast twists its body and lashes its tail through a wide cone, delivering a crushing blow to every enemy caught in the sweep.</description>
+		<iconPath>UI/Abilities/MonsterAbility_WhipStrike</iconPath>
+		<cooldownTicksRange>2500</cooldownTicksRange>
+		<aiCanUse>true</aiCanUse>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<range>4.9</range>
+			<warmupTime>1.5</warmupTime>
+			<soundCast>Pawn_Melee_BigBash_HitPawn</soundCast>
+			<targetParams>
+				<canTargetLocations>true</canTargetLocations>
+				<canTargetPawns>true</canTargetPawns>
+				<canTargetBuildings>true</canTargetBuildings>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="VEF.AnimalBehaviours.CompProperties_AbilityConicalSpew">
+				<range>4.9</range>
+				<lineWidthEnd>8</lineWidthEnd>
+				<scaleByVerbDamage>true</scaleByVerbDamage>
+				<verbDamageScale>1.5</verbDamageScale>
+				<verbLabelForScaling>tail lash</verbLabelForScaling>
+				<canHitFilledCells>true</canHitFilledCells>
+				<damageDef>Blunt</damageDef>
+				<penetration>0.4</penetration>
+				<damAmount>1</damAmount><!--Just a fallback in case the tail verb is missing-->
+			</li>
+		</comps>
+	</AbilityDef>
 </Defs>

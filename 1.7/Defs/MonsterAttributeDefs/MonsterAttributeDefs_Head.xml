@@ -1,14 +1,19 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef Abstract="True" Name="VQE_MonsterHunt_HeadAttributes">
+		<belongsToPartsPacks>
+			<li>VQE_MonsterHunt_PartsPack</li>
+		</belongsToPartsPacks>
+		<uiOrder>1</uiOrder>
+		<category>VQEMH_Head</category>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_HeadAttributes">
 		<defName>VQEMH_CanineHead</defName>
 		<label>canine head</label>
 		<description>A fierce, lupine head defined by sharp, angular features, piercing predatory eyes, and a snarling maw of a monstrous wolf.</description>
-		<category>VQEMH_Head</category>
 		<iconPath>UI/Attributes/Head/Attribute_Head_Canine</iconPath>
 		<powerLevel>0</powerLevel>
 		<commonality>5</commonality>
-		<uiOrder>1</uiOrder>
 		<attributeTags>
 			<li>Furry</li>
 		</attributeTags>
@@ -59,15 +64,13 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_HeadAttributes">
 		<defName>VQEMH_BoarHead</defName>
 		<label>boar head</label>
 		<description>A broad, bristly boar head with a reinforced snout, furious eyes, and giant upward-curving tusks built for tearing into anything in its path.</description>
-		<category>VQEMH_Head</category>
 		<iconPath>UI/Attributes/Head/Attribute_Head_Boar</iconPath>
 		<powerLevel>2</powerLevel>
 		<commonality>5</commonality>
-		<uiOrder>1</uiOrder>
 		<attributeTags>
 			<li>Furry</li>
 		</attributeTags>
@@ -119,15 +122,13 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_HeadAttributes">
 		<defName>VQEMH_AvianHead</defName>
 		<label>avian head</label>
 		<description>A fierce avian head with watchful predatory eyes, a swept feather crest, and a sharp hooked beak capable of punching through flesh.</description>
-		<category>VQEMH_Head</category>
 		<iconPath>UI/Attributes/Head/Attribute_Head_Avian</iconPath>
 		<powerLevel>2</powerLevel>
 		<commonality>5</commonality>
-		<uiOrder>1</uiOrder>
 		<attributeTags>
 			<li>Feathered</li>
 		</attributeTags>
@@ -179,15 +180,13 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_HeadAttributes">
 		<defName>VQEMH_ChargerHead</defName>
 		<label>charger head</label>
 		<description>A bulky, thick-skinned head with a reinforced brow and a huge forward-pointing horn, built to meet resistance with a devastating headlong impact.</description>
-		<category>VQEMH_Head</category>
 		<iconPath>UI/Attributes/Head/Attribute_Head_Charger</iconPath>
 		<powerLevel>5</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>1</uiOrder>
 		<attributeTags>
 			<li>Leathery</li>
 			<li>Charging</li>
@@ -195,6 +194,7 @@
 		<texturePath>Things/BodyParts/Heads/BeastHead_Charger</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Charger_Outline</outlinePath>
 		<shaderOverride>CutoutComplex</shaderOverride>
+		<abilityToAdd>VQEMH_Charge</abilityToAdd>
 		<statFactors>
 			<MoveSpeed>1.15</MoveSpeed>
 			<MeleeCooldownFactor>1.1</MeleeCooldownFactor>
@@ -240,15 +240,13 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_HeadAttributes">
 		<defName>VQEMH_UrsineHead</defName>
 		<label>ursine head</label>
 		<description>A large bear head with a broad muzzle, dense coarse fur, and powerful jaws, built to withstand punishment and deliver crushing bites.</description>
-		<category>VQEMH_Head</category>
 		<iconPath>UI/Attributes/Head/Attribute_Head_Ursine</iconPath>
 		<powerLevel>2</powerLevel>
 		<commonality>5</commonality>
-		<uiOrder>1</uiOrder>
 		<attributeTags>
 			<li>Furry</li>
 		</attributeTags>
@@ -299,15 +297,13 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_HeadAttributes">
 		<defName>VQEMH_ReptilianHead</defName>
 		<label>reptilian head</label>
 		<description>A dinosaur-like head with a long, heavily scaled skull, a bony brow, and rows of serrated teeth designed to rip large chunks from its prey.</description>
-		<category>VQEMH_Head</category>
 		<iconPath>UI/Attributes/Head/Attribute_Head_Reptilian</iconPath>
 		<powerLevel>2</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>1</uiOrder>
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
@@ -358,15 +354,13 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_HeadAttributes">
 		<defName>VQEMH_StagHead</defName>
 		<label>stag head</label>
 		<description>A proud stag head crowned with huge branching antlers, combining watchful senses with a sweeping rack of sharp points for goring and battering foes.</description>
-		<category>VQEMH_Head</category>
 		<iconPath>UI/Attributes/Head/Attribute_Head_Stag</iconPath>
 		<powerLevel>1</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>1</uiOrder>
 		<attributeTags>
 			<li>Furry</li>
 		</attributeTags>
@@ -418,15 +412,13 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_HeadAttributes">
 		<defName>VQEMH_TyrantHead</defName>
 		<label>tyrant head</label>
 		<description>An immense predatory head with bone-crushing jaws, dagger-like teeth, and massive horns, combining the killing bite of a tyrant with a brutal goring attack.</description>
-		<category>VQEMH_Head</category>
 		<iconPath>UI/Attributes/Head/Attribute_Head_Tyrant</iconPath>
 		<powerLevel>3</powerLevel>
 		<commonality>1</commonality>
-		<uiOrder>1</uiOrder>
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
@@ -478,15 +470,13 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_HeadAttributes">
 		<defName>VQEMH_ReptilianChargerHead</defName>
 		<label>reptilian charger head</label>
 		<description>A heavy dinosaur-like head with armoured scales, serrated teeth, and a large charging horn projecting from its reinforced snout.</description>
-		<category>VQEMH_Head</category>
 		<iconPath>UI/Attributes/Head/Attribute_Head_ReptilianCharger</iconPath>
 		<powerLevel>5</powerLevel>
 		<commonality>2</commonality>
-		<uiOrder>1</uiOrder>
 		<attributeTags>
 			<li>Scaly</li>
 			<li>Charging</li>
@@ -499,6 +489,7 @@
 			<MeleeCooldownFactor>1.1</MeleeCooldownFactor>
 			<VQEMH_HungerRateFactor>1.3</VQEMH_HungerRateFactor>
 		</statFactors>
+		<abilityToAdd>VQEMH_Charge</abilityToAdd>
 		<statOffsets>
 			<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
 		</statOffsets>
@@ -539,15 +530,13 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_HeadAttributes">
 		<defName>VQEMH_SerpentineHead</defName>
 		<label>serpentine head</label>
 		<description>A sleek snake-like head with overlapping scales, unblinking eyes, and long venomous fangs, built for sudden strikes and a lingering toxic bite.</description>
-		<category>VQEMH_Head</category>
 		<iconPath>UI/Attributes/Head/Attribute_Head_Serpentine</iconPath>
 		<powerLevel>3</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>1</uiOrder>
 		<attributeTags>
 			<li>Scaly</li>
 			<li>Venom</li>

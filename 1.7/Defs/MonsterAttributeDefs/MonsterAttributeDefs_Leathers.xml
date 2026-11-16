@@ -1,14 +1,19 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef Abstract="True" Name="VQE_MonsterHunt_LeatherAttributes">
+		<belongsToPartsPacks>
+			<li>VQE_MonsterHunt_PartsPack</li>
+		</belongsToPartsPacks>
+		<uiOrder>3</uiOrder>
+		<category>VQEMH_Leather</category>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Lightleathered</defName>
 		<label>lightleathered</label>
 		<description>Lightweight, thin leather. Not as protective as thicker leathers.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Leather_Lightleather</iconPath>
 		<powerLevel>0</powerLevel>
 		<commonality>5</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(140, 85, 36)</colorOverride>
 		<leatherOverride>Leather_Light</leatherOverride>
 		<symbolPacks>
@@ -20,15 +25,13 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Plainleathered</defName>
 		<label>plainleathered</label>
 		<description>Average, resilient leather, capable of absorbing moderate damage.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Leather_Plainleather</iconPath>
 		<powerLevel>1</powerLevel>
 		<commonality>5</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(162,106,57)</colorOverride>
 		<leatherOverride>Leather_Plain</leatherOverride>
 		<statOffsets>
@@ -44,15 +47,13 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Birdskinned</defName>
 		<label>birdskinned</label>
 		<description>Quite delicate leather covered in feathers. Provides some protection from heat or cold.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Leather_Birdskin</iconPath>
 		<powerLevel>0</powerLevel>
 		<commonality>5</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(76, 83, 99)</colorOverride>
 		<leatherOverride>Leather_Bird</leatherOverride>
 		<statOffsets>
@@ -71,15 +72,13 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_ElephantLeathered</defName>
 		<label>elephant leathered</label>
 		<description>A thick leather akin to that of an elephant. While quite tough, it is a poor insulator.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Leather_ElephantLeather</iconPath>
 		<powerLevel>2</powerLevel>
 		<commonality>4</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(130, 126, 119)</colorOverride>
 		<leatherOverride>Leather_Elephant</leatherOverride>
 		<statOffsets>
@@ -96,15 +95,13 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_DogLeathered</defName>
 		<label>dog leathered</label>
 		<description>Supple, lightly furred leather. Offers modest protection and some insulation against changes in temperature.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Leather_DogLeathered</iconPath>
 		<powerLevel>1</powerLevel>
 		<commonality>5</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(209, 168, 39)</colorOverride>
 		<leatherOverride>Leather_Dog</leatherOverride>
 		<statOffsets>
@@ -123,15 +120,13 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Wolfskinned</defName>
 		<label>wolfskinned</label>
 		<description>A dense, soft wolf-like pelt. Difficult to pierce and well suited to enduring cold weather.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Leather_Wolfskinned</iconPath>
 		<powerLevel>2</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(115, 110, 100)</colorOverride>
 		<leatherOverride>Leather_Wolf</leatherOverride>
 		<statOffsets>
@@ -150,15 +145,13 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_PantheraFurred</defName>
 		<label>panthera furred</label>
 		<description>A sleek, dark pelt resembling that of a large cat. Resists sharp attacks and protects particularly well against heat.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Fur_PantheraFurred</iconPath>
 		<powerLevel>1</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(60, 60, 60)</colorOverride>
 		<leatherOverride>Leather_Panthera</leatherOverride>
 		<statOffsets>
@@ -177,15 +170,13 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Camelhided</defName>
 		<label>camelhided</label>
 		<description>Resilient, sandy-coloured hide. Its strong temperature regulation helps the beast withstand hot climates.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Leather_Camelhided</iconPath>
 		<powerLevel>1</powerLevel>
 		<commonality>5</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(204, 180, 150)</colorOverride>
 		<leatherOverride>Leather_Camel</leatherOverride>
 		<statOffsets>
@@ -204,15 +195,13 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Bluefurred</defName>
 		<label>bluefurred</label>
 		<description>A thick pelt with a distinctive blue-grey tint. Provides moderate protection and good insulation against the cold.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Fur_BlueFurred</iconPath>
 		<powerLevel>1</powerLevel>
 		<commonality>5</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(152, 170, 174)</colorOverride>
 		<leatherOverride>Leather_Bluefur</leatherOverride>
 		<statOffsets>
@@ -231,15 +220,13 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Bearskinned</defName>
 		<label>bearskinned</label>
 		<description>Strong leather covered in dense bear-like fur. Tougher than ordinary leather and effective at regulating both heat and cold.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Leather_Bearskinned</iconPath>
 		<powerLevel>2</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(112, 82, 65)</colorOverride>
 		<leatherOverride>Leather_Bear</leatherOverride>
 		<statOffsets>
@@ -258,15 +245,13 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_HumanLeathered</defName>
 		<label>human leathered</label>
 		<description>Unsettling, human-like skin stretched across the beast. Provides modest protection and little insulation.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Leather_HumanLeathered</iconPath>
 		<powerLevel>0</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(211, 194, 143)</colorOverride>
 		<leatherOverride>Leather_Human</leatherOverride>
 		<statOffsets>
@@ -283,15 +268,13 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Pigskinned</defName>
 		<label>pigskinned</label>
 		<description>Smooth, lightly bristled skin. Offers modest protection, but does little to shield the beast from extreme temperatures.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Leather_Pigskinned</iconPath>
 		<powerLevel>0</powerLevel>
 		<commonality>5</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(174, 150, 126)</colorOverride>
 		<leatherOverride>Leather_Pig</leatherOverride>
 		<statOffsets>
@@ -308,15 +291,13 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Foxfurred</defName>
 		<label>foxfurred</label>
 		<description>A rich, reddish pelt with a soft undercoat. Provides decent protection and keeps the beast warm in cold weather.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Fur_FoxFurred</iconPath>
 		<powerLevel>1</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(178, 100, 34)</colorOverride>
 		<leatherOverride>Leather_Fox</leatherOverride>
 		<statOffsets>
@@ -335,15 +316,13 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Lizardskinned</defName>
 		<label>lizardskinned</label>
 		<description>Tough, greenish reptile skin. Resists both sharp and blunt attacks, but offers little insulation.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Lizardskin</iconPath>
 		<powerLevel>1</powerLevel>
 		<commonality>5</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(101, 116, 58)</colorOverride>
 		<leatherOverride>Leather_Lizard</leatherOverride>
 		<statOffsets>
@@ -360,15 +339,13 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_ThickLizardskinned</defName>
 		<label>thick lizardskinned</label>
 		<description>Thick, dark green reptile skin with heavy protective scales. Considerably tougher than ordinary lizardskin, but offers little insulation.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_ThickLizardskin</iconPath>
 		<powerLevel>2</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(86, 99, 49)</colorOverride>
 		<leatherOverride>Leather_Lizard</leatherOverride>
 		<statOffsets>
@@ -385,18 +362,16 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Snakeskinned</defName>
 		<label>snakeskinned</label>
 		<description>Supple, yellow-green reptile skin with smooth overlapping scales. Flexes easily with the beast’s movements, allowing it to move more swiftly.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Snakeskin</iconPath>
 		<powerLevel>2</powerLevel>
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
 		<commonality>3</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(118, 124, 58)</colorOverride>
 		<leatherOverride>Leather_Lizard</leatherOverride>
 		<statOffsets>
@@ -414,18 +389,16 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_HeavyFurred</defName>
 		<label>heavy furred</label>
 		<description>Thick leather covered in a long, rugged mat of fur. Provides strong protection and excellent insulation against cold.</description>
-		<category>VQEMH_Leather</category>
 		<attributeTags>
 			<li>Furry</li>
 		</attributeTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Fur_HeavyFurred</iconPath>
 		<powerLevel>3</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(189, 161, 116)</colorOverride>
 		<leatherOverride>Leather_Heavy</leatherOverride>
 		<statOffsets>
@@ -444,15 +417,13 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_RhinocerosLeathered</defName>
 		<label>rhinoceros leathered</label>
 		<description>Exceptionally durable, grey hide. Highly resistant to sharp attacks, but only a modest insulator.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Leather_RhinocerosLeathered</iconPath>
 		<powerLevel>3</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(150, 150, 150)</colorOverride>
 		<leatherOverride>Leather_Rhinoceros</leatherOverride>
 		<statOffsets>
@@ -471,18 +442,16 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_ThrumboFurred</defName>
 		<label>thrumbofurred</label>
 		<description>A luxurious, pale pelt of extraordinary strength. Exceptionally difficult to pierce and highly effective at regulating temperature.</description>
-		<category>VQEMH_Leather</category>
 		<attributeTags>
 			<li>Furry</li>
 		</attributeTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Fur_ThrumboFurred</iconPath>
 		<powerLevel>5</powerLevel>
 		<commonality>1</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(233, 233, 233)</colorOverride>
 		<leatherOverride>Leather_Thrumbo</leatherOverride>
 		<statOffsets>
@@ -501,15 +470,13 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef MayRequire="Ludeon.RimWorld.Anomaly">
+	<VEF.Monsters.MonsterAttributeDef MayRequire="Ludeon.RimWorld.Anomaly" ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_DreadLeathered</defName>
 		<label>dread leathered</label>
 		<description>Thick, monstrous leather covered in ugly scars and whorls. Highly resistant to sharp attacks and reasonably insulating against cold.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Leather_DreadLeathered</iconPath>
 		<powerLevel>3</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(84, 91, 90)</colorOverride>
 		<leatherOverride>Leather_Dread</leatherOverride>
 		<statOffsets>
@@ -527,15 +494,13 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Beasthided</defName>
 		<label>beasthided</label>
 		<description>Rugged, scarred hide with a coarse texture and a faint odor of decay. Resists sharp attacks and provides some insulation against cold.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Leather_Beasthided</iconPath>
 		<powerLevel>3</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(131, 76, 76)</colorOverride>
 		<leatherOverride>VQEMH_Leather_Beasthide</leatherOverride>
 		<statOffsets>
@@ -553,15 +518,13 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_ThickBeasthided</defName>
 		<label>thick beasthided</label>
 		<description>Dense layers of thick, dark beasthide. Provides substantial protection against sharp and blunt attacks, with some resistance to heat.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Leather_ThickBeasthided</iconPath>
 		<powerLevel>4</powerLevel>
 		<commonality>2</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(112, 63, 63)</colorOverride>
 		<leatherOverride>VQEMH_Leather_ThickBeasthide</leatherOverride>
 		<statOffsets>
@@ -581,15 +544,13 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_ArmouredBeasthided</defName>
 		<label>armoured beasthided</label>
 		<description>Naturally hardened, plate-like beasthide. Offers exceptional protection against sharp attacks, strong resistance to blunt blows, and improved protection from heat.</description>
-		<category>VQEMH_Leather</category>
 		<iconPath>UI/Attributes/Leather/Attribute_Leather_ThickBeasthided</iconPath>
 		<powerLevel>5</powerLevel>
 		<commonality>1</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(96, 78, 78)</colorOverride>
 		<leatherOverride>VQEMH_Leather_ArmouredBeasthide</leatherOverride>
 		<statOffsets>
@@ -609,18 +570,16 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Steelscale</defName>
 		<label>steelscale</label>
 		<description>Overlapping scales of dull grey steel. Provides dependable protection against cuts and impacts, with moderate resistance to heat.</description>
-		<category>VQEMH_Leather</category>
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Steelscale</iconPath>
 		<powerLevel>3</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(105, 105, 105)</colorOverride>
 		<leatherOverride>Steel</leatherOverride>
 		<statOffsets>
@@ -638,18 +597,16 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Plasteelscale</defName>
 		<label>plasteelscale</label>
 		<description>Pale metallic scales reinforced with plasteel. Exceptionally durable and highly resistant to both physical blows and heat.</description>
-		<category>VQEMH_Leather</category>
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Plasteelscale</iconPath>
 		<powerLevel>5</powerLevel>
 		<commonality>1</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(160, 178, 181)</colorOverride>
 		<leatherOverride>Plasteel</leatherOverride>
 		<statOffsets>
@@ -667,18 +624,16 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Granitescale</defName>
 		<label>granitescale</label>
 		<description>Thick, interlocking scales of hard granite. Provides the strongest physical protection among ordinary stone scales and excellent resistance to heat.</description>
-		<category>VQEMH_Leather</category>
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Granitescale</iconPath>
 		<powerLevel>4</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(105, 95, 97)</colorOverride>
 		<leatherOverride>BlocksGranite</leatherOverride>
 		<statOffsets>
@@ -696,18 +651,16 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Marblescale</defName>
 		<label>marblescale</label>
 		<description>Smooth, pale scales of veined marble. Less durable than granite, but still provides substantial protection and excellent resistance to heat.</description>
-		<category>VQEMH_Leather</category>
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Marblescale</iconPath>
 		<powerLevel>3</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(132, 135, 132)</colorOverride>
 		<leatherOverride>BlocksMarble</leatherOverride>
 		<statOffsets>
@@ -725,18 +678,16 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Sandstonescale</defName>
 		<label>sandstonescale</label>
 		<description>Coarse, earthy scales of layered sandstone. Offers solid protection and excellent resistance to heat, though individual scales can chip under repeated blows.</description>
-		<category>VQEMH_Leather</category>
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Sandstonescale</iconPath>
 		<powerLevel>4</powerLevel>
 		<commonality>4</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(126, 104, 94)</colorOverride>
 		<leatherOverride>BlocksSandstone</leatherOverride>
 		<statOffsets>
@@ -754,18 +705,16 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Slatescale</defName>
 		<label>slatescale</label>
 		<description>Dark, flat scales of layered slate. Deflects cuts and resists heat, but the thin stone layers can split under heavy impacts.</description>
-		<category>VQEMH_Leather</category>
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Slatescale</iconPath>
 		<powerLevel>4</powerLevel>
 		<commonality>4</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(70, 70, 70)</colorOverride>
 		<leatherOverride>BlocksSlate</leatherOverride>
 		<statOffsets>
@@ -783,18 +732,16 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Goldscale</defName>
 		<label>goldscale</label>
 		<description>Gleaming golden scales covering the beast. The soft metal offers modest physical protection and some resistance to heat, while making the hide exceptionally valuable.</description>
-		<category>VQEMH_Leather</category>
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Goldscale</iconPath>
 		<powerLevel>2</powerLevel>
 		<commonality>1</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(255, 235, 122)</colorOverride>
 		<leatherOverride>Gold</leatherOverride>
 		<statOffsets>
@@ -812,18 +759,16 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Silverscale</defName>
 		<label>silverscale</label>
 		<description>Closely overlapping scales of pale silver. Slightly tougher than gold scales, with moderate protection against attacks and heat.</description>
-		<category>VQEMH_Leather</category>
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Silverscale</iconPath>
 		<powerLevel>2</powerLevel>
 		<commonality>2</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(180, 173, 150)</colorOverride>
 		<leatherOverride>Silver</leatherOverride>
 		<statOffsets>
@@ -841,18 +786,16 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Jadescale</defName>
 		<label>jadescale</label>
 		<description>Polished green scales of dense jade. Their brittle construction offers limited physical protection, but excellent resistance to heat.</description>
-		<category>VQEMH_Leather</category>
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Jadescale</iconPath>
 		<powerLevel>2</powerLevel>
 		<commonality>2</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(85, 118, 69)</colorOverride>
 		<leatherOverride>Jade</leatherOverride>
 		<statOffsets>
@@ -870,18 +813,16 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef MayRequire="Ludeon.RimWorld.Odyssey">
+	<VEF.Monsters.MonsterAttributeDef MayRequire="Ludeon.RimWorld.Odyssey" ParentName="VQE_MonsterHunt_LeatherAttributes">
 		<defName>VQEMH_Obsidianscale</defName>
 		<label>obsidianscale</label>
 		<description>Glossy black scales of volcanic obsidian. The glassy plates are brittle under impact, but provide excellent resistance to heat.</description>
-		<category>VQEMH_Leather</category>
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Obsidianscale</iconPath>
 		<powerLevel>2</powerLevel>
 		<commonality>2</commonality>
-		<uiOrder>3</uiOrder>
 		<colorOverride>(50, 50, 50)</colorOverride>
 		<leatherOverride>Obsidian</leatherOverride>
 		<statOffsets>

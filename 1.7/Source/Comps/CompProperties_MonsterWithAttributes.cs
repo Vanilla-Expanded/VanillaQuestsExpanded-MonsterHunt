@@ -11,7 +11,7 @@ namespace VEF.Monsters
     {
         public MonsterAttributeDef forcedBodyAttribute;
 
-        public string partsPack = "VQE-MonsterHunt";
+        public List<string> partsPacks;
 
         public int maxAmountOfAttributes = 12;
 

@@ -19,6 +19,9 @@
 		<prerequisiteTags>
 			<li>Feathered</li>
 		</prerequisiteTags>
+		<belongsToPartsPacks>
+			<li>VQE_MonsterHunt_PartsPack</li>
+		</belongsToPartsPacks>
 		<abilityToAdd>VQEMH_WingedLeap</abilityToAdd>
 		<texturePath>Things/BodyParts/Wings/BeastWings_Feather</texturePath>
 		<outlinePath>Things/BodyParts/Wings/BeastWings_Feather_Outline</outlinePath>

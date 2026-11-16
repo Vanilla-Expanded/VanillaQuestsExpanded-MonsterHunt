@@ -1,14 +1,19 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef Abstract="True" Name="VQE_MonsterHunt_BodyAttributes">
+		<belongsToPartsPacks>
+			<li>VQE_MonsterHunt_PartsPack</li>
+		</belongsToPartsPacks>
+		<uiOrder>0</uiOrder>
+		<category>VQEMH_Body</category>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
 		<defName>VQEMH_CanineBody</defName>
 		<label>canine body</label>
 		<description>A sturdy, four-legged canine frame designed for swift movement, predatory endurance, and agility.</description>
-		<category>VQEMH_Body</category>
 		<iconPath>UI/Attributes/Body/Attribute_Body_Canine</iconPath>
 		<powerLevel>0</powerLevel>
 		<commonality>5</commonality>
-		<uiOrder>0</uiOrder>
 		<attributeTags>
 			<li>Furry</li>
 			<li>Legged</li>
@@ -51,7 +56,7 @@
 				</dataWest>
 			</li>
 		</tailAttachmentPoints>
-		<tailAttachmentScale>0.75</tailAttachmentScale>
+		<tailAttachmentScale>0.66</tailAttachmentScale>
 		<symbolPacks>
 			<adjectives>
 				<li>furious</li>
@@ -88,15 +93,13 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
 		<defName>VQEMH_UrsineBody</defName>
 		<label>ursine body</label>
 		<description>A hulking, four-legged ursine frame built for crushing strength, thick-skinned endurance, and devastating claw strikes.</description>
-		<category>VQEMH_Body</category>
 		<iconPath>UI/Attributes/Body/Attribute_Body_Ursine</iconPath>
 		<powerLevel>3</powerLevel>
 		<commonality>5</commonality>
-		<uiOrder>0</uiOrder>
 		<attributeTags>
 			<li>Furry</li>
 			<li>Legged</li>
@@ -139,7 +142,7 @@
 				</dataWest>
 			</li>
 		</tailAttachmentPoints>
-		<tailAttachmentScale>0.75</tailAttachmentScale>
+		<tailAttachmentScale>0.66</tailAttachmentScale>
 		<symbolPacks>
 			<adjectives>
 				<li>hulking</li>
@@ -176,15 +179,13 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
 		<defName>VQEMH_ColossalBody</defName>
 		<label>colossal body</label>
 		<description>A towering, four-legged frame built for immense weight, near-impenetrable hide, and bone-crushing stomps.</description>
-		<category>VQEMH_Body</category>
 		<iconPath>UI/Attributes/Body/Attribute_Body_Colossal</iconPath>
 		<powerLevel>5</powerLevel>
 		<commonality>1</commonality>
-		<uiOrder>0</uiOrder>
 		<attributeTags>
 			<li>Furry</li>
 			<li>Legged</li>
@@ -264,15 +265,13 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
 		<defName>VQEMH_AvianBody</defName>
 		<label>avian body</label>
 		<description>A giant, two-legged avian frame designed for rapid pursuit, powerful running strides, and disembowelling talon strikes.</description>
-		<category>VQEMH_Body</category>
 		<iconPath>UI/Attributes/Body/Attribute_Body_Avian</iconPath>
 		<powerLevel>3</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>0</uiOrder>
 		<attributeTags>
 			<li>Feathered</li>
 			<li>Legged</li>
@@ -352,15 +351,13 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
 		<defName>VQEMH_MegaBody</defName>
 		<label>mega body</label>
 		<description>A massive, shaggy frame built for exceptional resilience, immense forelimb strength, and slow, devastating sweeps of its giant claws.</description>
-		<category>VQEMH_Body</category>
 		<iconPath>UI/Attributes/Body/Attribute_Body_Mega</iconPath>
 		<powerLevel>4</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>0</uiOrder>
 		<attributeTags>
 			<li>Furry</li>
 			<li>Legged</li>
@@ -403,7 +400,7 @@
 				</dataWest>
 			</li>
 		</tailAttachmentPoints>
-		<tailAttachmentScale>0.9</tailAttachmentScale>
+		<tailAttachmentScale>0.66</tailAttachmentScale>
 		<symbolPacks>
 			<adjectives>
 				<li>shaggy</li>
@@ -440,15 +437,13 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
 		<defName>VQEMH_FelineBody</defName>
 		<label>feline body</label>
 		<description>A powerful, four-legged feline frame designed for explosive speed, muscular agility, and rapid, flesh-rending claw strikes.</description>
-		<category>VQEMH_Body</category>
 		<iconPath>UI/Attributes/Body/Attribute_Body_Feline</iconPath>
 		<powerLevel>3</powerLevel>
 		<commonality>5</commonality>
-		<uiOrder>0</uiOrder>
 		<attributeTags>
 			<li>Furry</li>
 			<li>Legged</li>
@@ -528,15 +523,13 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
 		<defName>VQEMH_ReptilianBody</defName>
 		<label>reptilian body</label>
 		<description>A gigantic, four-legged reptilian frame built for armoured endurance, powerful crawling strides, and vicious claw strikes.</description>
-		<category>VQEMH_Body</category>
 		<iconPath>UI/Attributes/Body/Attribute_Body_Reptilian</iconPath>
 		<powerLevel>4</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>0</uiOrder>
 		<attributeTags>
 			<li>Scaly</li>
 			<li>Legged</li>
@@ -579,7 +572,7 @@
 				</dataWest>
 			</li>
 		</tailAttachmentPoints>
-		<tailAttachmentScale>1</tailAttachmentScale>
+		<tailAttachmentScale>0.66</tailAttachmentScale>
 		<symbolPacks>
 			<adjectives>
 				<li>reptilian</li>
@@ -616,15 +609,13 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
 		<defName>VQEMH_SerpentineBody</defName>
 		<label>serpentine body</label>
 		<description>An enormous, limbless serpentine frame designed for sinuous pursuit, crushing muscular strength, and devastating lashes of its coiled body.</description>
-		<category>VQEMH_Body</category>
 		<iconPath>UI/Attributes/Body/Attribute_Body_Serpentine</iconPath>
 		<powerLevel>4</powerLevel>
 		<commonality>2</commonality>
-		<uiOrder>0</uiOrder>
 		<attributeTags>
 			<li>Scaly</li>
 			<li>Limbless</li>

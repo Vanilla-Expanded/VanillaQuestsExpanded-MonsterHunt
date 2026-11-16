@@ -1,14 +1,19 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef Abstract="True" Name="VQE_MonsterHunt_TailAttributes">
+		<belongsToPartsPacks>
+			<li>VQE_MonsterHunt_PartsPack</li>
+		</belongsToPartsPacks>
+		<uiOrder>2</uiOrder>
+		<category>VQEMH_Tail</category>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_TailAttributes">
 		<defName>VQEMH_CanineTail</defName>
 		<label>canine tail</label>
 		<description>A thick, furry canine tail that twitches and sways with the beast's movements, aiding in balance and expressive maneuverability.</description>
-		<category>VQEMH_Tail</category>
 		<iconPath>UI/Attributes/Tail/Attribute_Tail_Canine</iconPath>
 		<powerLevel>0</powerLevel>
 		<commonality>5</commonality>
-		<uiOrder>2</uiOrder>
 		<attributeTags>
 			<li>Furry</li>
 			<li>Tail</li>
@@ -55,15 +60,13 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_TailAttributes">
 		<defName>VQEMH_SmoothTail</defName>
 		<label>smooth tail</label>
 		<description>A long, smooth-skinned tail that tapers to a fine point, flexing with the beast’s movements to aid balance and quick changes of direction.</description>
-		<category>VQEMH_Tail</category>
 		<iconPath>UI/Attributes/Tail/Attribute_Tail_Smooth</iconPath>
 		<powerLevel>0</powerLevel>
 		<commonality>5</commonality>
-		<uiOrder>2</uiOrder>
 		<attributeTags>
 			<li>Tail</li>
 		</attributeTags>
@@ -116,15 +119,13 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_TailAttributes">
 		<defName>VQEMH_WhipTail</defName>
 		<label>whip tail</label>
 		<description>An elongated, cord-like tail with a powerful muscular base and a tough, tapering tip, capable of delivering rapid, bone-bruising lashes.</description>
-		<category>VQEMH_Tail</category>
 		<iconPath>UI/Attributes/Tail/Attribute_Tail_Whip</iconPath>
 		<powerLevel>3</powerLevel>
 		<commonality>3</commonality>
-		<uiOrder>2</uiOrder>
 		<attributeTags>
 			<li>Tail</li>
 		</attributeTags>
@@ -142,6 +143,7 @@
 		<statFactors>
 			<VQEMH_HungerRateFactor>1.1</VQEMH_HungerRateFactor>
 		</statFactors>
+		<abilityToAdd>VQEMH_TailWhipStrike</abilityToAdd>
 		<hediffToAdd>VQEMH_WhipTail</hediffToAdd>
 		<symbolPacks>
 			<adjectives>

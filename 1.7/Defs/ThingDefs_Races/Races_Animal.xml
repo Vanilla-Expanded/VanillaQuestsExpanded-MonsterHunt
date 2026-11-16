@@ -20,6 +20,7 @@
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_CanineBody</forcedBodyAttribute>
+				<partsPacks><li>VQE_MonsterHunt_PartsPack</li></partsPacks>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -170,6 +171,7 @@
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_UrsineBody</forcedBodyAttribute>
+				<partsPacks><li>VQE_MonsterHunt_PartsPack</li></partsPacks>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -321,6 +323,7 @@
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_ColossalBody</forcedBodyAttribute>
+				<partsPacks><li>VQE_MonsterHunt_PartsPack</li></partsPacks>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -465,6 +468,7 @@
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_AvianBody</forcedBodyAttribute>
+				<partsPacks><li>VQE_MonsterHunt_PartsPack</li></partsPacks>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -618,6 +622,7 @@
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_MegaBody</forcedBodyAttribute>
+				<partsPacks><li>VQE_MonsterHunt_PartsPack</li></partsPacks>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -755,6 +760,7 @@
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_FelineBody</forcedBodyAttribute>
+				<partsPacks><li>VQE_MonsterHunt_PartsPack</li></partsPacks>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -907,6 +913,7 @@
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_ReptilianBody</forcedBodyAttribute>
+				<partsPacks><li>VQE_MonsterHunt_PartsPack</li></partsPacks>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1054,6 +1061,7 @@
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_SerpentineBody</forcedBodyAttribute>
+				<partsPacks><li>VQE_MonsterHunt_PartsPack</li></partsPacks>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>

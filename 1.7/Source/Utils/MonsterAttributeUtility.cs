@@ -57,7 +57,7 @@ namespace VEF.Monsters
 
         public static void AddRandomAttribute(CompMonsterWithAttributes comp, MonsterAttributeCategoryDef attributeCategory, string partsPack)
         {
-            MonsterAttributeDef attribute = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.category == attributeCategory && x.belongsToPartsPack == partsPack).RandomElementByWeight(x => x.commonality);
+            MonsterAttributeDef attribute = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.category == attributeCategory && x.belongsToPartsPacks.Contains(partsPack)).RandomElementByWeight(x => x.commonality);
             AddAttribute(comp, attribute);
 
         }
@@ -92,7 +92,7 @@ namespace VEF.Monsters
             }
         }
 
-        public static void SpawnRandomMonster(IntVec3 pos, Map map, int basePowerLevelBudget = -1, bool doPostSpawn = false, Pawn existingPawn = null)
+        public static void SpawnRandomMonster(IntVec3 pos, Map map, int basePowerLevelBudget = -1, bool doPostSpawn = false, Pawn existingPawn = null, bool onlyHostile = true)
         {
 
             int powerLevelBudget = basePowerLevelBudget;
@@ -108,7 +108,9 @@ namespace VEF.Monsters
 
             if (existingPawn is null) {
                 List<ThingDef> possibleBaseAnimalsWithBodyInBudget = StaticCollections.monsters.Where(x => x.GetCompProperties<CompProperties_MonsterWithAttributes>() is CompProperties_MonsterWithAttributes compProperties &&
-                compProperties.forcedBodyAttribute.powerLevel <= powerLevelBudget).ToList();
+                compProperties.forcedBodyAttribute.powerLevel <= powerLevelBudget && compProperties.goManhunterOnSpawn).ToList();
+
+                if (possibleBaseAnimalsWithBodyInBudget.Count == 0) return;
 
                 ThingDef chosenMonster = possibleBaseAnimalsWithBodyInBudget.RandomElementByWeight(x =>
                     x.GetCompProperties<CompProperties_MonsterWithAttributes>() is CompProperties_MonsterWithAttributes compProperties
@@ -134,7 +136,7 @@ namespace VEF.Monsters
             for (int i = 0; i < comp.Props.headAmount;i++)
             {
                 List<MonsterAttributeDef> possibleHeadsInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.powerLevel <= powerLevelBudget &&
-                x.category == InternalDefOf.VQEMH_Head && x.belongsToPartsPack == comp.Props.partsPack
+                x.category == InternalDefOf.VQEMH_Head && comp.Props.partsPacks.ContainsAny(x.belongsToPartsPacks)
                 && collatedTags.ContainsNone(x.exclusionTags) && collatedTags.ContainsAll(x.prerequisiteTags)
                 ).ToList();
                 if (possibleHeadsInBudget.Count > 0)
@@ -153,7 +155,7 @@ namespace VEF.Monsters
             //Select leather attribute
 
             List<MonsterAttributeDef> possibleLeathersInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.powerLevel <= powerLevelBudget &&
-            x.category == InternalDefOf.VQEMH_Leather && x.belongsToPartsPack == comp.Props.partsPack
+            x.category == InternalDefOf.VQEMH_Leather &&  comp.Props.partsPacks.ContainsAny(x.belongsToPartsPacks)
             && collatedTags.ContainsNone(x.exclusionTags) && collatedTags.ContainsAll(x.prerequisiteTags)).ToList();
             if (possibleLeathersInBudget.Count > 0)
             {
@@ -171,7 +173,7 @@ namespace VEF.Monsters
             for (int i = 0; i < comp.Props.tailAmount; i++)
             {
                 List<MonsterAttributeDef> possibleTailsInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.powerLevel <= powerLevelBudget &&
-                x.category == InternalDefOf.VQEMH_Tail && x.belongsToPartsPack == comp.Props.partsPack
+                x.category == InternalDefOf.VQEMH_Tail && comp.Props.partsPacks.ContainsAny(x.belongsToPartsPacks)
                 && collatedTags.ContainsNone(x.exclusionTags) && collatedTags.ContainsAll(x.prerequisiteTags)).ToList();
                 if (possibleTailsInBudget.Count > 0)
                 {
@@ -192,7 +194,7 @@ namespace VEF.Monsters
             {
                 List<MonsterAttributeDef> possibleMiscsInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => !comp.attributes.Contains(x) &&x.powerLevel <= powerLevelBudget &&
                 (x.category == InternalDefOf.VQEMH_Misc|| (x.category == InternalDefOf.VQEMH_Attachment && (comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Attachment).Count() < comp.Props.attachmentAmount)))
-                && x.belongsToPartsPack == comp.Props.partsPack
+                && comp.Props.partsPacks.ContainsAny(x.belongsToPartsPacks)
                 && collatedTags.ContainsNone(x.exclusionTags) && collatedTags.ContainsAll(x.prerequisiteTags)                           
                 ).ToList();
                 if (possibleMiscsInBudget.Count > 0)
@@ -259,6 +261,11 @@ namespace VEF.Monsters
         public static bool ContainsAll<T>(this IEnumerable<T> source, IEnumerable<T> other)
         {
             return other.All(x => source.Contains(x));
+        }
+
+        public static bool ContainsAny<T>(this IEnumerable<T> source, IEnumerable<T> other)
+        {
+            return source.Any(x => other.Contains(x));
         }
 
 
