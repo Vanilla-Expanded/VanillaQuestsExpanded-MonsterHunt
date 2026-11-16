@@ -214,8 +214,16 @@ namespace VEF.Monsters
 
 
             }
+            /*string forcedLabel = comp.attributes.FirstOrDefault(x => x.forceLabel != "")?.forceLabel;
+
+            if (forcedLabel != null)
+            {
+                pawn ??= existingPawn;
+                pawn.Name = new NameSingle(forcedLabel);
+            }*/
+
             //Spawn finished monster
-            if(existingPawn is null)
+            if (existingPawn is null)
             {
                 GenSpawn.Spawn(pawn, pos, map);
                 if (doPostSpawn)

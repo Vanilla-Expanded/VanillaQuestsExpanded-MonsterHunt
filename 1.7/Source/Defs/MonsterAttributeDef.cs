@@ -66,6 +66,8 @@ namespace VEF.Monsters
 
         public ColorInt colorOverride;
 
+        public bool neverTint = false;
+
         public ShaderTypeDef shaderOverride;
 
         public ThingDef leatherOverride;
@@ -75,6 +77,8 @@ namespace VEF.Monsters
         public List<string> belongsToPartsPacks;
 
         public bool summonsAdditionalMonsters = false;
+
+        public string forceLabel = "";
 
 
         public override IEnumerable<string> ConfigErrors()

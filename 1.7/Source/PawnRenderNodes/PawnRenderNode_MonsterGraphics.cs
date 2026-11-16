@@ -29,12 +29,15 @@ namespace VEF.Monsters
 
         public ShaderTypeDef cachedShader;
 
+        public MonsterAttributeDef cachedAttribute;
+
         public string PartGraphic(Pawn pawn)
         {
             if (cachedTexPath.NullOrEmpty())
             {
                 CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();
                 MonsterAttributeDef attribute;
+
                 List<MonsterAttributeDef> attributes = comp.attributes.Where(x => x.category == Props.category).ToList();
                 if (attributes.Count > 0)
                 {
@@ -44,6 +47,7 @@ namespace VEF.Monsters
 
                 if (attribute != null)
                 {
+                    cachedAttribute = attribute;
                     if (Props.graphicType == GraphicOutlineType.Outline)
                     {
                         cachedTexPath = attribute.outlinePath;
@@ -94,7 +98,7 @@ namespace VEF.Monsters
 
         public Color PartColor(Pawn pawn)
         {
-            if (cachedColor == Color.white)
+            if (!cachedAttribute.neverTint && cachedColor == Color.white)
             {
                 CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();
                 cachedColor = comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Leather).Select(x => x.colorOverride).FirstOrDefault().ToColor;

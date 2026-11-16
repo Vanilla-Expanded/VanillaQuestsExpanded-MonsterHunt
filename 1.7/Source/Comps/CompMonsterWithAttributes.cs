@@ -13,10 +13,16 @@ namespace VEF.Monsters
 
         public List<MonsterAttributeDef> attributes = new List<MonsterAttributeDef>();
 
+       
 
         public CompProperties_MonsterWithAttributes Props => (CompProperties_MonsterWithAttributes)props;
 
+        public override string TransformLabel(string label)
+        {
+            
 
+            return "BLA BLAAA";
+        }
 
         public override void PostSpawnSetup(bool respawningAfterLoad)
         {
