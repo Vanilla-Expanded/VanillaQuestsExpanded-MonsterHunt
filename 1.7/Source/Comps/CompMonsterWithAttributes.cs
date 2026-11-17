@@ -13,6 +13,27 @@ namespace VEF.Monsters
 
         public List<MonsterAttributeDef> attributes = new List<MonsterAttributeDef>();
         public Color cachedLeatherColor = Color.white;
+        public bool hasGeneratedName;
+        private string generatedDescription;
+        private int descriptionVersion;
+
+        public string Description
+        {
+            get
+            {
+                if (generatedDescription.NullOrEmpty() || descriptionVersion != MonsterDescriptionUtility.FormatVersion)
+                {
+                    generatedDescription = MonsterDescriptionUtility.GenerateDescription(this);
+                    descriptionVersion = MonsterDescriptionUtility.FormatVersion;
+                }
+                return generatedDescription;
+            }
+        }
+
+        public void InvalidateDescription()
+        {
+            generatedDescription = null;
+        }
 
 
         public CompProperties_MonsterWithAttributes Props => (CompProperties_MonsterWithAttributes)props;
@@ -43,6 +64,9 @@ namespace VEF.Monsters
                 }
                
             }
+
+            MonsterNameUtility.EnsureName(this);
+            _ = Description;
         }
 
         public override void PostExposeData()
@@ -51,6 +75,15 @@ namespace VEF.Monsters
 
             Scribe_Collections.Look(ref attributes, "attributes", LookMode.Def);
             Scribe_Values.Look(ref cachedLeatherColor, "cachedLeatherColor", Color.white);
+            Scribe_Values.Look(ref hasGeneratedName, "hasGeneratedName");
+            Scribe_Values.Look(ref generatedDescription, "generatedDescription");
+            Scribe_Values.Look(ref descriptionVersion, "descriptionVersion");
+
+            // Preserve names assigned before procedural naming was introduced, including player names.
+            if (Scribe.mode == LoadSaveMode.PostLoadInit && parent is Pawn pawn && pawn.Name?.IsValid == true)
+            {
+                hasGeneratedName = true;
+            }
         }
 
         public override IEnumerable<Gizmo> CompGetGizmosExtra()

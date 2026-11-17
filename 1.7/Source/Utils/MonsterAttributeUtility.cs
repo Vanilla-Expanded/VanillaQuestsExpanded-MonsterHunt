@@ -28,6 +28,7 @@ namespace VEF.Monsters
         {
             comp?.attributes?.Add(attribute);
             comp?.cachedLeatherColor = Color.white;
+            comp?.InvalidateDescription();
             Pawn pawn = comp?.parent as Pawn;
             if (pawn != null)
             {
@@ -67,6 +68,7 @@ namespace VEF.Monsters
         {
             comp?.attributes?.Remove(attribute);
             comp?.cachedLeatherColor = Color.white;
+            comp?.InvalidateDescription();
             Pawn pawn = comp?.parent as Pawn;
             if (pawn != null)
             {
@@ -216,6 +218,8 @@ namespace VEF.Monsters
 
             }
            
+            MonsterNameUtility.EnsureName(comp);
+
             if (existingPawn is null)
             {
                 GenSpawn.Spawn(pawn, pos, map);

@@ -17,6 +17,10 @@ namespace VEF.Monsters
         public static MonsterAttributeCategoryDef VQEMH_Attachment;
         public static MonsterAttributeCategoryDef VQEMH_Misc;
 
+        public static RulePackDef VQEMH_MonsterName;
+        public static RulePackDef VQEMH_MonsterDescription;
+        public static RulePackDef VQEMH_MonsterDescription_Observations;
+
         public static ThingDef VQEMH_Leather_Beasthide;
         public static ThingDef VQEMH_Leather_ThickBeasthide;
         public static ThingDef VQEMH_Leather_ArmouredBeasthide;

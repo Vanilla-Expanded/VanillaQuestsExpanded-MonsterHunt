@@ -10,6 +10,8 @@ namespace VEF.Monsters
     public class ITab_MonsterAttributes : ITab
     {
         protected Vector2 scrollPosition;
+        private static Vector2 descriptionScrollPosition;
+        private static CompMonsterWithAttributes descriptionOwner;
 
         private static float scrollHeight;
         private static float attributeHeight;
@@ -78,14 +80,14 @@ namespace VEF.Monsters
             Rect position = rect2.ContractedBy(10f);
             GUI.BeginGroup(position);
             float num = Text.LineHeight * 3f;
-            float descriptionHeight = 100f;
+            float descriptionHeight = 160f;
             float spacing = 6f;
 
             Rect rect3 = new Rect(0f, 0f, position.width, position.height - num - descriptionHeight - spacing * 2f - 12f);
             DrawMonsterAttributeSections(rect3, target, comp, ref scrollPosition);
 
             Rect descriptionRect = new Rect(0f, rect3.yMax + spacing, position.width, descriptionHeight);
-            DrawMonsterDescription(descriptionRect);
+            DrawMonsterDescription(descriptionRect, comp);
 
             Rect rect4 = new Rect(0f, descriptionRect.yMax + spacing, position.width - 140f - 4f, num);
             rect4.yMax = descriptionRect.yMax + num + spacing;
@@ -240,17 +242,28 @@ namespace VEF.Monsters
             GUI.EndGroup();
         }
 
-        private static void DrawMonsterDescription(Rect rect)
+        private static void DrawMonsterDescription(Rect rect, CompMonsterWithAttributes comp)
         {
             const float horizontalPadding = 16f;
             const float verticalPadding = 8f;
 
-            string description = "This is a full description of the monster, which is procedurally generated based on the attributes picked. The rulepack def is not yet done, so for now it's just Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet magna aliquam erat volutpat.";
+            string description = comp.Description;
+
+            if (descriptionOwner != comp)
+            {
+                descriptionOwner = comp;
+                descriptionScrollPosition = Vector2.zero;
+            }
 
             Text.Font = GameFont.Small;
             Text.Anchor = TextAnchor.UpperLeft;
 
-            Widgets.Label(rect.ContractedBy(horizontalPadding, verticalPadding), description);
+            Rect viewport = rect.ContractedBy(horizontalPadding, verticalPadding);
+            float width = viewport.width - 16f;
+            Rect content = new Rect(0f, 0f, width, Mathf.Max(viewport.height, Text.CalcHeight(description, width)));
+            Widgets.BeginScrollView(viewport, ref descriptionScrollPosition, content);
+            Widgets.Label(content, description);
+            Widgets.EndScrollView();
         }
 
     }
