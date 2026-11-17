@@ -26,6 +26,7 @@ namespace VEF.Monsters
 
         public static void AddAttribute(CompMonsterWithAttributes comp, MonsterAttributeDef attribute)
         {
+            if (comp?.attributes?.Contains(attribute) == true) return;
             comp?.attributes?.Add(attribute);
             comp?.cachedLeatherColor = Color.white;
             comp?.InvalidateDescription();
@@ -123,7 +124,7 @@ namespace VEF.Monsters
                 Faction faction = FactionUtility.DefaultFactionFrom(chosenMonsterPawnKind.defaultFactionDef);
                 pawn = PawnGenerator.GeneratePawn(chosenMonsterPawnKind, faction, Find.CurrentMap.Tile);
                 comp = pawn.TryGetComp<CompMonsterWithAttributes>();
-                               
+                comp.attributesGenerated = true;
             }
             else
             {

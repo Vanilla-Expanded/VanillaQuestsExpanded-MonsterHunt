@@ -10,7 +10,6 @@ namespace VEF.Monsters
     public class ITab_MonsterAttributes : ITab
     {
         protected Vector2 scrollPosition;
-        private static Vector2 descriptionScrollPosition;
         private static CompMonsterWithAttributes descriptionOwner;
 
         private static float scrollHeight;
@@ -80,7 +79,7 @@ namespace VEF.Monsters
             Rect position = rect2.ContractedBy(10f);
             GUI.BeginGroup(position);
             float num = Text.LineHeight * 3f;
-            float descriptionHeight = 160f;
+            float descriptionHeight = 100f;
             float spacing = 6f;
 
             Rect rect3 = new Rect(0f, 0f, position.width, position.height - num - descriptionHeight - spacing * 2f - 12f);
@@ -252,18 +251,13 @@ namespace VEF.Monsters
             if (descriptionOwner != comp)
             {
                 descriptionOwner = comp;
-                descriptionScrollPosition = Vector2.zero;
+                
             }
 
             Text.Font = GameFont.Small;
             Text.Anchor = TextAnchor.UpperLeft;
 
-            Rect viewport = rect.ContractedBy(horizontalPadding, verticalPadding);
-            float width = viewport.width - 16f;
-            Rect content = new Rect(0f, 0f, width, Mathf.Max(viewport.height, Text.CalcHeight(description, width)));
-            Widgets.BeginScrollView(viewport, ref descriptionScrollPosition, content);
-            Widgets.Label(content, description);
-            Widgets.EndScrollView();
+            Widgets.Label(rect.ContractedBy(horizontalPadding, verticalPadding), description);
         }
 
     }

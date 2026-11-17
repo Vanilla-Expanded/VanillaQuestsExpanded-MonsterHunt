@@ -632,10 +632,10 @@
 					<offset>(0, 0, 0.56)</offset>
 				</dataSouth>
 				<dataEast>
-					<offset>(0.7, 0, 0.476)</offset>
+					<offset>(0.75, 0, 0.6)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(-0.7, 0, 0.476)</offset>
+					<offset>(-0.75, 0, 0.6)</offset>
 				</dataWest>
 			</li>
 		</headAttachmentPoints>
