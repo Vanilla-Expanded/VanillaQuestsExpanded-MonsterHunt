@@ -15,9 +15,10 @@
 		<powerLevel>0</powerLevel>
 		<commonality>5</commonality>
 		<colorOverrides>
-            <li>(140, 85, 36)</li>    <li>(151, 94, 44)</li>    <li>(127, 75, 32)</li>
-</colorOverrides>
-
+			<li>(140, 85, 36)</li>
+			<li>(151, 94, 44)</li>
+			<li>(127, 75, 32)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Light</leatherOverride>
 		<symbolPacks>
 			<adjectives>
@@ -36,9 +37,10 @@
 		<powerLevel>1</powerLevel>
 		<commonality>5</commonality>
 		<colorOverrides>
-            <li>(162, 106, 57)</li>    <li>(174, 116, 65)</li>    <li>(149, 96, 51)</li>
-</colorOverrides>
-
+			<li>(162, 106, 57)</li>
+			<li>(174, 116, 65)</li>
+			<li>(149, 96, 51)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Plain</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.27</ArmorRating_Sharp>
@@ -61,9 +63,10 @@
 		<powerLevel>0</powerLevel>
 		<commonality>5</commonality>
 		<colorOverrides>
-            <li>(76, 83, 99)</li>    <li>(85, 93, 110)</li>    <li>(66, 74, 92)</li>
-</colorOverrides>
-
+			<li>(76, 83, 99)</li>
+			<li>(85, 93, 110)</li>
+			<li>(66, 74, 92)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Bird</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.13</ArmorRating_Sharp>
@@ -89,9 +92,10 @@
 		<powerLevel>2</powerLevel>
 		<commonality>4</commonality>
 		<colorOverrides>
-            <li>(130, 126, 119)</li>    <li>(141, 135, 127)</li>    <li>(119, 117, 112)</li>
-</colorOverrides>
-
+			<li>(130, 126, 119)</li>
+			<li>(141, 135, 127)</li>
+			<li>(119, 117, 112)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Elephant</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.58</ArmorRating_Sharp>
@@ -115,9 +119,10 @@
 		<powerLevel>1</powerLevel>
 		<commonality>5</commonality>
 		<colorOverrides>
-            <li>(209, 168, 39)</li>    <li>(220, 180, 51)</li>    <li>(197, 153, 33)</li>
-</colorOverrides>
-
+			<li>(209, 168, 39)</li>
+			<li>(220, 180, 51)</li>
+			<li>(197, 153, 33)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Dog</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.27</ArmorRating_Sharp>
@@ -143,9 +148,10 @@
 		<powerLevel>2</powerLevel>
 		<commonality>3</commonality>
 		<colorOverrides>
-            <li>(115, 110, 100)</li>    <li>(127, 121, 110)</li>    <li>(105, 102, 94)</li>
-</colorOverrides>
-
+			<li>(115, 110, 100)</li>
+			<li>(127, 121, 110)</li>
+			<li>(105, 102, 94)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Wolf</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.48</ArmorRating_Sharp>
@@ -171,9 +177,10 @@
 		<powerLevel>1</powerLevel>
 		<commonality>3</commonality>
 		<colorOverrides>
-            <li>(60, 60, 60)</li>    <li>(71, 70, 72)</li>    <li>(49, 51, 54)</li>
-</colorOverrides>
-
+			<li>(60, 60, 60)</li>
+			<li>(71, 70, 72)</li>
+			<li>(49, 51, 54)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Panthera</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.39</ArmorRating_Sharp>
@@ -199,9 +206,10 @@
 		<powerLevel>1</powerLevel>
 		<commonality>5</commonality>
 		<colorOverrides>
-            <li>(204, 180, 150)</li>    <li>(216, 190, 158)</li>    <li>(191, 169, 144)</li>
-</colorOverrides>
-
+			<li>(204, 180, 150)</li>
+			<li>(216, 190, 158)</li>
+			<li>(191, 169, 144)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Camel</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.27</ArmorRating_Sharp>
@@ -227,9 +235,10 @@
 		<powerLevel>1</powerLevel>
 		<commonality>5</commonality>
 		<colorOverrides>
-            <li>(152, 170, 174)</li>    <li>(164, 183, 188)</li>    <li>(139, 157, 165)</li>
-</colorOverrides>
-
+			<li>(152, 170, 174)</li>
+			<li>(164, 183, 188)</li>
+			<li>(139, 157, 165)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Bluefur</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.27</ArmorRating_Sharp>
@@ -255,9 +264,10 @@
 		<powerLevel>2</powerLevel>
 		<commonality>3</commonality>
 		<colorOverrides>
-            <li>(112, 82, 65)</li>    <li>(124, 92, 72)</li>    <li>(101, 74, 60)</li>
-</colorOverrides>
-
+			<li>(112, 82, 65)</li>
+			<li>(124, 92, 72)</li>
+			<li>(101, 74, 60)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Bear</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.58</ArmorRating_Sharp>
@@ -283,9 +293,10 @@
 		<powerLevel>0</powerLevel>
 		<commonality>3</commonality>
 		<colorOverrides>
-            <li>(211, 194, 143)</li>    <li>(221, 203, 157)</li>    <li>(201, 180, 134)</li>
-</colorOverrides>
-
+			<li>(211, 194, 143)</li>
+			<li>(221, 203, 157)</li>
+			<li>(201, 180, 134)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Human</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.1</ArmorRating_Sharp>
@@ -309,9 +320,10 @@
 		<powerLevel>0</powerLevel>
 		<commonality>5</commonality>
 		<colorOverrides>
-            <li>(174, 150, 126)</li>    <li>(184, 159, 138)</li>    <li>(166, 137, 116)</li>
-</colorOverrides>
-
+			<li>(174, 150, 126)</li>
+			<li>(184, 159, 138)</li>
+			<li>(166, 137, 116)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Pig</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.1</ArmorRating_Sharp>
@@ -335,9 +347,10 @@
 		<powerLevel>1</powerLevel>
 		<commonality>3</commonality>
 		<colorOverrides>
-            <li>(178, 100, 34)</li>    <li>(190, 110, 41)</li>    <li>(168, 87, 29)</li>
-</colorOverrides>
-
+			<li>(178, 100, 34)</li>
+			<li>(190, 110, 41)</li>
+			<li>(168, 87, 29)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Fox</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.27</ArmorRating_Sharp>
@@ -363,9 +376,10 @@
 		<powerLevel>1</powerLevel>
 		<commonality>5</commonality>
 		<colorOverrides>
-            <li>(101, 116, 58)</li>    <li>(112, 128, 68)</li>    <li>(94, 109, 54)</li>
-</colorOverrides>
-
+			<li>(101, 116, 58)</li>
+			<li>(112, 128, 68)</li>
+			<li>(94, 109, 54)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Lizard</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.27</ArmorRating_Sharp>
@@ -389,9 +403,10 @@
 		<powerLevel>2</powerLevel>
 		<commonality>3</commonality>
 		<colorOverrides>
-            <li>(86, 99, 49)</li>    <li>(92, 105, 55)</li>    <li>(75, 89, 43)</li>
-</colorOverrides>
-
+			<li>(86, 99, 49)</li>
+			<li>(92, 105, 55)</li>
+			<li>(75, 89, 43)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Lizard</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.5</ArmorRating_Sharp>
@@ -418,9 +433,10 @@
 		</attributeTags>
 		<commonality>3</commonality>
 		<colorOverrides>
-            <li>(118, 124, 58)</li>    <li>(130, 135, 66)</li>    <li>(111, 115, 52)</li>
-</colorOverrides>
-
+			<li>(118, 124, 58)</li>
+			<li>(130, 135, 66)</li>
+			<li>(111, 115, 52)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Lizard</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.27</ArmorRating_Sharp>
@@ -448,9 +464,10 @@
 		<powerLevel>3</powerLevel>
 		<commonality>3</commonality>
 		<colorOverrides>
-            <li>(189, 161, 116)</li>    <li>(200, 174, 125)</li>    <li>(177, 149, 108)</li>
-</colorOverrides>
-
+			<li>(189, 161, 116)</li>
+			<li>(200, 174, 125)</li>
+			<li>(177, 149, 108)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Heavy</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.7</ArmorRating_Sharp>
@@ -476,9 +493,10 @@
 		<powerLevel>3</powerLevel>
 		<commonality>3</commonality>
 		<colorOverrides>
-            <li>(150, 150, 150)</li>    <li>(162, 161, 158)</li>    <li>(138, 140, 145)</li>
-</colorOverrides>
-
+			<li>(150, 150, 150)</li>
+			<li>(162, 161, 158)</li>
+			<li>(138, 140, 145)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Rhinoceros</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.75</ArmorRating_Sharp>
@@ -507,9 +525,10 @@
 		<powerLevel>5</powerLevel>
 		<commonality>1</commonality>
 		<colorOverrides>
-            <li>(233, 233, 233)</li>    <li>(244, 242, 237)</li>    <li>(221, 225, 229)</li>
-</colorOverrides>
-
+			<li>(233, 233, 233)</li>
+			<li>(244, 242, 237)</li>
+			<li>(221, 225, 229)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Thrumbo</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>1.54</ArmorRating_Sharp>
@@ -535,9 +554,10 @@
 		<powerLevel>3</powerLevel>
 		<commonality>3</commonality>
 		<colorOverrides>
-            <li>(84, 91, 90)</li>    <li>(93, 103, 100)</li>    <li>(74, 82, 83)</li>
-</colorOverrides>
-
+			<li>(84, 91, 90)</li>
+			<li>(93, 103, 100)</li>
+			<li>(74, 82, 83)</li>
+		</colorOverrides>
 		<leatherOverride>Leather_Dread</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.73</ArmorRating_Sharp>
@@ -563,6 +583,8 @@
 		<commonality>3</commonality>
 		<colorOverrides>
 			<li>(131, 76, 76)</li>
+			<li>(143, 86, 83)</li>
+			<li>(120, 67, 69)</li>
 		</colorOverrides>
 		<leatherOverride>VQEMH_Leather_Beasthide</leatherOverride>
 		<statOffsets>
@@ -589,6 +611,8 @@
 		<commonality>2</commonality>
 		<colorOverrides>
 			<li>(112, 63, 63)</li>
+			<li>(122, 70, 68)</li>
+			<li>(99, 54, 58)</li>
 		</colorOverrides>
 		<leatherOverride>VQEMH_Leather_ThickBeasthide</leatherOverride>
 		<statOffsets>
@@ -617,6 +641,8 @@
 		<commonality>1</commonality>
 		<colorOverrides>
 			<li>(96, 78, 78)</li>
+			<li>(105, 87, 84)</li>
+			<li>(86, 69, 72)</li>
 		</colorOverrides>
 		<leatherOverride>VQEMH_Leather_ArmouredBeasthide</leatherOverride>
 		<statOffsets>
@@ -648,6 +674,8 @@
 		<commonality>3</commonality>
 		<colorOverrides>
 			<li>(105, 105, 105)</li>
+			<li>(115, 118, 123)</li>
+			<li>(94, 97, 100)</li>
 		</colorOverrides>
 		<leatherOverride>Steel</leatherOverride>
 		<statOffsets>
@@ -677,6 +705,8 @@
 		<commonality>1</commonality>
 		<colorOverrides>
 			<li>(160, 178, 181)</li>
+			<li>(170, 190, 193)</li>
+			<li>(148, 167, 173)</li>
 		</colorOverrides>
 		<leatherOverride>Plasteel</leatherOverride>
 		<statOffsets>
@@ -706,6 +736,8 @@
 		<commonality>3</commonality>
 		<colorOverrides>
 			<li>(105, 95, 97)</li>
+			<li>(116, 104, 107)</li>
+			<li>(96, 85, 89)</li>
 		</colorOverrides>
 		<leatherOverride>BlocksGranite</leatherOverride>
 		<statOffsets>
@@ -735,6 +767,8 @@
 		<commonality>3</commonality>
 		<colorOverrides>
 			<li>(132, 135, 132)</li>
+			<li>(145, 147, 141)</li>
+			<li>(120, 125, 124)</li>
 		</colorOverrides>
 		<leatherOverride>BlocksMarble</leatherOverride>
 		<statOffsets>
@@ -764,6 +798,8 @@
 		<commonality>4</commonality>
 		<colorOverrides>
 			<li>(126, 104, 94)</li>
+			<li>(138, 115, 101)</li>
+			<li>(114, 93, 87)</li>
 		</colorOverrides>
 		<leatherOverride>BlocksSandstone</leatherOverride>
 		<statOffsets>
@@ -793,6 +829,8 @@
 		<commonality>4</commonality>
 		<colorOverrides>
 			<li>(70, 70, 70)</li>
+			<li>(80, 82, 87)</li>
+			<li>(60, 63, 69)</li>
 		</colorOverrides>
 		<leatherOverride>BlocksSlate</leatherOverride>
 		<statOffsets>
@@ -822,6 +860,8 @@
 		<commonality>1</commonality>
 		<colorOverrides>
 			<li>(255, 235, 122)</li>
+			<li>(255, 241, 138)</li>
+			<li>(242, 219, 105)</li>
 		</colorOverrides>
 		<leatherOverride>Gold</leatherOverride>
 		<statOffsets>
@@ -851,6 +891,8 @@
 		<commonality>2</commonality>
 		<colorOverrides>
 			<li>(180, 173, 150)</li>
+			<li>(191, 185, 167)</li>
+			<li>(168, 164, 143)</li>
 		</colorOverrides>
 		<leatherOverride>Silver</leatherOverride>
 		<statOffsets>
@@ -880,6 +922,8 @@
 		<commonality>2</commonality>
 		<colorOverrides>
 			<li>(85, 118, 69)</li>
+			<li>(95, 132, 76)</li>
+			<li>(75, 107, 62)</li>
 		</colorOverrides>
 		<leatherOverride>Jade</leatherOverride>
 		<statOffsets>
@@ -909,6 +953,8 @@
 		<commonality>2</commonality>
 		<colorOverrides>
 			<li>(50, 50, 50)</li>
+			<li>(58, 54, 64)</li>
+			<li>(39, 42, 46)</li>
 		</colorOverrides>
 		<leatherOverride>Obsidian</leatherOverride>
 		<statOffsets>
