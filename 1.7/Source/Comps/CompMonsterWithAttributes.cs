@@ -12,17 +12,12 @@ namespace VEF.Monsters
     {
 
         public List<MonsterAttributeDef> attributes = new List<MonsterAttributeDef>();
+        public Color cachedLeatherColor = Color.white;
 
-       
 
         public CompProperties_MonsterWithAttributes Props => (CompProperties_MonsterWithAttributes)props;
 
-        public override string TransformLabel(string label)
-        {
-            
-
-            return "BLA BLAAA";
-        }
+        
 
         public override void PostSpawnSetup(bool respawningAfterLoad)
         {
@@ -55,7 +50,7 @@ namespace VEF.Monsters
             base.PostExposeData();
 
             Scribe_Collections.Look(ref attributes, "attributes", LookMode.Def);
-
+            Scribe_Values.Look(ref cachedLeatherColor, "cachedLeatherColor", Color.white);
         }
 
         public override IEnumerable<Gizmo> CompGetGizmosExtra()

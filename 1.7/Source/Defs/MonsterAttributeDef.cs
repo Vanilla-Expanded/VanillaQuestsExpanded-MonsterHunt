@@ -64,7 +64,7 @@ namespace VEF.Monsters
 
         public float genericAttachmentScale = 1;
 
-        public ColorInt colorOverride;
+        public List<ColorInt> colorOverrides;
 
         public bool neverTint = false;
 
@@ -79,6 +79,8 @@ namespace VEF.Monsters
         public bool summonsAdditionalMonsters = false;
 
         public string forceLabel = "";
+
+        
 
 
         public override IEnumerable<string> ConfigErrors()

@@ -98,13 +98,24 @@ namespace VEF.Monsters
 
         public Color PartColor(Pawn pawn)
         {
-            if (!cachedAttribute.neverTint && cachedColor == Color.white)
+            if (!cachedAttribute.neverTint)
             {
                 CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();
-                cachedColor = comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Leather).Select(x => x.colorOverride).FirstOrDefault().ToColor;
+
+                if (comp.cachedLeatherColor == Color.white)
+                {
+                    MonsterAttributeDef leather = comp.attributes.FirstOrDefault(x => x.category == InternalDefOf.VQEMH_Leather);
+
+                    if (leather != null && leather.colorOverrides != null && leather.colorOverrides.Count > 0)
+                    {
+                        comp.cachedLeatherColor = leather.colorOverrides.RandomElement().ToColor;
+                    }
+                }
+
+                return comp.cachedLeatherColor;
             }
 
-            return cachedColor;
+            return Color.white;
         }
 
         public PawnRenderNode_MonsterGraphics(Pawn pawn, PawnRenderNodeProperties props, PawnRenderTree tree)

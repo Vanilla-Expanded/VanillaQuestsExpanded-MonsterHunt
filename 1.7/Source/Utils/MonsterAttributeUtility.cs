@@ -3,6 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Xml.Linq;
+using UnityEngine;
 using VEF.AestheticScaling;
 using Verse;
 using Verse.AI.Group;
@@ -25,8 +26,8 @@ namespace VEF.Monsters
 
         public static void AddAttribute(CompMonsterWithAttributes comp, MonsterAttributeDef attribute)
         {
-            comp.attributes.Add(attribute);
-
+            comp?.attributes?.Add(attribute);
+            comp?.cachedLeatherColor = Color.white;
             Pawn pawn = comp?.parent as Pawn;
             if (pawn != null)
             {
@@ -65,7 +66,7 @@ namespace VEF.Monsters
         public static void RemoveAttribute(CompMonsterWithAttributes comp, MonsterAttributeDef attribute)
         {
             comp?.attributes?.Remove(attribute);
-
+            comp?.cachedLeatherColor = Color.white;
             Pawn pawn = comp?.parent as Pawn;
             if (pawn != null)
             {
