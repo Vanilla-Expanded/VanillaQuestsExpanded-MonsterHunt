@@ -85,7 +85,7 @@ namespace VEF.Monsters
                         pawn.health.RemoveHediff(hediffToRemove);
                     }
                 }
-                if (attribute.abilityToAdd != null)
+                if (attribute.abilityToAdd != null && pawn.abilities != null)
                 {
                     pawn.abilities.RemoveAbility(attribute.abilityToAdd);
                 }
@@ -214,15 +214,7 @@ namespace VEF.Monsters
 
 
             }
-            /*string forcedLabel = comp.attributes.FirstOrDefault(x => x.forceLabel != "")?.forceLabel;
-
-            if (forcedLabel != null)
-            {
-                pawn ??= existingPawn;
-                pawn.Name = new NameSingle(forcedLabel);
-            }*/
-
-            //Spawn finished monster
+           
             if (existingPawn is null)
             {
                 GenSpawn.Spawn(pawn, pos, map);

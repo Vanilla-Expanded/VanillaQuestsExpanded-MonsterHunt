@@ -58,7 +58,36 @@ namespace VEF.Monsters
 
         }
 
+        public override IEnumerable<Gizmo> CompGetGizmosExtra()
+        {
+            foreach (Gizmo item in base.CompGetGizmosExtra())
+            {
+                yield return item;
+            }
 
+            
+
+            if (DebugSettings.ShowDevGizmos && parent is Pawn pawn&& pawn.IsColonyAnimal)
+            {
+
+                Command_Action command_Action = new Command_Action();
+                command_Action.defaultLabel = "DEV: Do birth";
+                command_Action.action = delegate
+                {
+                    Pawn pawn = parent as Pawn;
+                    Hediff pregnantHediff = pawn?.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.Pregnant);
+                    if (pregnantHediff != null)
+                    {
+                        pregnantHediff.Severity = 1;
+                    }
+                    else Messages.Message("VRE_NotPregnant".Translate(), pawn, MessageTypeDefOf.RejectInput);
+
+                };
+                yield return command_Action;
+
+
+            }
+        }
 
 
 

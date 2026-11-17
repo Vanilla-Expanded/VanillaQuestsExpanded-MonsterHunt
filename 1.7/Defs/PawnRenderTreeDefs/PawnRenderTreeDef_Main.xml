@@ -167,7 +167,13 @@
 								</dataWest>
 							</drawData>
 						</li>
-						
+						<li>
+							<debugLabel>Pack</debugLabel>
+							<nodeClass>PawnRenderNode_AnimalPack</nodeClass>
+							<workerClass>PawnRenderNodeWorker_AnimalPack</workerClass>
+							<rotDrawMode>Fresh, Rotting</rotDrawMode>
+							<baseLayer>25</baseLayer>
+						</li>
 						<li Class="PawnRenderNodeProperties_Carried">
 							<debugLabel>Carried thing</debugLabel>
 							<workerClass>PawnRenderNodeWorker_Carried</workerClass>
