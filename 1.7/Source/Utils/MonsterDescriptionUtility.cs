@@ -18,12 +18,20 @@ namespace VEF.Monsters
             string voice = Rand.Element("scientific", "oral", "field");
             Pawn pawn = (Pawn)comp.parent;
             string name = pawn.Name?.ToStringShort ?? pawn.LabelNoCount;
-            List<MonsterAttributeDef> attributes = comp.attributes
-                .Append(comp.Props.forcedBodyAttribute)
-                .Where(attribute => attribute != null)
-                .Distinct()
-                .OrderBy(attribute => attribute.uiOrder)
-                .ToList();
+            List<MonsterAttributeDef> attributes = comp.attributes.Append(comp.Props.forcedBodyAttribute).Where(attribute => attribute != null)
+            .Distinct().OrderBy(attribute => attribute.uiOrder).ToList();
+
+            List<MonsterAttributeDef> forcedDescriptions = attributes.Where(attribute => attribute != comp.Props.forcedBodyAttribute && !string.IsNullOrWhiteSpace(attribute.forceDescription)).ToList();
+
+            if (forcedDescriptions.Count > 0)
+            {
+                if (!string.IsNullOrWhiteSpace(comp.Props.forcedBodyAttribute?.forceDescription))
+                {
+                    forcedDescriptions.Add(comp.Props.forcedBodyAttribute);
+                }
+                return string.Join("\n\n", forcedDescriptions.Select(attribute => attribute.forceDescription.Trim()));
+            }
+
             Dictionary<string, List<string>> sections = SectionKinds.ToDictionary(kind => kind, kind => new List<string>());
             Dictionary<string, List<string>> sectionTraits = SectionKinds.ToDictionary(kind => kind, kind => new List<string>());
             List<string> additionalTraits = new List<string>();
@@ -35,7 +43,7 @@ namespace VEF.Monsters
                 string trait = traits.RandomElementWithFallback(attribute.label + " features");
                 string adjective = Words(attribute.symbolPacks?.adjectives).RandomElementWithFallback("unusual");
                 GrammarRequest observation = CreateRequest(voice, name);
-                observation.Includes.Add(comp.Props.descriptionMaker_Observations!=null ? comp.Props.descriptionMaker_Observations : InternalDefOf.VQEMH_MonsterDescription_Observations);
+                observation.Includes.Add(comp.Props.descriptionMaker_Observations != null ? comp.Props.descriptionMaker_Observations : InternalDefOf.VQEMH_MonsterDescription_Observations);
                 observation.Constants["AttributeKind"] = kind;
                 observation.Constants["AttributeDef"] = attribute.defName;
                 observation.Rules.Add(new Rule_String("AttributeAdjective", adjective));
@@ -87,7 +95,7 @@ namespace VEF.Monsters
             return request;
         }
 
-        
+
 
         private static List<string> Words(List<string> symbols)
         {

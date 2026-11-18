@@ -18,6 +18,8 @@ namespace VEF.Monsters
         private int descriptionVersion;
         public bool attributesGenerated;
 
+       
+
         public string Description
         {
             get

@@ -81,7 +81,7 @@ namespace VEF.Monsters
             Rect position = rect2.ContractedBy(10f);
             GUI.BeginGroup(position);
             float num = Text.LineHeight * 3f;
-            float descriptionHeight = 100f;
+            float descriptionHeight = 145f;
             float spacing = 6f;
 
             Rect rect3 = new Rect(0f, 0f, position.width, position.height - num - descriptionHeight - spacing * 2f - 12f);
