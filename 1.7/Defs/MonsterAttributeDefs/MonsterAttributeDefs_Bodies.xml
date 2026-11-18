@@ -676,4 +676,248 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
+		<defName>VQEMH_BulkyBody</defName>
+		<label>bulky body</label>
+		<description>A broad, bear-like frame with thick fur, a deep chest and massive forelimbs. Its heavy paws batter prey, and its dense build absorbs blunt impacts.</description>
+		<iconPath>UI/Attributes/Body/Attribute_Body_Bulky</iconPath>
+		<powerLevel>4</powerLevel>
+		<commonality>3</commonality>
+		<attributeTags>
+			<li>Furry</li>
+			<li>Legged</li>
+			<li>TailSocket</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_Bulky</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_Bulky_Outline</outlinePath>
+		<headAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 0.812)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.56)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(0.75, 0, 0.6)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.75, 0, 0.6)</offset>
+				</dataWest>
+			</li>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.66</headAttachmentScale>
+		<tailAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, -0.5)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.5)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(-1.2, 0, -0.5)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(1.2, 0, -0.5)</offset>
+				</dataWest>
+			</li>
+		</tailAttachmentPoints>
+		<tailAttachmentScale>0.66</tailAttachmentScale>
+		<symbolPacks>
+			<adjectives>
+				<li>bulky</li>
+				<li>broad-shouldered</li>
+				<li>barrel-chested</li>
+				<li>heavyset</li>
+				<li>shaggy</li>
+				<li>thickset</li>
+				<li>lumbering</li>
+			</adjectives>
+			<traits>
+				<li>broad shoulders</li>
+				<li>thick forelimbs</li>
+				<li>bear-like bulk</li>
+				<li>crushing paw strikes</li>
+			</traits>
+			<prefixSymbols>
+				<li>Brawn</li>
+				<li>Grizzle</li>
+				<li>Boulder</li>
+				<li>Maul</li>
+				<li>Broad</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>bruin</li>
+				<li>brawler</li>
+				<li>mauler</li>
+				<li>brute</li>
+				<li>bulk</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
+		<defName>VQEMH_UprightBody</defName>
+		<label>upright body</label>
+		<description>A towering quadruped with a high chest, long legs and powerful front hooves. Its long strides carry it quickly into range for a flurry of heavy stamps.</description>
+		<iconPath>UI/Attributes/Body/Attribute_Body_Upright</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>3</commonality>
+		<attributeTags>
+			<li>Legged</li>
+			<li>TailSocket</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_Upright</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_Upright_Outline</outlinePath>
+		<headAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 0.812)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.56)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(0.75, 0, 0.6)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.75, 0, 0.6)</offset>
+				</dataWest>
+			</li>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.66</headAttachmentScale>
+		<tailAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, -0.5)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.5)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(-0.9, 0, -0.5)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(0.9, 0, -0.5)</offset>
+				</dataWest>
+			</li>
+		</tailAttachmentPoints>
+		<tailAttachmentScale>0.66</tailAttachmentScale>
+		<symbolPacks>
+			<adjectives>
+				<li>upright</li>
+				<li>towering</li>
+				<li>long-legged</li>
+				<li>high-shouldered</li>
+				<li>statuesque</li>
+				<li>long-striding</li>
+			</adjectives>
+			<traits>
+				<li>high chest</li>
+				<li>raised neck</li>
+				<li>long strides</li>
+				<li>hammering hooves</li>
+			</traits>
+			<prefixSymbols>
+				<li>Spire</li>
+				<li>Stride</li>
+				<li>Loft</li>
+				<li>Pillar</li>
+				<li>High</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>strider</li>
+				<li>stamper</li>
+				<li>tower</li>
+				<li>treader</li>
+				<li>longleg</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
+		<defName>VQEMH_FurryBody</defName>
+		<label>furry body</label>
+		<description>A low-slung quadruped buried under a long, dense coat. It thrives in deep cold and lashes out with quick claws from beneath the hanging fur.</description>
+		<iconPath>UI/Attributes/Body/Attribute_Body_Furry</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>5</commonality>
+		<attributeTags>
+			<li>Furry</li>
+			<li>Legged</li>
+			<li>TailSocket</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_Furry</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_Furry_Outline</outlinePath>
+		<headAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 0.5)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.3)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(0.75, 0, 0.3)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.75, 0, 0.3)</offset>
+				</dataWest>
+			</li>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.66</headAttachmentScale>
+		<tailAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, -0.5)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.5)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(-1, 0, -0.3)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(1, 0, -0.3)</offset>
+				</dataWest>
+			</li>
+		</tailAttachmentPoints>
+		<tailAttachmentScale>0.66</tailAttachmentScale>
+		<symbolPacks>
+			<adjectives>
+				<li>shaggy</li>
+				<li>woolly</li>
+				<li>low-slung</li>
+				<li>long-haired</li>
+				<li>matted</li>
+				<li>thick-coated</li>
+				<li>frost-hardy</li>
+			</adjectives>
+			<traits>
+				<li>trailing coat</li>
+				<li>fur-hidden legs</li>
+				<li>low silhouette</li>
+				<li>quick claw strikes</li>
+			</traits>
+			<prefixSymbols>
+				<li>Shag</li>
+				<li>Tuft</li>
+				<li>Fleece</li>
+				<li>Mane</li>
+				<li>Frost</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>shag</li>
+				<li>pelt</li>
+				<li>tangle</li>
+				<li>wool</li>
+				<li>creeper</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
 </Defs>

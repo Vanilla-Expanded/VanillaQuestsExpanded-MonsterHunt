@@ -30,12 +30,12 @@ namespace VEF.Monsters
 
             foreach (MonsterAttributeDef attribute in attributes)
             {
-                string kind = SectionKind(attribute.category);
+                string kind = attribute.category.LabelCap;
                 List<string> traits = Words(attribute.symbolPacks?.traits);
                 string trait = traits.RandomElementWithFallback(attribute.label + " features");
                 string adjective = Words(attribute.symbolPacks?.adjectives).RandomElementWithFallback("unusual");
                 GrammarRequest observation = CreateRequest(voice, name);
-                observation.Includes.Add(InternalDefOf.VQEMH_MonsterDescription_Observations);
+                observation.Includes.Add(comp.Props.descriptionMaker_Observations!=null ? comp.Props.descriptionMaker_Observations : InternalDefOf.VQEMH_MonsterDescription_Observations);
                 observation.Constants["AttributeKind"] = kind;
                 observation.Constants["AttributeDef"] = attribute.defName;
                 observation.Rules.Add(new Rule_String("AttributeAdjective", adjective));
@@ -49,7 +49,7 @@ namespace VEF.Monsters
             }
 
             GrammarRequest request = CreateRequest(voice, name);
-            request.Includes.Add(InternalDefOf.VQEMH_MonsterDescription);
+            request.Includes.Add(comp.Props.descriptionMaker != null ? comp.Props.descriptionMaker : InternalDefOf.VQEMH_MonsterDescription);
             foreach (string kind in SectionKinds)
             {
                 request.Rules.Add(new Rule_String(kind + "Details", JoinList(sections[kind])));
@@ -87,30 +87,7 @@ namespace VEF.Monsters
             return request;
         }
 
-        private static string SectionKind(MonsterAttributeCategoryDef category)
-        {
-            if (category == InternalDefOf.VQEMH_Body)
-            {
-                return "Body";
-            }
-            if (category == InternalDefOf.VQEMH_Head)
-            {
-                return "Head";
-            }
-            if (category == InternalDefOf.VQEMH_Leather)
-            {
-                return "Leather";
-            }
-            if (category == InternalDefOf.VQEMH_Tail)
-            {
-                return "Tail";
-            }
-            if (category == InternalDefOf.VQEMH_Attachment)
-            {
-                return "Attachment";
-            }
-            return "Misc";
-        }
+        
 
         private static List<string> Words(List<string> symbols)
         {

@@ -43,6 +43,8 @@ namespace VEF.Monsters
         public HediffDef hediffToAdd = null;
 
         public AbilityDef abilityToAdd = null;
+
+        public ThingDef weaponToAdd = null;
   
         public string extraDescriptions = "";
 

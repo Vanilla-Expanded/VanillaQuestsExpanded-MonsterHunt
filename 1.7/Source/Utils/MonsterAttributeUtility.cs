@@ -54,6 +54,18 @@ namespace VEF.Monsters
                     }
                     pawn.abilities.GainAbility(attribute.abilityToAdd);
                 }
+                if(attribute.weaponToAdd != null)
+                {
+                    if (pawn.equipment == null)
+                    {
+                        pawn.equipment = new Pawn_EquipmentTracker(pawn);
+                    }
+                    pawn.equipment.DestroyEquipment(pawn.equipment.Primary);
+                    ThingDef stuff = GenStuff.RandomStuffFor(attribute.weaponToAdd);
+                    ThingWithComps newEq = (ThingWithComps)ThingMaker.MakeThing(attribute.weaponToAdd, stuff);
+                    pawn.equipment.AddEquipment(newEq);
+
+                }
                 
             }
         }
@@ -92,6 +104,11 @@ namespace VEF.Monsters
                 if (attribute.abilityToAdd != null && pawn.abilities != null)
                 {
                     pawn.abilities.RemoveAbility(attribute.abilityToAdd);
+                }
+                if (attribute.weaponToAdd != null && pawn.equipment?.Primary.def == attribute.weaponToAdd)
+                {
+                    pawn.equipment.DestroyEquipment(pawn.equipment.Primary);
+                   
                 }
             }
         }

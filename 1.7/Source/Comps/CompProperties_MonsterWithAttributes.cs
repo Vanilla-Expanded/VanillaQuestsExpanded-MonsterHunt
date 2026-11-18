@@ -23,6 +23,22 @@ namespace VEF.Monsters
 
         public int attachmentAmount = 1;
 
+        public string attributeName = "VQEMH_MonsterAttributes";
+
+        public string attributeDesc = "VQEMH_MonsterAttributes_Desc";
+
+        public string tabLabel = "VQEMH_TabMonster";
+
+        public string budgetPointsName = "VQEMH_PowerLevel";
+
+        public string budgetPointsDescription = "VQEMH_PowerLevelDesc";
+
+        public string budgetPointsDescriptionLong = "VQEMH_PowerLevelDesc_Complete";
+
+        public RulePackDef nameMaker;
+        public RulePackDef descriptionMaker;
+        public RulePackDef descriptionMaker_Observations;
+
         public CompProperties_MonsterWithAttributes()
         {
             compClass = typeof(CompMonsterWithAttributes);
