@@ -207,4 +207,68 @@
 			</li>
 		</comps>
 	</AbilityDef>
+	<AbilityDef>
+		<defName>VQEMH_MaceSweep</defName>
+		<label>mace sweep</label>
+		<description>The beast swings its tail mace across a wide arc, battering nearby enemies.</description>
+		<iconPath>UI/Abilities/MonsterAbility_MaceStrike</iconPath>
+		<cooldownTicksRange>3750</cooldownTicksRange>
+		<aiCanUse>true</aiCanUse>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<range>4.4</range>
+			<warmupTime>2</warmupTime>
+			<soundCast>Pawn_Melee_BigBash_HitPawn</soundCast>
+			<targetParams>
+				<canTargetLocations>true</canTargetLocations>
+				<canTargetPawns>true</canTargetPawns>
+				<canTargetBuildings>true</canTargetBuildings>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="VEF.AnimalBehaviours.CompProperties_AbilityConicalSpew">
+				<range>4.4</range>
+				<lineWidthEnd>13</lineWidthEnd>
+				<scaleByVerbDamage>true</scaleByVerbDamage>
+				<verbDamageScale>1.5</verbDamageScale>
+				<verbLabelForScaling>mace strike</verbLabelForScaling>
+				<canHitFilledCells>true</canHitFilledCells>
+				<damageDef>Blunt</damageDef>
+				<penetration>0.55</penetration>
+				<damAmount>1</damAmount><!--Just a fallback in case the tail verb is missing-->
+			</li>
+		</comps>
+	</AbilityDef>
+	<AbilityDef>
+		<defName>VQEMH_SpikeSweep</defName>
+		<label>spike sweep</label>
+		<description>The beast rakes a narrow arc with its four tail spikes, piercing enemies caught in the sweep.</description>
+		<iconPath>UI/Abilities/MonsterAbility_SpikedStrike</iconPath>
+		<cooldownTicksRange>3750</cooldownTicksRange>
+		<aiCanUse>true</aiCanUse>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<range>4.9</range>
+			<warmupTime>2</warmupTime>
+			<soundCast>Pawn_Melee_BigBash_HitPawn</soundCast>
+			<targetParams>
+				<canTargetLocations>true</canTargetLocations>
+				<canTargetPawns>true</canTargetPawns>
+				<canTargetBuildings>true</canTargetBuildings>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="VEF.AnimalBehaviours.CompProperties_AbilityConicalSpew">
+				<range>4.9</range>
+				<lineWidthEnd>8</lineWidthEnd>
+				<scaleByVerbDamage>true</scaleByVerbDamage>
+				<verbDamageScale>1.35</verbDamageScale>
+				<verbLabelForScaling>spike sweep</verbLabelForScaling>
+				<canHitFilledCells>true</canHitFilledCells>
+				<damageDef>Stab</damageDef>
+				<penetration>0.85</penetration>
+				<damAmount>1</damAmount><!--Just a fallback in case the tail verb is missing-->
+			</li>
+		</comps>
+	</AbilityDef>
 </Defs>

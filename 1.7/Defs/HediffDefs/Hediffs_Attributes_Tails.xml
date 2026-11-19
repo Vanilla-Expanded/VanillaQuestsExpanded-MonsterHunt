@@ -34,4 +34,136 @@
 			</li>
 		</comps>
 	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_Stinger</defName>
+		<label>stinger</label>
+		<description>A flexible tail tipped with a venomous needle that pipes toxin into puncture wounds.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+				<minSeverity>0</minSeverity>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_VerbGiver">
+				<tools>
+					<li>
+						<label>venom sting</label>
+						<capacities>
+							<li>VQEMH_ToxicSting</li>
+						</capacities>
+						<power>19</power>
+						<cooldownTime>2.2</cooldownTime>
+						<armorPenetration>0.35</armorPenetration>
+						<chanceFactor>0.7</chanceFactor>
+					</li>
+				</tools>
+			</li>
+		</comps>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_ThickTail</defName>
+		<label>thick tail</label>
+		<description>A broad, muscular tail with a thick base, often seen on scaly beasts. It batters nearby prey and helps cushion heavy blows.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+				<minSeverity>0</minSeverity>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_VerbGiver">
+				<tools>
+					<li>
+						<label>heavy tail slap</label>
+						<capacities>
+							<li>Blunt</li>
+						</capacities>
+						<power>22</power>
+						<cooldownTime>2.2</cooldownTime>
+						<armorPenetration>0.33</armorPenetration>
+						<chanceFactor>0.65</chanceFactor>
+					</li>
+				</tools>
+			</li>
+		</comps>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_MaceTail</defName>
+		<label>mace tail</label>
+		<description>A flexible tail carries a massive mace at its tip. The beast swings the full weight of the mace through nearby enemies.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+				<minSeverity>0</minSeverity>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_VerbGiver">
+				<tools>
+					<li>
+						<label>mace strike</label>
+						<capacities>
+							<li>Blunt</li>
+						</capacities>
+						<power>35</power>
+						<cooldownTime>2.8</cooldownTime>
+						<armorPenetration>0.55</armorPenetration>
+						<chanceFactor>0.7</chanceFactor>
+					</li>
+				</tools>
+			</li>
+		</comps>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_SpikedTail</defName>
+		<label>spiked tail</label>
+		<description>Four large spikes crown the tail. A targeted sweep drives the points into armour and flesh.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+				<minSeverity>0</minSeverity>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_VerbGiver">
+				<tools>
+					<li>
+						<label>spike sweep</label>
+						<capacities>
+							<li>Stab</li>
+						</capacities>
+						<power>28</power>
+						<cooldownTime>2.4</cooldownTime>
+						<armorPenetration>0.7</armorPenetration>
+						<chanceFactor>0.7</chanceFactor>
+					</li>
+				</tools>
+			</li>
+		</comps>
+	</HediffDef>
 </Defs>

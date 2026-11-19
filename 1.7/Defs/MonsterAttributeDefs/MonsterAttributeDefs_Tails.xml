@@ -180,4 +180,315 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_TailAttributes">
+		<defName>VQEMH_ShortTail</defName>
+		<label>short tail</label>
+		<description>A stubby tail that barely extends past the rump.</description>
+		<iconPath>UI/Attributes/Tail/Attribute_Tail_Short</iconPath>
+		<powerLevel>0</powerLevel>
+		<commonality>5</commonality>
+		<attributeTags>
+			<li>Tail</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>Limbless</li>
+		</exclusionTags>
+		<prerequisiteTags>
+			<li>TailSocket</li>
+		</prerequisiteTags>
+		<texturePath>Things/BodyParts/Tails/BeastTail_Short</texturePath>
+		<outlinePath>Things/BodyParts/Tails/BeastTail_Short_Outline</outlinePath>
+		<symbolPacks>
+			<adjectives>
+				<li>stumpy</li>
+				<li>stub-tailed</li>
+				<li>short-tailed</li>
+			</adjectives>
+			<traits>
+				<li>blunt tail tip</li>
+				<li>compact tail</li>
+				<li>short stump</li>
+			</traits>
+			<prefixSymbols>
+				<li>Stub</li>
+				<li>Stump</li>
+				<li>Bob</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>stub</li>
+				<li>stump</li>
+				<li>bobtail</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_TailAttributes">
+		<defName>VQEMH_Stinger</defName>
+		<label>stinger</label>
+		<description>A flexible tail tipped with a venomous needle that pipes toxin into puncture wounds.</description>
+		<iconPath>UI/Attributes/Tail/Attribute_Tail_Stinger</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>3</commonality>
+		<attributeTags>
+			<li>Tail</li>
+			<li>Venom</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>Limbless</li>
+			<li>Venom</li>
+		</exclusionTags>
+		<prerequisiteTags>
+			<li>TailSocket</li>
+		</prerequisiteTags>
+		<texturePath>Things/BodyParts/Tails/BeastTail_Stinger</texturePath>
+		<outlinePath>Things/BodyParts/Tails/BeastTail_Stinger_Outline</outlinePath>
+		<hediffToAdd>VQEMH_Stinger</hediffToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>venom-tailed</li>
+				<li>needle-tipped</li>
+				<li>stinging</li>
+			</adjectives>
+			<traits>
+				<li>curled stinger</li>
+				<li>venom needle</li>
+				<li>toxic punctures</li>
+			</traits>
+			<prefixSymbols>
+				<li>Venom</li>
+				<li>Needle</li>
+				<li>Barb</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>stinger</li>
+				<li>needle</li>
+				<li>sting</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_TailAttributes">
+		<defName>VQEMH_ThickTail</defName>
+		<label>thick tail</label>
+		<description>A broad, muscular tail with a thick base, often seen on scaly beasts. It batters nearby prey and helps cushion heavy blows.</description>
+		<iconPath>UI/Attributes/Tail/Attribute_Tail_Thick</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>3</commonality>
+		<attributeTags>
+			<li>Tail</li>
+			<li>Scaly</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>Limbless</li>
+		</exclusionTags>
+		<prerequisiteTags>
+			<li>TailSocket</li>
+			<li>Scaly</li>
+		</prerequisiteTags>
+		<texturePath>Things/BodyParts/Tails/BeastTail_Thick</texturePath>
+		<outlinePath>Things/BodyParts/Tails/BeastTail_Thick_Outline</outlinePath>
+		<hediffToAdd>VQEMH_ThickTail</hediffToAdd>
+		<statOffsets>
+			<ArmorRating_Blunt>0.12</ArmorRating_Blunt>
+			<MoveSpeed>-0.15</MoveSpeed>
+		</statOffsets>
+		<symbolPacks>
+			<adjectives>
+				<li>thick-tailed</li>
+				<li>broad-tailed</li>
+				<li>heavy-tailed</li>
+			</adjectives>
+			<traits>
+				<li>muscular tail base</li>
+				<li>heavy tail slaps</li>
+				<li>broad taper</li>
+			</traits>
+			<prefixSymbols>
+				<li>Slap</li>
+				<li>Broad</li>
+				<li>Thump</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>clubtail</li>
+				<li>thumper</li>
+				<li>thicktail</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_TailAttributes">
+		<defName>VQEMH_MaceTail</defName>
+		<label>mace tail</label>
+		<description>A flexible tail carries a massive mace at its tip. The beast swings the full weight of the mace through nearby enemies.</description>
+		<iconPath>UI/Attributes/Tail/Attribute_Tail_Mace</iconPath>
+		<powerLevel>4</powerLevel>
+		<commonality>2</commonality>
+		<attributeTags>
+			<li>Tail</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>Limbless</li>
+		</exclusionTags>
+		<prerequisiteTags>
+			<li>TailSocket</li>
+		</prerequisiteTags>
+		<texturePath>Things/BodyParts/Tails/BeastTail_Mace</texturePath>
+		<outlinePath>Things/BodyParts/Tails/BeastTail_Mace_Outline</outlinePath>
+		<hediffToAdd>VQEMH_MaceTail</hediffToAdd>
+		<abilityToAdd>VQEMH_MaceSweep</abilityToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>mace-tailed</li>
+				<li>heavy-swinging</li>
+				<li>clubbed</li>
+			</adjectives>
+			<traits>
+				<li>flexible tail shaft</li>
+				<li>massive mace head</li>
+				<li>crushing sweeps</li>
+			</traits>
+			<prefixSymbols>
+				<li>Mace</li>
+				<li>Hammer</li>
+				<li>Crush</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>maul</li>
+				<li>hammer</li>
+				<li>masher</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_TailAttributes">
+		<defName>VQEMH_SpikedTail</defName>
+		<label>spiked tail</label>
+		<description>Four large spikes crown the tail. A targeted sweep drives the points into armour and flesh.</description>
+		<iconPath>UI/Attributes/Tail/Attribute_Tail_Spiked</iconPath>
+		<powerLevel>4</powerLevel>
+		<commonality>2</commonality>
+		<attributeTags>
+			<li>Tail</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>Limbless</li>
+		</exclusionTags>
+		<prerequisiteTags>
+			<li>TailSocket</li>
+		</prerequisiteTags>
+		<texturePath>Things/BodyParts/Tails/BeastTail_Spiked</texturePath>
+		<outlinePath>Things/BodyParts/Tails/BeastTail_Spiked_Outline</outlinePath>
+		<hediffToAdd>VQEMH_SpikedTail</hediffToAdd>
+		<abilityToAdd>VQEMH_SpikeSweep</abilityToAdd>
+		<symbolPacks>
+			<adjectives>
+				<li>spike-tailed</li>
+				<li>barbed</li>
+				<li>four-spiked</li>
+			</adjectives>
+			<traits>
+				<li>four tail spikes</li>
+				<li>pointed tail crown</li>
+				<li>armour-piercing sweeps</li>
+			</traits>
+			<prefixSymbols>
+				<li>Pike</li>
+				<li>Prong</li>
+				<li>Skewer</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>spiketail</li>
+				<li>skewer</li>
+				<li>piker</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_TailAttributes">
+		<defName>VQEMH_ShortFurTail</defName>
+		<label>short fur tail</label>
+		<description>A small furry tuft sits close to the rump.</description>
+		<iconPath>UI/Attributes/Tail/Attribute_Tail_ShortFur</iconPath>
+		<powerLevel>0</powerLevel>
+		<commonality>5</commonality>
+		<attributeTags>
+			<li>Tail</li>
+			<li>Furry</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>Limbless</li>
+		</exclusionTags>
+		<prerequisiteTags>
+			<li>TailSocket</li>
+			<li>Furry</li>
+		</prerequisiteTags>
+		<texturePath>Things/BodyParts/Tails/BeastTail_ShortFur</texturePath>
+		<outlinePath>Things/BodyParts/Tails/BeastTail_ShortFur_Outline</outlinePath>
+		<symbolPacks>
+			<adjectives>
+				<li>tuft-tailed</li>
+				<li>bobtailed</li>
+				<li>tufted</li>
+			</adjectives>
+			<traits>
+				<li>small fur tuft</li>
+				<li>rounded tail tuft</li>
+				<li>short fuzzy tail</li>
+			</traits>
+			<prefixSymbols>
+				<li>Tuft</li>
+				<li>Bob</li>
+				<li>Fluff</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>tuft</li>
+				<li>puff</li>
+				<li>bobbins</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_TailAttributes">
+		<defName>VQEMH_LongFurTail</defName>
+		<label>long fur tail</label>
+		<description>A long, flowing tail helps the beast keep its balance as it runs and shrugs off glancing blows.</description>
+		<iconPath>UI/Attributes/Tail/Attribute_Tail_LongFur</iconPath>
+		<powerLevel>1</powerLevel>
+		<commonality>4</commonality>
+		<attributeTags>
+			<li>Tail</li>
+			<li>Furry</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>Limbless</li>
+		</exclusionTags>
+		<prerequisiteTags>
+			<li>TailSocket</li>
+			<li>Furry</li>
+		</prerequisiteTags>
+		<texturePath>Things/BodyParts/Tails/BeastTail_LongFur</texturePath>
+		<outlinePath>Things/BodyParts/Tails/BeastTail_LongFur_Outline</outlinePath>
+		<statOffsets>
+			<MoveSpeed>0.6</MoveSpeed>
+		</statOffsets>
+		<statFactors>
+			<StaggerDurationFactor>0.85</StaggerDurationFactor>
+		</statFactors>
+		<symbolPacks>
+			<adjectives>
+				<li>plume-tailed</li>
+				<li>bushy-tailed</li>
+				<li>flowing</li>
+			</adjectives>
+			<traits>
+				<li>long fur plume</li>
+				<li>flowing tail</li>
+				<li>steady balance</li>
+			</traits>
+			<prefixSymbols>
+				<li>Plume</li>
+				<li>Tassel</li>
+				<li>Sweep</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>plumetail</li>
+				<li>tassel</li>
+				<li>brush</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
 </Defs>
