@@ -151,6 +151,9 @@ namespace VEF.Monsters
             if (powerLevelBudget == -1)
             {
                 powerLevelBudget = new IntRange(1, comp.Props.maxPowerBudget).RandomInRange;
+            }else if(powerLevelBudget> comp.Props.maxPowerBudget)
+            {
+                powerLevelBudget = comp.Props.maxPowerBudget;
             }
             collatedTags.AddRange(comp.Props.forcedBodyAttribute.attributeTags);
             //Discount body level from budget
