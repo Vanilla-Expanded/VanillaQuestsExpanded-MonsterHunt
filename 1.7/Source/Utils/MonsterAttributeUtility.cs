@@ -60,6 +60,10 @@ namespace VEF.Monsters
                     {
                         pawn.equipment = new Pawn_EquipmentTracker(pawn);
                     }
+                    if (pawn.apparel == null)
+                    {
+                        pawn.apparel = new Pawn_ApparelTracker(pawn);
+                    }
                     pawn.equipment.DestroyEquipment(pawn.equipment.Primary);
                     ThingDef stuff = GenStuff.RandomStuffFor(attribute.weaponToAdd);
                     ThingWithComps newEq = (ThingWithComps)ThingMaker.MakeThing(attribute.weaponToAdd, stuff);

@@ -5,7 +5,7 @@ using Verse;
 namespace VEF.Monsters
 {
     [HarmonyPatch(typeof(InspectPaneUtility), "DoTabs")]
-    public static class InspectPaneUtility_DoTabs_Patch
+    public static class VEF_Monsters_InspectPaneUtility_DoTabs_Patch
     {
         public static void Prefix(IInspectPane pane)
         {

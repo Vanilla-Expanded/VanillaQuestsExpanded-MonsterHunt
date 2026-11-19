@@ -8,7 +8,7 @@ using Verse;
 namespace VEF.Monsters
 {
     [HarmonyPatch(typeof(StatsReportUtility), "StatsToDraw", new[] { typeof(Thing) })]
-    public static class StatsReportUtility_StatsToDraw_Patch
+    public static class VEF_Monsters_StatsReportUtility_StatsToDraw_Patch
     {
         public static IEnumerable<StatDrawEntry> Postfix(IEnumerable<StatDrawEntry> __result, Thing thing)
         {

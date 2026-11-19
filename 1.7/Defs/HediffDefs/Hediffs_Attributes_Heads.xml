@@ -526,4 +526,145 @@
 			</li>
 		</comps>
 	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_BatHead</defName>
+		<label>bat head</label>
+		<description>A broad-eared bat head with a wrinkled snout and a mouthful of fine, needle-like teeth. Its alert senses help the beast react quickly and snap at openings.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+				<minSeverity>0</minSeverity>
+				<hungerRateFactor>1.15</hungerRateFactor>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_VerbGiver">
+				<tools>
+					<li>
+						<label>needle teeth</label>
+						<capacities>
+							<li>Bite</li>
+						</capacities>
+						<power>20</power>
+						<cooldownTime>1.6</cooldownTime>
+						<armorPenetration>0.3</armorPenetration>
+						<chanceFactor>0.9</chanceFactor>
+						
+					</li>
+					<li>
+						<label>head</label>
+						<capacities>
+							<li>Blunt</li>
+						</capacities>
+						<power>8</power>
+						<armorPenetration>0.12</armorPenetration>
+						<cooldownTime>1.8</cooldownTime>
+						<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+						<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+						<chanceFactor>0.2</chanceFactor>
+					</li>
+				</tools>
+			</li>
+		</comps>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_CatfishHead</defName>
+		<label>catfish head</label>
+		<description>A wide, flattened catfish head with long fleshy whiskers, a broad mouth and a heavy bony skull. It detects nearby movement and shoves through close combat with stubborn force.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+				<minSeverity>0</minSeverity>
+				<hungerRateFactor>1.1</hungerRateFactor>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_VerbGiver">
+				<tools>
+					<li>
+						<label>crushing mouth</label>
+						<capacities>
+							<li>Bite</li>
+						</capacities>
+						<power>24</power>
+						<cooldownTime>2.2</cooldownTime>
+						<armorPenetration>0.3</armorPenetration>
+						<chanceFactor>0.9</chanceFactor>
+						
+					</li>
+					<li>
+						<label>head</label>
+						<capacities>
+							<li>Blunt</li>
+						</capacities>
+						<power>18</power>
+						<armorPenetration>0.27</armorPenetration>
+						<cooldownTime>2.4</cooldownTime>
+						<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+						<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+						<chanceFactor>0.4</chanceFactor>
+					</li>
+				</tools>
+			</li>
+		</comps>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_FalconHead</defName>
+		<label>falcon head</label>
+		<description>A sharply profiled falcon head with keen eyes and a narrow, hooked beak. Rapid, precise pecks drive the beak into exposed flesh and gaps in armour.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+				<minSeverity>0</minSeverity>
+				<hungerRateFactor>1.15</hungerRateFactor>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_VerbGiver">
+				<tools>
+					<li>
+						<label>hooked beak</label>
+						<capacities>
+							<li>Bite</li>
+						</capacities>
+						<power>24</power>
+						<cooldownTime>1.7</cooldownTime>
+						<armorPenetration>0.45</armorPenetration>
+						<chanceFactor>0.9</chanceFactor>
+						
+					</li>
+					<li>
+						<label>head</label>
+						<capacities>
+							<li>Blunt</li>
+						</capacities>
+						<power>8</power>
+						<armorPenetration>0.12</armorPenetration>
+						<cooldownTime>1.8</cooldownTime>
+						<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+						<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+						<chanceFactor>0.2</chanceFactor>
+					</li>
+				</tools>
+			</li>
+		</comps>
+	</HediffDef>
 </Defs>
