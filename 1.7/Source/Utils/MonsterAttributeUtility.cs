@@ -121,10 +121,7 @@ namespace VEF.Monsters
         {
 
             int powerLevelBudget = basePowerLevelBudget;
-            if (powerLevelBudget == -1)
-            {
-                powerLevelBudget = new IntRange(1, 30).RandomInRange;
-            }
+            
 
             List<string> collatedTags = new List<string>();
             CompMonsterWithAttributes comp;
@@ -150,6 +147,10 @@ namespace VEF.Monsters
             else
             {
                 comp = existingPawn.TryGetComp<CompMonsterWithAttributes>();             
+            }
+            if (powerLevelBudget == -1)
+            {
+                powerLevelBudget = new IntRange(1, comp.Props.maxPowerBudget).RandomInRange;
             }
             collatedTags.AddRange(comp.Props.forcedBodyAttribute.attributeTags);
             //Discount body level from budget
