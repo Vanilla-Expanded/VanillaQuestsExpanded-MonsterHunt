@@ -13,6 +13,8 @@
 	<VQEMH_LeatherType>Leather type</VQEMH_LeatherType>
 	<VQEMH_MonsterNotTameable>The monster refuses to be tamed!</VQEMH_MonsterNotTameable>
 	<VQEMH_AbilityAdded>Ability added</VQEMH_AbilityAdded>
-	<VQEMH_AbilityAdded_Desc>The ability that the monster will possess when having this attribute</VQEMH_AbilityAdded_Desc>
+	<VQEMH_AbilityAdded_Desc>This attribute will add this ability when present</VQEMH_AbilityAdded_Desc>
+	<VQEMH_WeaponAdded>Weapon added</VQEMH_WeaponAdded>
+	<VQEMH_WeaponAdded_Desc>This attribute will add this weapon when present</VQEMH_WeaponAdded_Desc>
 	
 </LanguageData>

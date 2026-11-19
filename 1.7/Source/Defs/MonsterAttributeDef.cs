@@ -151,6 +151,11 @@ namespace VEF.Monsters
                 sb.AppendLineTagged("VQEMH_AbilityAdded".Translate().Colorize(ColoredText.TipSectionTitleColor) + ": " + abilityToAdd.LabelCap);
                 sb.AppendLine();
             }
+            if (weaponToAdd != null)
+            {
+                sb.AppendLineTagged("VQEMH_WeaponAdded".Translate().Colorize(ColoredText.TipSectionTitleColor) + ": " + weaponToAdd.LabelCap);
+                sb.AppendLine();
+            }
 
             bool effectsTitleWritten = false;
             if (!statFactors.NullOrEmpty())
@@ -220,6 +225,13 @@ namespace VEF.Monsters
                 yield return new StatDrawEntry(StatCategoryDefOf.BasicsPawn, "VQEMH_AbilityAdded".Translate(), abilityToAdd.LabelCap, "VQEMH_AbilityAdded_Desc".Translate(), 3550, null, new Dialog_InfoCard.Hyperlink[1]
                 {
                     new Dialog_InfoCard.Hyperlink(abilityToAdd)
+                });
+            }
+            if (weaponToAdd != null)
+            {
+                yield return new StatDrawEntry(StatCategoryDefOf.BasicsPawn, "VQEMH_WeaponAdded".Translate(), weaponToAdd.LabelCap, "VQEMH_WeaponAdded_Desc".Translate(), 3550, null, new Dialog_InfoCard.Hyperlink[1]
+                {
+                    new Dialog_InfoCard.Hyperlink(weaponToAdd)
                 });
             }
 
