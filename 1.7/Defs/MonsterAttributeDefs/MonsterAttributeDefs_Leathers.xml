@@ -176,6 +176,9 @@
 		<iconPath>UI/Attributes/Leather/Attribute_Fur_PantheraFurred</iconPath>
 		<powerLevel>1</powerLevel>
 		<commonality>3</commonality>
+		<prerequisiteTags>
+			<li>Furry</li>
+		</prerequisiteTags>
 		<colorOverrides>
 			<li>(60, 60, 60)</li>
 			<li>(71, 70, 72)</li>
@@ -239,6 +242,9 @@
 			<li>(164, 183, 188)</li>
 			<li>(139, 157, 165)</li>
 		</colorOverrides>
+		<prerequisiteTags>
+			<li>Furry</li>
+		</prerequisiteTags>
 		<leatherOverride>Leather_Bluefur</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.27</ArmorRating_Sharp>
@@ -351,6 +357,9 @@
 			<li>(190, 110, 41)</li>
 			<li>(168, 87, 29)</li>
 		</colorOverrides>
+		<prerequisiteTags>
+			<li>Furry</li>
+		</prerequisiteTags>
 		<leatherOverride>Leather_Fox</leatherOverride>
 		<statOffsets>
 			<ArmorRating_Sharp>0.27</ArmorRating_Sharp>
@@ -375,6 +384,9 @@
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Lizardskin</iconPath>
 		<powerLevel>1</powerLevel>
 		<commonality>5</commonality>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
 		<colorOverrides>
 			<li>(101, 116, 58)</li>
 			<li>(112, 128, 68)</li>
@@ -402,6 +414,9 @@
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_ThickLizardskin</iconPath>
 		<powerLevel>2</powerLevel>
 		<commonality>3</commonality>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
 		<colorOverrides>
 			<li>(86, 99, 49)</li>
 			<li>(92, 105, 55)</li>
@@ -428,6 +443,9 @@
 		<description>Supple, yellow-green reptile skin with smooth overlapping scales. Flexes easily with the beast’s movements, allowing it to move more swiftly.</description>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Snakeskin</iconPath>
 		<powerLevel>2</powerLevel>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
@@ -460,6 +478,9 @@
 		<attributeTags>
 			<li>Furry</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Furry</li>
+		</prerequisiteTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Fur_HeavyFurred</iconPath>
 		<powerLevel>3</powerLevel>
 		<commonality>3</commonality>
@@ -521,6 +542,9 @@
 		<attributeTags>
 			<li>Furry</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Furry</li>
+		</prerequisiteTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Fur_ThrumboFurred</iconPath>
 		<powerLevel>5</powerLevel>
 		<commonality>1</commonality>
@@ -672,6 +696,9 @@
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Steelscale</iconPath>
 		<powerLevel>3</powerLevel>
 		<commonality>3</commonality>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
 		<colorOverrides>
 			<li>(105, 105, 105)</li>
 			<li>(115, 118, 123)</li>
@@ -700,6 +727,9 @@
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Plasteelscale</iconPath>
 		<powerLevel>5</powerLevel>
 		<commonality>1</commonality>
@@ -731,6 +761,9 @@
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Granitescale</iconPath>
 		<powerLevel>4</powerLevel>
 		<commonality>3</commonality>
@@ -762,6 +795,9 @@
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Marblescale</iconPath>
 		<powerLevel>3</powerLevel>
 		<commonality>3</commonality>
@@ -793,6 +829,9 @@
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Sandstonescale</iconPath>
 		<powerLevel>4</powerLevel>
 		<commonality>4</commonality>
@@ -824,6 +863,9 @@
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Slatescale</iconPath>
 		<powerLevel>4</powerLevel>
 		<commonality>4</commonality>
@@ -855,6 +897,9 @@
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Goldscale</iconPath>
 		<powerLevel>2</powerLevel>
 		<commonality>1</commonality>
@@ -886,6 +931,9 @@
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Silverscale</iconPath>
 		<powerLevel>2</powerLevel>
 		<commonality>2</commonality>
@@ -917,6 +965,9 @@
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Jadescale</iconPath>
 		<powerLevel>2</powerLevel>
 		<commonality>2</commonality>
@@ -948,6 +999,9 @@
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
 		<iconPath>UI/Attributes/Leather/Attribute_Scales_Obsidianscale</iconPath>
 		<powerLevel>2</powerLevel>
 		<commonality>2</commonality>

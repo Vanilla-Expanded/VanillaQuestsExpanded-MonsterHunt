@@ -2,6 +2,8 @@
 <LanguageData>
 
 	<VQEMH_StatsReport_Attributes>Relevant monster attributes</VQEMH_StatsReport_Attributes>
+	<VQEMH_AttributeCategory>Attribute category</VQEMH_AttributeCategory>
+	<VQEMH_AttributeCategoryDesc>The category of attributes this particular attribute belongs to</VQEMH_AttributeCategoryDesc>
 	<VQEMH_PowerLevel>Power level</VQEMH_PowerLevel>
 	<VQEMH_PowerLevelDesc>The relative power level of this monster attribute</VQEMH_PowerLevelDesc>
 	<VQEMH_PowerLevelDesc_Complete>Power level indicates the total difficulty that the monster will pose. It’s derived from all the attributes present on the monster.</VQEMH_PowerLevelDesc_Complete>
@@ -10,6 +12,7 @@
 	<VQEMH_MonsterAttributes_Desc>A list of the attributes that modify the characteristics of this monster</VQEMH_MonsterAttributes_Desc>
 	<VQEMH_LeatherType>Leather type</VQEMH_LeatherType>
 	<VQEMH_MonsterNotTameable>The monster refuses to be tamed!</VQEMH_MonsterNotTameable>
-	<VQEMH_AbilityAdded>Ability added:</VQEMH_AbilityAdded>
+	<VQEMH_AbilityAdded>Ability added</VQEMH_AbilityAdded>
+	<VQEMH_AbilityAdded_Desc>The ability that the monster will possess when having this attribute</VQEMH_AbilityAdded_Desc>
 	
 </LanguageData>

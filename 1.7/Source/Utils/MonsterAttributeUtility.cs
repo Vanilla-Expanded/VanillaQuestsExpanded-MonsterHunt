@@ -26,6 +26,7 @@ namespace VEF.Monsters
 
         public static void AddAttribute(CompMonsterWithAttributes comp, MonsterAttributeDef attribute)
         {
+            if (comp?.attributes?.Contains(attribute) == true) return;
             comp?.attributes?.Add(attribute);
             comp?.cachedLeatherColor = Color.white;
             comp?.InvalidateDescription();
@@ -52,6 +53,18 @@ namespace VEF.Monsters
                         pawn.abilities = new Pawn_AbilityTracker(pawn);
                     }
                     pawn.abilities.GainAbility(attribute.abilityToAdd);
+                }
+                if(attribute.weaponToAdd != null)
+                {
+                    if (pawn.equipment == null)
+                    {
+                        pawn.equipment = new Pawn_EquipmentTracker(pawn);
+                    }
+                    pawn.equipment.DestroyEquipment(pawn.equipment.Primary);
+                    ThingDef stuff = GenStuff.RandomStuffFor(attribute.weaponToAdd);
+                    ThingWithComps newEq = (ThingWithComps)ThingMaker.MakeThing(attribute.weaponToAdd, stuff);
+                    pawn.equipment.AddEquipment(newEq);
+
                 }
                 
             }
@@ -92,6 +105,11 @@ namespace VEF.Monsters
                 {
                     pawn.abilities.RemoveAbility(attribute.abilityToAdd);
                 }
+                if (attribute.weaponToAdd != null && pawn.equipment?.Primary.def == attribute.weaponToAdd)
+                {
+                    pawn.equipment.DestroyEquipment(pawn.equipment.Primary);
+                   
+                }
             }
         }
 
@@ -123,7 +141,7 @@ namespace VEF.Monsters
                 Faction faction = FactionUtility.DefaultFactionFrom(chosenMonsterPawnKind.defaultFactionDef);
                 pawn = PawnGenerator.GeneratePawn(chosenMonsterPawnKind, faction, Find.CurrentMap.Tile);
                 comp = pawn.TryGetComp<CompMonsterWithAttributes>();
-                               
+                comp.attributesGenerated = true;
             }
             else
             {

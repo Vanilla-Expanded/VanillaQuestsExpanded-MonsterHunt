@@ -10,7 +10,6 @@ namespace VEF.Monsters
     public class ITab_MonsterAttributes : ITab
     {
         protected Vector2 scrollPosition;
-        private static Vector2 descriptionScrollPosition;
         private static CompMonsterWithAttributes descriptionOwner;
 
         private static float scrollHeight;
@@ -30,6 +29,8 @@ namespace VEF.Monsters
             size = new Vector2(Mathf.Min(650, UI.screenWidth), 550f);
             labelKey = "VQEMH_TabMonster";
         }
+
+        
 
         protected override void FillTab()
         {
@@ -80,7 +81,7 @@ namespace VEF.Monsters
             Rect position = rect2.ContractedBy(10f);
             GUI.BeginGroup(position);
             float num = Text.LineHeight * 3f;
-            float descriptionHeight = 160f;
+            float descriptionHeight = 145f;
             float spacing = 6f;
 
             Rect rect3 = new Rect(0f, 0f, position.width, position.height - num - descriptionHeight - spacing * 2f - 12f);
@@ -93,7 +94,7 @@ namespace VEF.Monsters
             rect4.yMax = descriptionRect.yMax + num + spacing;
 
             Rect rect5 = new Rect(0f, descriptionRect.yMax + spacing, position.width - 440f, num);
-            TryDrawPowerLevel(rect5, totalPowerLevel);
+            TryDrawPowerLevel(rect5, totalPowerLevel,comp);
 
             Text.Anchor = TextAnchor.UpperLeft;
             Rect rect6 = new Rect(rect5.xMax, descriptionRect.yMax + spacing, 250f, num);
@@ -101,19 +102,19 @@ namespace VEF.Monsters
             GUI.EndGroup();
         }
 
-        public static void TryDrawPowerLevel(Rect rect, int totalPowerLevel)
+        public static void TryDrawPowerLevel(Rect rect, int totalPowerLevel, CompMonsterWithAttributes comp)
         {
 
             Rect rect2 = rect;
             Rect position = rect2.ContractedBy(10f);
             Widgets.DrawHighlightIfMouseover(position);
-            TaggedString taggedString = "VQEMH_PowerLevelDesc_Complete".Translate();
+            TaggedString taggedString = comp.Props.budgetPointsDescriptionLong.Translate();
             TooltipHandler.TipRegion(position, taggedString);
             GUI.BeginGroup(rect);
 
             GUI.DrawTexture(new Rect(16, 16f, 16, 16), PowerLevel.Texture);
             Text.Anchor = TextAnchor.MiddleCenter;
-            Widgets.Label(new Rect(32, 8f, 100, 32), "VQEMH_PowerLevel".Translate().CapitalizeFirst());
+            Widgets.Label(new Rect(32, 8f, 100, 32), comp.Props.budgetPointsName.Translate().CapitalizeFirst());
 
             Widgets.Label(new Rect(90, 8f, 90f, 32), totalPowerLevel.ToString());
             GUI.EndGroup();
@@ -138,7 +139,7 @@ namespace VEF.Monsters
             DrawSection(rect, reorderedAttributes.Count, ref curY, ref attributeHeight, delegate (int i, Rect r)
             {
                 DrawAttribute(reorderedAttributes[i], r);
-            }, containingRect);
+            }, containingRect,comp);
             curY += 12f;
 
             if (Event.current.type == EventType.Layout)
@@ -149,9 +150,9 @@ namespace VEF.Monsters
             GUI.EndGroup();
         }
 
-        private static void DrawSection(Rect rect, int count, ref float curY, ref float sectionHeight, Action<int, Rect> drawer, Rect containingRect)
+        private static void DrawSection(Rect rect, int count, ref float curY, ref float sectionHeight, Action<int, Rect> drawer, Rect containingRect, CompMonsterWithAttributes comp)
         {
-            Widgets.Label(10f, ref curY, rect.width, "VQEMH_MonsterAttributes".Translate(), "VQEMH_MonsterAttributes_Desc".Translate());
+            Widgets.Label(10f, ref curY, rect.width, comp.Props.attributeName.Translate(), comp.Props.attributeDesc.Translate());
             float num = curY;
             Rect rect2 = new Rect(rect.x, curY, rect.width, sectionHeight);
 
@@ -252,18 +253,13 @@ namespace VEF.Monsters
             if (descriptionOwner != comp)
             {
                 descriptionOwner = comp;
-                descriptionScrollPosition = Vector2.zero;
+                
             }
 
             Text.Font = GameFont.Small;
             Text.Anchor = TextAnchor.UpperLeft;
 
-            Rect viewport = rect.ContractedBy(horizontalPadding, verticalPadding);
-            float width = viewport.width - 16f;
-            Rect content = new Rect(0f, 0f, width, Mathf.Max(viewport.height, Text.CalcHeight(description, width)));
-            Widgets.BeginScrollView(viewport, ref descriptionScrollPosition, content);
-            Widgets.Label(content, description);
-            Widgets.EndScrollView();
+            Widgets.Label(rect.ContractedBy(horizontalPadding, verticalPadding), description);
         }
 
     }

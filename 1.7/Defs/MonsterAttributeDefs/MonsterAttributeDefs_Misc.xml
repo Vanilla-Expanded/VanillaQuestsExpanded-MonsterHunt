@@ -101,7 +101,8 @@
 			<li>Size</li>
 		</exclusionTags>
 		<statFactors>
-			<VEF_BodySize_Multiplier>1.5</VEF_BodySize_Multiplier>
+			<VEF_BodySize_Multiplier>1.15</VEF_BodySize_Multiplier>
+			<VRE_HealthFromGenesScale>1.3</VRE_HealthFromGenesScale>
 		</statFactors>
 		<symbolPacks>
 			<adjectives>
@@ -127,9 +128,10 @@
 			<li>Size</li>
 		</exclusionTags>
 		<statFactors>
-			<VEF_BodySize_Multiplier>2</VEF_BodySize_Multiplier>
+			<VEF_BodySize_Multiplier>1.3</VEF_BodySize_Multiplier>
 			<MoveSpeed>0.8</MoveSpeed>
 			<VQEMH_HungerRateFactor>2</VQEMH_HungerRateFactor>
+			<VRE_HealthFromGenesScale>1.5</VRE_HealthFromGenesScale>
 		</statFactors>
 		<hediffToAdd>VQEMH_Gargantuan</hediffToAdd>
 		<symbolPacks>

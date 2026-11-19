@@ -43,7 +43,9 @@ namespace VEF.Monsters
         public HediffDef hediffToAdd = null;
 
         public AbilityDef abilityToAdd = null;
-  
+
+        public ThingDef weaponToAdd = null;
+
         public string extraDescriptions = "";
 
         public string DescriptionFull => cachedDescription ?? (cachedDescription = GetDescriptionFull());
@@ -80,7 +82,7 @@ namespace VEF.Monsters
 
         public string forceLabel = "";
 
-        
+        public string forceDescription = "";
 
 
         public override IEnumerable<string> ConfigErrors()
@@ -175,13 +177,13 @@ namespace VEF.Monsters
                 }
             }
 
-           
+
             if (extraDescriptions != "")
             {
                 sb.AppendLine();
                 sb.AppendLineTagged(extraDescriptions);
             }
-          
+
 
             return sb.ToString().TrimEndNewlines();
             void AppendEffectLine(string text)
@@ -203,7 +205,23 @@ namespace VEF.Monsters
             }
 
             yield return new StatDrawEntry(StatCategoryDefOf.BasicsImportant, "VQEMH_PowerLevel".Translate(), powerLevel.ToString(), "VQEMH_PowerLevelDesc".Translate(), 4080);
+            yield return new StatDrawEntry(StatCategoryDefOf.BasicsImportant, "VQEMH_AttributeCategory".Translate(), category.LabelCap, "VQEMH_AttributeCategoryDesc".Translate(), 4081);
 
+
+            if (leatherOverride != null)
+            {
+                yield return new StatDrawEntry(StatCategoryDefOf.BasicsPawn, "LeatherType".Translate(), leatherOverride.LabelCap, "Stat_Race_LeatherType_Desc".Translate(), 3550, null, new Dialog_InfoCard.Hyperlink[1]
+                {
+                    new Dialog_InfoCard.Hyperlink(leatherOverride)
+                });
+            }
+            if (abilityToAdd != null)
+            {
+                yield return new StatDrawEntry(StatCategoryDefOf.BasicsPawn, "VQEMH_AbilityAdded".Translate(), abilityToAdd.LabelCap, "VQEMH_AbilityAdded_Desc".Translate(), 3550, null, new Dialog_InfoCard.Hyperlink[1]
+                {
+                    new Dialog_InfoCard.Hyperlink(abilityToAdd)
+                });
+            }
 
             if (statOffsets != null)
             {

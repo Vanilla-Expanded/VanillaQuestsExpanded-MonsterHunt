@@ -51,7 +51,7 @@ namespace VEF.Monsters
                 .RandomElementWithFallback();
 
             GrammarRequest request = new GrammarRequest();
-            request.Includes.Add(InternalDefOf.VQEMH_MonsterName);
+            request.Includes.Add(comp.Props.nameMaker != null ? comp.Props.nameMaker : InternalDefOf.VQEMH_MonsterName);
             AddRules(request.Rules, "monster_prefix", prefixSource?.symbolPacks.prefixSymbols);
             AddRules(request.Rules, "monster_suffix", suffixSource?.symbolPacks.suffixSymbols, isSuffix: true);
 

@@ -16,6 +16,9 @@ namespace VEF.Monsters
         public bool hasGeneratedName;
         private string generatedDescription;
         private int descriptionVersion;
+        public bool attributesGenerated;
+
+       
 
         public string Description
         {
@@ -38,7 +41,7 @@ namespace VEF.Monsters
 
         public CompProperties_MonsterWithAttributes Props => (CompProperties_MonsterWithAttributes)props;
 
-        
+
 
         public override void PostSpawnSetup(bool respawningAfterLoad)
         {
@@ -47,22 +50,17 @@ namespace VEF.Monsters
             Pawn pawn = parent as Pawn;
             if (Props.goManhunterOnSpawn)
             {
-                
                 pawn?.mindState.mentalStateHandler.TryStartMentalState(MentalStateDefOf.ManhunterPermanent);
             }
-
-            if (!respawningAfterLoad)
+            if (Props.forcedBodyAttribute != null && !attributes.Contains(Props.forcedBodyAttribute))
             {
-                if (Props.forcedBodyAttribute != null)
-                {
-                    MonsterAttributeUtility.AddAttribute(this, Props.forcedBodyAttribute);
-                }
-                
-                if (attributes.Count == 1)
-                {
-                    MonsterAttributeUtility.SpawnRandomMonster(IntVec3.Zero, null, doPostSpawn:false, existingPawn: pawn);
-                }
+                MonsterAttributeUtility.AddAttribute(this, Props.forcedBodyAttribute);
+            }
+            if (!respawningAfterLoad && !attributesGenerated)
+            {
                
+                MonsterAttributeUtility.SpawnRandomMonster(IntVec3.Zero, null, doPostSpawn: false, existingPawn: pawn);
+                attributesGenerated = true;
             }
 
             MonsterNameUtility.EnsureName(this);
@@ -78,6 +76,7 @@ namespace VEF.Monsters
             Scribe_Values.Look(ref hasGeneratedName, "hasGeneratedName");
             Scribe_Values.Look(ref generatedDescription, "generatedDescription");
             Scribe_Values.Look(ref descriptionVersion, "descriptionVersion");
+            Scribe_Values.Look(ref attributesGenerated, "attributesGenerated");
 
             // Preserve names assigned before procedural naming was introduced, including player names.
             if (Scribe.mode == LoadSaveMode.PostLoadInit && parent is Pawn pawn && pawn.Name?.IsValid == true)

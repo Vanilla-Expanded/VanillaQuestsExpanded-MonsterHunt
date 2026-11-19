@@ -1,27 +1,31 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-	<VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef Abstract="True" Name="VQE_MonsterHunt_AttachmentAttributes">
+		<belongsToPartsPacks>
+			<li>VQE_MonsterHunt_PartsPack</li>
+		</belongsToPartsPacks>
+		<uiOrder>10</uiOrder>
+		<category>VQEMH_Attachment</category>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_AttachmentAttributes">
 		<defName>VQEMH_Featherwings</defName>
 		<label>featherwings</label>
 		<description>A pair of large feathered wings lets the beast make enormous wing-assisted leaps.</description>
-		<category>VQEMH_Attachment</category>
 		<iconPath>UI/Attributes/Wings/Attribute_Wings_Featherwings</iconPath>
 		<powerLevel>3</powerLevel>
 		<commonality>1</commonality>
-		<uiOrder>10</uiOrder>
 		<attributeTags>
 			<li>Wings</li>
+			<li>SideAppendage</li>
 		</attributeTags>
 		<exclusionTags>
 			<li>Wings</li>
 			<li>Jump</li>
+			<li>SideAppendage</li>
 		</exclusionTags>
 		<prerequisiteTags>
 			<li>Feathered</li>
 		</prerequisiteTags>
-		<belongsToPartsPacks>
-			<li>VQE_MonsterHunt_PartsPack</li>
-		</belongsToPartsPacks>
 		<abilityToAdd>VQEMH_WingedLeap</abilityToAdd>
 		<texturePath>Things/BodyParts/Wings/BeastWings_Feather</texturePath>
 		<outlinePath>Things/BodyParts/Wings/BeastWings_Feather_Outline</outlinePath>
@@ -35,5 +39,64 @@
 				<li>wing-assisted leaps</li>
 			</traits>
 		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_AttachmentAttributes">
+		<defName>VQEMH_Spikewhips</defName>
+		<label>spikewhips</label>
+		<description>The beast grows a pair of flexible limbs from its flanks. Each ends in a long spike that can punch through armour.</description>
+		<iconPath>UI/Attributes/Wings/Attribute_Wings_Spikewhips</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>1</commonality>
+		<attributeTags>
+			<li>SideAppendage</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>SideAppendage</li>
+		</exclusionTags>
+		<hediffToAdd>VQEMH_Spikewhips</hediffToAdd>
+		<texturePath>Things/BodyParts/Wings/BeastBack_Spikewhips</texturePath>
+		<outlinePath>Things/BodyParts/Wings/BeastBack_Spikewhips_Outline</outlinePath>
+		<symbolPacks>
+			<adjectives>
+				<li>spike-whipped</li>
+				<li>lash-limbed</li>
+				<li>barbed</li>
+			</adjectives>
+			<traits>
+				<li>paired spiked limbs</li>
+				<li>long piercing spikes</li>
+				<li>armour-punching lashes</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_AttachmentAttributes">
+		<defName>VQEMH_Spikes</defName>
+		<label>spikes</label>
+		<description>Rows of sharp spikes grow from both flanks and punish any attacker that gets close enough to land a blow.</description>
+		<iconPath>UI/Attributes/Wings/Attribute_Wings_Spikes</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>2</commonality>
+		<attributeTags>
+			<li>SideAppendage</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>SideAppendage</li>
+		</exclusionTags>
+		<neverTint>true</neverTint>
+		<hediffToAdd>VQEMH_Spikes</hediffToAdd>
+		<texturePath>Things/BodyParts/Wings/BeastBack_Spikes</texturePath>
+		<outlinePath>Things/BodyParts/Wings/BeastBack_Spikes_Outline</outlinePath>
+		<symbolPacks>
+    <adjectives>
+        <li>spiked</li>
+        <li>bristling</li>
+        <li>thorn-sided</li>
+    </adjectives>
+    <traits>
+        <li>rows of flank spikes</li>
+        <li>protruding thorns</li>
+        <li>punishing spines</li>
+    </traits>
+</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
 </Defs>
