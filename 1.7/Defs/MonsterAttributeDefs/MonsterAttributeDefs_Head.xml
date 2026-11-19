@@ -17,6 +17,9 @@
 		<attributeTags>
 			<li>Furry</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Furry</li>
+		</prerequisiteTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Canine</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Canine_Outline</outlinePath>
 		<statFactors>
@@ -74,6 +77,9 @@
 		<attributeTags>
 			<li>Furry</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Furry</li>
+		</prerequisiteTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Boar</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Boar_Outline</outlinePath>
 		<shaderOverride>CutoutComplex</shaderOverride>
@@ -132,6 +138,9 @@
 		<attributeTags>
 			<li>Feathered</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Feathered</li>
+		</prerequisiteTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Avian</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Avian_Outline</outlinePath>
 		<shaderOverride>CutoutComplex</shaderOverride>
@@ -188,9 +197,12 @@
 		<powerLevel>5</powerLevel>
 		<commonality>3</commonality>
 		<attributeTags>
-			<li>Leathery</li>
+			<li>Furry</li>
 			<li>Charging</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Furry</li>
+		</prerequisiteTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Charger</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Charger_Outline</outlinePath>
 		<shaderOverride>CutoutComplex</shaderOverride>
@@ -250,6 +262,9 @@
 		<attributeTags>
 			<li>Furry</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Furry</li>
+		</prerequisiteTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Ursine</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Ursine_Outline</outlinePath>
 		<statFactors>
@@ -307,6 +322,9 @@
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Reptilian</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Reptilian_Outline</outlinePath>
 		<statFactors>
@@ -364,6 +382,9 @@
 		<attributeTags>
 			<li>Furry</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Furry</li>
+		</prerequisiteTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Stag</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Stag_Outline</outlinePath>
 		<shaderOverride>CutoutComplex</shaderOverride>
@@ -422,6 +443,9 @@
 		<attributeTags>
 			<li>Scaly</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Tyrant</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Tyrant_Outline</outlinePath>
 		<shaderOverride>CutoutComplex</shaderOverride>
@@ -481,6 +505,9 @@
 			<li>Scaly</li>
 			<li>Charging</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_ReptilianCharger</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_ReptilianCharger_Outline</outlinePath>
 		<shaderOverride>CutoutComplex</shaderOverride>
@@ -541,6 +568,9 @@
 			<li>Scaly</li>
 			<li>Venom</li>
 		</attributeTags>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Serpentine</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Serpentine_Outline</outlinePath>
 		<statFactors>

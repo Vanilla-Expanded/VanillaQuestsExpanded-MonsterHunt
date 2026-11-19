@@ -23,6 +23,7 @@
 		</exclusionTags>
 		<prerequisiteTags>
 			<li>TailSocket</li>
+			<li>Furry</li>
 		</prerequisiteTags>
 		<texturePath>Things/BodyParts/Tails/BeastTail_Canine</texturePath>
 		<outlinePath>Things/BodyParts/Tails/BeastTail_Canine_Outline</outlinePath>

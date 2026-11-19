@@ -768,6 +768,8 @@
 		<attributeTags>
 			<li>Legged</li>
 			<li>TailSocket</li>
+			<li>Furry</li>
+			<li>Scaly</li>
 		</attributeTags>
 		<texturePath>Things/BodyParts/Bodies/BeastBody_Upright</texturePath>
 		<outlinePath>Things/BodyParts/Bodies/BeastBody_Upright_Outline</outlinePath>
