@@ -38,7 +38,7 @@
 				</dataWest>
 			</li>
 		</headAttachmentPoints>
-		<headAttachmentScale>0.7</headAttachmentScale>
+		<headAttachmentScale>0.66</headAttachmentScale>
 		<tailAttachmentPoints>
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
@@ -124,7 +124,7 @@
 				</dataWest>
 			</li>
 		</headAttachmentPoints>
-		<headAttachmentScale>0.65</headAttachmentScale>
+		<headAttachmentScale>0.66</headAttachmentScale>
 		<tailAttachmentPoints>
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
@@ -210,7 +210,7 @@
 				</dataWest>
 			</li>
 		</headAttachmentPoints>
-		<headAttachmentScale>0.8</headAttachmentScale>
+		<headAttachmentScale>0.66</headAttachmentScale>
 		<tailAttachmentPoints>
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
@@ -296,7 +296,7 @@
 				</dataWest>
 			</li>
 		</headAttachmentPoints>
-		<headAttachmentScale>0.9</headAttachmentScale>
+		<headAttachmentScale>0.66</headAttachmentScale>
 		<tailAttachmentPoints>
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
@@ -382,7 +382,7 @@
 				</dataWest>
 			</li>
 		</headAttachmentPoints>
-		<headAttachmentScale>0.8</headAttachmentScale>
+		<headAttachmentScale>0.66</headAttachmentScale>
 		<tailAttachmentPoints>
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
@@ -468,7 +468,7 @@
 				</dataWest>
 			</li>
 		</headAttachmentPoints>
-		<headAttachmentScale>0.7</headAttachmentScale>
+		<headAttachmentScale>0.66</headAttachmentScale>
 		<tailAttachmentPoints>
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
@@ -554,7 +554,7 @@
 				</dataWest>
 			</li>
 		</headAttachmentPoints>
-		<headAttachmentScale>0.7</headAttachmentScale>
+		<headAttachmentScale>0.66</headAttachmentScale>
 		<tailAttachmentPoints>
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
@@ -632,14 +632,14 @@
 					<offset>(0, 0, 0.56)</offset>
 				</dataSouth>
 				<dataEast>
-					<offset>(0.75, 0, 0.6)</offset>
+					<offset>(0.65, 0, 0.6)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(-0.75, 0, 0.6)</offset>
+					<offset>(-0.65, 0, 0.6)</offset>
 				</dataWest>
 			</li>
 		</headAttachmentPoints>
-		<headAttachmentScale>0.65</headAttachmentScale>
+		<headAttachmentScale>0.66</headAttachmentScale>
 		<symbolPacks>
 			<adjectives>
 				<li>serpentine</li>

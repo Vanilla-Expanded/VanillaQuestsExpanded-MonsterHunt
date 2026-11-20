@@ -753,6 +753,7 @@
 		</prerequisiteTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Falcon</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Falcon_Outline</outlinePath>
+		<shaderOverride>CutoutComplex</shaderOverride>
 		<statFactors>
 			<MeleeCooldownFactor>0.85</MeleeCooldownFactor>
 			<VQEMH_HungerRateFactor>1.15</VQEMH_HungerRateFactor>
@@ -812,6 +813,7 @@
 		</prerequisiteTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Owl</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Owl_Outline</outlinePath>
+		<shaderOverride>CutoutComplex</shaderOverride>
 		<statFactors>
 			<VQEMH_HungerRateFactor>1.1</VQEMH_HungerRateFactor>
 		</statFactors>
@@ -936,6 +938,7 @@
 		</exclusionTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Ram</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Ram_Outline</outlinePath>
+		<shaderOverride>CutoutComplex</shaderOverride>
 		<statFactors>
 			<VQEMH_HungerRateFactor>1.2</VQEMH_HungerRateFactor>
 			<MeleeCooldownFactor>1.1</MeleeCooldownFactor>
@@ -1001,6 +1004,7 @@
 		</exclusionTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Rhino</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Rhino_Outline</outlinePath>
+		<shaderOverride>CutoutComplex</shaderOverride>
 		<statFactors>
 			<VQEMH_HungerRateFactor>1.3</VQEMH_HungerRateFactor>
 			<MeleeCooldownFactor>1.1</MeleeCooldownFactor>
@@ -1062,6 +1066,7 @@
 		</prerequisiteTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Sabretooth</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Sabretooth_Outline</outlinePath>
+		<shaderOverride>CutoutComplex</shaderOverride>
 		<statFactors>
 			<VQEMH_HungerRateFactor>1.3</VQEMH_HungerRateFactor>
 			<MeleeDamageFactor>1.15</MeleeDamageFactor>
@@ -1121,6 +1126,7 @@
 		</prerequisiteTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Shark</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Shark_Outline</outlinePath>
+		<shaderOverride>CutoutComplex</shaderOverride>
 		<statFactors>
 			<VQEMH_HungerRateFactor>1.35</VQEMH_HungerRateFactor>
 			<MeleeDamageFactor>1.2</MeleeDamageFactor>
@@ -1185,6 +1191,7 @@
 		</exclusionTags>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Thrumbo</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Thrumbo_Outline</outlinePath>
+		<shaderOverride>CutoutComplex</shaderOverride>
 		<statFactors>
 			<MeleeDamageFactor>1.15</MeleeDamageFactor>
 			<VQEMH_HungerRateFactor>1.35</VQEMH_HungerRateFactor>
