@@ -120,8 +120,12 @@ namespace VEF.Monsters
         public static void SpawnRandomMonster(IntVec3 pos, Map map, int basePowerLevelBudget = -1, bool doPostSpawn = false, Pawn existingPawn = null, bool onlyHostile = true)
         {
 
+           
             int powerLevelBudget = basePowerLevelBudget;
-            
+            if (powerLevelBudget == -1)
+            {
+                powerLevelBudget = new IntRange(1, 30).RandomInRange;
+            }
 
             List<string> collatedTags = new List<string>();
             CompMonsterWithAttributes comp;
@@ -148,13 +152,7 @@ namespace VEF.Monsters
             {
                 comp = existingPawn.TryGetComp<CompMonsterWithAttributes>();             
             }
-            if (powerLevelBudget == -1)
-            {
-                powerLevelBudget = new IntRange(1, comp.Props.maxPowerBudget).RandomInRange;
-            }else if(powerLevelBudget> comp.Props.maxPowerBudget)
-            {
-                powerLevelBudget = comp.Props.maxPowerBudget;
-            }
+           
             collatedTags.AddRange(comp.Props.forcedBodyAttribute.attributeTags);
             //Discount body level from budget
             powerLevelBudget -= comp.Props.forcedBodyAttribute.powerLevel;

@@ -14,9 +14,7 @@ namespace VEF.Monsters
         public List<string> partsPacks;
 
         public int maxAmountOfAttributes = 12;
-
-        public int maxPowerBudget = 30;
-
+    
         public bool goManhunterOnSpawn = true;
 
         public int headAmount = 1;
