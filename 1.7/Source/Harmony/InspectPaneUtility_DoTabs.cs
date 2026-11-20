@@ -2,6 +2,7 @@
 using RimWorld;
 using VEF.Monsters;
 using Verse;
+
 namespace VEF.Monsters
 {
     [HarmonyPatch(typeof(InspectPaneUtility), "DoTabs")]
@@ -9,7 +10,7 @@ namespace VEF.Monsters
     {
         public static void Prefix(IInspectPane pane)
         {
-            if (pane.CurTabs == null)
+            if (pane.CurTabs == null || Current.Game == null || Find.CurrentMap == null)
             {
                 return;
             }
