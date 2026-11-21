@@ -35,6 +35,24 @@ namespace VEF.Monsters
             MonsterAttributeUtility.SpawnRandomMonster(UI.MouseCell(), Find.CurrentMap, doPostSpawn:true);
         }
 
+        [DebugAction("VQE - Monster Hunt", "Monster alignment grid", allowedGameStates = AllowedGameStates.PlayingOnMap)]
+        public static List<DebugActionNode> SpawnAlignmentGrid()
+        {
+            return DefDatabase<MonsterAttributeDef>.AllDefsListForReading
+                .Where(attribute => attribute.category == InternalDefOf.VQEMH_Head && !attribute.texturePath.NullOrEmpty())
+                .OrderBy(attribute => attribute.label)
+                .Select(head => new DebugActionNode("Head: " + head.LabelCap)
+                {
+                    childGetter = () => DefDatabase<MonsterAttributeDef>.AllDefsListForReading
+                        .Where(attribute => attribute.category == InternalDefOf.VQEMH_Tail && !attribute.texturePath.NullOrEmpty())
+                        .OrderBy(attribute => attribute.label)
+                        .Select(tail => new DebugActionNode("Tail: " + tail.LabelCap, DebugActionType.ToolMap)
+                        {
+                            action = () => MonsterAlignmentPreviewUtility.SpawnGrid(Find.CurrentMap, UI.MouseCell(), head, tail)
+                        }).ToList()
+                }).ToList();
+        }
+
 
     }
 }

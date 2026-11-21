@@ -17,6 +17,8 @@ namespace VEF.Monsters
         private string generatedDescription;
         private int descriptionVersion;
         public bool attributesGenerated;
+        public bool alignmentPreview;
+        public Rot4 alignmentPreviewRotation = Rot4.South;
 
        
 
@@ -48,6 +50,11 @@ namespace VEF.Monsters
             base.PostSpawnSetup(respawningAfterLoad);
 
             Pawn pawn = parent as Pawn;
+            if (alignmentPreview && pawn != null)
+            {
+                pawn.Rotation = alignmentPreviewRotation;
+                return;
+            }
             if (Props.goManhunterOnSpawn)
             {
                 pawn?.mindState.mentalStateHandler.TryStartMentalState(MentalStateDefOf.ManhunterPermanent);
@@ -77,6 +84,8 @@ namespace VEF.Monsters
             Scribe_Values.Look(ref generatedDescription, "generatedDescription");
             Scribe_Values.Look(ref descriptionVersion, "descriptionVersion");
             Scribe_Values.Look(ref attributesGenerated, "attributesGenerated");
+            Scribe_Values.Look(ref alignmentPreview, "alignmentPreview");
+            Scribe_Values.Look(ref alignmentPreviewRotation, "alignmentPreviewRotation", Rot4.South);
 
             // Preserve names assigned before procedural naming was introduced, including player names.
             if (Scribe.mode == LoadSaveMode.PostLoadInit && parent is Pawn pawn && pawn.Name?.IsValid == true)
