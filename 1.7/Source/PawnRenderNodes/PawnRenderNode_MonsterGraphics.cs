@@ -50,19 +50,24 @@ namespace VEF.Monsters
                     cachedAttribute = attribute;
                     if (Props.graphicType == GraphicOutlineType.Outline)
                     {
-                        cachedTexPath = attribute.outlinePath;
+                        cachedTexPath = pawn.gender == Gender.Female && !attribute.femaleOutlinePath.NullOrEmpty()
+                            ? attribute.femaleOutlinePath
+                            : attribute.outlinePath;
                     }
                     else
                     {
-                        cachedTexPath = attribute.texturePath;
+                        cachedTexPath = pawn.gender == Gender.Female && !attribute.femaleTexturePath.NullOrEmpty()
+                            ? attribute.femaleTexturePath
+                            : attribute.texturePath;
                     }
+
                     if (attribute.shaderOverride != null)
                     {
                         cachedShader = attribute.shaderOverride;
                     }
                 }
-
             }
+
             if (cachedTexPath.NullOrEmpty())
             {
                 cachedTexPath = "Invalid";

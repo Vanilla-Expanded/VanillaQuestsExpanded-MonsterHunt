@@ -1,11 +1,6 @@
 ﻿using HarmonyLib;
 using RimWorld;
-using System;
 using System.Collections.Generic;
-using System.Reflection.Emit;
-using UnityEngine;
-using VEF.AnimalGenes;
-using VEF.Monsters;
 using Verse;
 
 namespace VEF.Monsters
@@ -22,12 +17,10 @@ namespace VEF.Monsters
 
             if (__instance?.TryGetComp<CompMonsterWithAttributes>() is CompMonsterWithAttributes comp)
             {
-
                 foreach (MonsterAttributeDef attribute in comp.attributes)
                 {
                     if (attribute.leatherOverride!=null)
                     {
-
                         int num2 = GenMath.RoundRandom(__instance.GetStatValue(StatDefOf.LeatherAmount) * efficiency);
                         if (num2 > 0)
                         {
@@ -36,6 +29,42 @@ namespace VEF.Monsters
                             yield return thing2;
                         }                     
                     }
+                    if (!attribute.extraButcherProducts.NullOrEmpty())
+                    {
+                        foreach (ThingDefCountClass thingDefCountClass in attribute.extraButcherProducts)
+                        {
+                            float num = attribute.scaleButcherProductsByMeatAmount ? __instance.GetStatValue(StatDefOf.MeatAmount) / 140 * efficiency : efficiency;
+                            if (num > 0)
+                            {
+                                Thing thing = ThingMaker.MakeThing(thingDefCountClass.thingDef);
+                                thing.stackCount = (int)(thingDefCountClass.count * num);
+                                yield return thing;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        [HarmonyPostfix]
+        public static IEnumerable<Thing> MeatOverride(IEnumerable<Thing> __result, Pawn __instance)
+        {
+            CompMonsterWithAttributes comp = __instance.GetComp<CompMonsterWithAttributes>();
+
+            ThingDef originalMeatDef = __instance.RaceProps.meatDef;
+            ThingDef meatOverride = comp?.attributes.FirstOrDefault(x => x.meatDefOverride != null)?.meatDefOverride;
+
+            foreach (Thing thing in __result)
+            {
+                if (meatOverride != null && thing.def == originalMeatDef)
+                {
+                    Thing replacement = ThingMaker.MakeThing(meatOverride);
+                    replacement.stackCount = thing.stackCount;
+                    thing.Destroy();
+                    yield return replacement;
+                }
+                else
+                {
+                    yield return thing;
                 }
             }
         }

@@ -86,7 +86,7 @@ namespace VEF.Monsters
             {
                 InheritAttributes(comp, motherAttributes, fatherAttributes, x => x.category == InternalDefOf.VQEMH_Misc, remainingSlots);
             }
-
+            comp.attributesGenerated = true;
 
         }
 

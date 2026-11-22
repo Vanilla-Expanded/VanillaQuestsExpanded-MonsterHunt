@@ -54,6 +54,10 @@ namespace VEF.Monsters
 
         public string outlinePath;
 
+        public string femaleTexturePath;
+
+        public string femaleOutlinePath;
+
         public List<DrawData> headAttachmentPoints;
 
         public float headAttachmentScale;
@@ -74,11 +78,17 @@ namespace VEF.Monsters
 
         public ThingDef leatherOverride;
 
+        public ThingDef meatDefOverride;
+
         public AttributeSymbolPack symbolPacks;
 
         public List<string> belongsToPartsPacks;
 
         public bool summonsAdditionalMonsters = false;
+
+        public List<ThingDefCountClass> extraButcherProducts;
+
+        public bool scaleButcherProductsByMeatAmount = true;
 
         public string forceLabel = "";
 
