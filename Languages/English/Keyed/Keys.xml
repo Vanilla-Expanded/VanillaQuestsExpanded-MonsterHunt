@@ -11,6 +11,10 @@
 	<VQEMH_MonsterAttributes>Monster attributes</VQEMH_MonsterAttributes>
 	<VQEMH_MonsterAttributes_Desc>A list of the attributes that modify the characteristics of this monster</VQEMH_MonsterAttributes_Desc>
 	<VQEMH_LeatherType>Leather type</VQEMH_LeatherType>
+	<VQEMH_MeatType>Meat type</VQEMH_MeatType>
+	<VQEMH_MeatType_Desc>The meat type that will be produced when the animal is butchered</VQEMH_MeatType_Desc>
+	<VQEMH_AdditionalButcherProducts>Additional butchery products</VQEMH_AdditionalButcherProducts>
+	<VQEMH_AdditionalButcherProducts_Desc>Additional butchery products (besides leather and meat) that will be produced when the animal is butchered</VQEMH_AdditionalButcherProducts_Desc>
 	<VQEMH_MonsterNotTameable>The monster refuses to be tamed!</VQEMH_MonsterNotTameable>
 	<VQEMH_AbilityAdded>Ability added</VQEMH_AbilityAdded>
 	<VQEMH_AbilityAdded_Desc>This attribute will add this ability when present</VQEMH_AbilityAdded_Desc>

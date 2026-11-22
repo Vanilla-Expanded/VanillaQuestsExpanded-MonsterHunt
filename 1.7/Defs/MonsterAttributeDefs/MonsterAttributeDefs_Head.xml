@@ -1201,6 +1201,10 @@
 			<ArmorRating_Sharp>0.1</ArmorRating_Sharp>
 			<PainShockThreshold>0.15</PainShockThreshold>
 		</statOffsets>
+		<extraButcherProducts>
+			<ThrumboHorn>1</ThrumboHorn>
+		</extraButcherProducts>
+		<scaleButcherProductsByMeatAmount>false</scaleButcherProductsByMeatAmount>
 		<hediffToAdd>VQEMH_ThrumboHead</hediffToAdd>
 		<abilityToAdd>VQEMH_Charge</abilityToAdd>
 		<symbolPacks>

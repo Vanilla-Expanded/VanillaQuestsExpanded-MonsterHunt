@@ -156,6 +156,16 @@ namespace VEF.Monsters
                 sb.AppendLineTagged("VQEMH_LeatherType".Translate().Colorize(ColoredText.TipSectionTitleColor) + ": " + leatherOverride.LabelCap);
                 sb.AppendLine();
             }
+            if (meatDefOverride != null)
+            {
+                sb.AppendLineTagged("VQEMH_MeatType".Translate().Colorize(ColoredText.TipSectionTitleColor) + ": " + meatDefOverride.LabelCap);
+                sb.AppendLine();
+            }
+            if (!extraButcherProducts.NullOrEmpty())
+            {
+                sb.AppendLineTagged("VQEMH_AdditionalButcherProducts".Translate().Colorize(ColoredText.TipSectionTitleColor) + ": " + extraButcherProducts.Select(x => $"{x.count}x {x.thingDef.label}").ToStringSafeEnumerable());
+                sb.AppendLine();
+            }
             if (abilityToAdd != null)
             {
                 sb.AppendLineTagged("VQEMH_AbilityAdded".Translate().Colorize(ColoredText.TipSectionTitleColor) + ": " + abilityToAdd.LabelCap);
@@ -229,6 +239,18 @@ namespace VEF.Monsters
                 {
                     new Dialog_InfoCard.Hyperlink(leatherOverride)
                 });
+            }
+            if (meatDefOverride != null)
+            {
+                yield return new StatDrawEntry(StatCategoryDefOf.BasicsPawn, "VQEMH_MeatType".Translate(), meatDefOverride.LabelCap, "VQEMH_MeatType_Desc".Translate(), 3550, null, new Dialog_InfoCard.Hyperlink[1]
+                {
+                    new Dialog_InfoCard.Hyperlink(meatDefOverride)
+                });
+            }
+            if (!extraButcherProducts.NullOrEmpty())
+            {
+                yield return new StatDrawEntry(StatCategoryDefOf.BasicsPawn,"VQEMH_AdditionalButcherProducts".Translate(),extraButcherProducts.Select(x => $"{x.count}x {x.thingDef.label}").ToStringSafeEnumerable(),
+                "VQEMH_AdditionalButcherProducts_Desc".Translate(),3550,null,extraButcherProducts.Select(x => new Dialog_InfoCard.Hyperlink(x.thingDef)).ToArray());
             }
             if (abilityToAdd != null)
             {
