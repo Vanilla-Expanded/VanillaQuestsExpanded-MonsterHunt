@@ -21,9 +21,15 @@
 		<description>This represents the leather of the monster and defines their color.</description>
 	</VEF.Monsters.MonsterAttributeCategoryDef>
 	<VEF.Monsters.MonsterAttributeCategoryDef>
+		<defName>VQEMH_Wings</defName>
+		<label>wings</label>
+		<categoryAppearanceChance>0.5</categoryAppearanceChance>
+		<description>This represents wings or similar appendages.</description>
+	</VEF.Monsters.MonsterAttributeCategoryDef>
+	<VEF.Monsters.MonsterAttributeCategoryDef>
 		<defName>VQEMH_Attachment</defName>
 		<label>attachment</label>
-		<description>This represents wings, tentacles, etc.</description>
+		<description>This represents other attachments such as spikes, tentacles, etc.</description>
 	</VEF.Monsters.MonsterAttributeCategoryDef>
 	<VEF.Monsters.MonsterAttributeCategoryDef>
 		<defName>VQEMH_Misc</defName>

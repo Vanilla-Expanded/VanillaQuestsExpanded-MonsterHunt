@@ -20,5 +20,7 @@
 	<VQEMH_AbilityAdded_Desc>This attribute will add this ability when present</VQEMH_AbilityAdded_Desc>
 	<VQEMH_WeaponAdded>Weapon added</VQEMH_WeaponAdded>
 	<VQEMH_WeaponAdded_Desc>This attribute will add this weapon when present</VQEMH_WeaponAdded_Desc>
+	<VQEMH_CrossbreedsWith>Crossbreeds with</VQEMH_CrossbreedsWith>
+	<VQEMH_CrossbreedsWith_Desc>Can freely interbreed with these animals</VQEMH_CrossbreedsWith_Desc>
 	
 </LanguageData>

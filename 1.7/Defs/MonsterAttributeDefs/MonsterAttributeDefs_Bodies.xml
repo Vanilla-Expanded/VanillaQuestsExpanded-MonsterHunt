@@ -315,17 +315,17 @@
 			</li>
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.66</tailAttachmentScale>
-		<genericAttachmentPoints>
+		<wingAttachmentPoints>
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
-				
 				<dataEast>
 					<rotationOffset>0</rotationOffset>
 				</dataEast>
 				<dataWest>
 					<rotationOffset>0</rotationOffset>
 				</dataWest>
-			</li></genericAttachmentPoints>
+			</li>
+		</wingAttachmentPoints>
 		<symbolPacks>
 			<adjectives>
 				<li>striding</li>

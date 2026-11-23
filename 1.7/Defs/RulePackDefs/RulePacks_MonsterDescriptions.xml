@@ -125,6 +125,15 @@
         <li>AttachmentSentence(HasAttachment==true,Voice==oral)->The same hunters say [AttachmentDetails].</li>
         <li>AttachmentSentence(HasAttachment==true,Voice==oral)->In another remembered detail, [AttachmentDetails].</li>
         <li>AttachmentSentence(HasAttachment==true,Voice==field)->Another identifying feature is that [AttachmentDetails].</li>
+		 <li>AttachmentSentence(HasWings==false)-></li>
+		<li>AttachmentSentence(HasWings==true)->[AttachmentDetails].</li>
+        <li>AttachmentSentence(HasWings==true,Voice==oral)->[StoryTellers] add that [AttachmentDetails].</li>
+        <li>AttachmentSentence(HasWings==true,Voice==field)->Scouts also report that [AttachmentDetails].</li>
+        <li>AttachmentSentence(HasWings==true,Voice==scientific)->The survey further notes that [AttachmentDetails].</li>
+        <li>AttachmentSentence(HasWings==true,Voice==scientific)->A separate annotation records that [AttachmentDetails].</li>
+        <li>AttachmentSentence(HasWings==true,Voice==oral)->The same hunters say [AttachmentDetails].</li>
+        <li>AttachmentSentence(HasWings==true,Voice==oral)->In another remembered detail, [AttachmentDetails].</li>
+        <li>AttachmentSentence(HasWings==true,Voice==field)->Another identifying feature is that [AttachmentDetails].</li>
 
         <li>MiscSentences(HasMisc==false)-></li>
         <li>MiscSentences(HasMisc==true)->[MiscSentenceOne] [MiscSentenceTwo]</li>
@@ -189,6 +198,8 @@
         <li>r_observation(AttributeKind==Tail)->observers note its [AttributeTrait] along the [AttributeAdjective] tail</li>
         <li>r_observation(AttributeKind==Attachment)->it is [AttributeAdjective], with its [AttributeTrait]</li>
         <li>r_observation(AttributeKind==Attachment)->the creature is [AttributeAdjective], distinguished by its [AttributeTrait]</li>
+		<li>r_observation(AttributeKind==Wings)->it is [AttributeAdjective], with its [AttributeTrait]</li>
+        <li>r_observation(AttributeKind==Wings)->the creature is [AttributeAdjective], distinguished by its [AttributeTrait]</li>
         <li>r_observation(AttributeKind==Attachment)->its [AttributeAdjective] form is recognizable by its [AttributeTrait]</li>
         <li>r_observation(AttributeKind==Attachment,AttributeDef==VQEMH_Featherwings)->it covers great distances using its [AttributeTrait]</li>
         <li>r_observation(AttributeKind==Attachment,AttributeDef==VQEMH_Featherwings)->with its [AttributeTrait], it can leap far beyond an ordinary beast</li>

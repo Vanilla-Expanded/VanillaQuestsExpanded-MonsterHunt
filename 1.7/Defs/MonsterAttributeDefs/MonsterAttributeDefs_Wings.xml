@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<VEF.Monsters.MonsterAttributeDef Abstract="True" Name="VQE_MonsterHunt_WingAttributes">
+		<belongsToPartsPacks>
+			<li>VQE_MonsterHunt_PartsPack</li>
+		</belongsToPartsPacks>
+		<uiOrder>11</uiOrder>
+		<category>VQEMH_Wings</category>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_WingAttributes">
+		<defName>VQEMH_Featherwings</defName>
+		<label>featherwings</label>
+		<description>A pair of large feathered wings lets the beast make enormous wing-assisted leaps.</description>
+		<iconPath>UI/Attributes/Wings/Attribute_Wings_Featherwings</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>1</commonality>
+		<attributeTags>
+			<li>Wings</li>
+			<li>SideAppendage</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>Wings</li>
+			<li>Jump</li>
+			<li>SideAppendage</li>
+		</exclusionTags>
+		<prerequisiteTags>
+			<li>Feathered</li>
+		</prerequisiteTags>
+		<abilityToAdd>VQEMH_WingedLeap</abilityToAdd>
+		<texturePath>Things/BodyParts/Wings/BeastWings_Feather</texturePath>
+		<outlinePath>Things/BodyParts/Wings/BeastWings_Feather_Outline</outlinePath>
+		<symbolPacks>
+			<adjectives>
+				<li>featherwinged</li>
+				<li>winged</li>
+			</adjectives>
+			<traits>
+				<li>large feathered wings</li>
+				<li>wing-assisted leaps</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	
+</Defs>

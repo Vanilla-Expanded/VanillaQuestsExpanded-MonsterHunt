@@ -11,7 +11,7 @@ namespace VEF.Monsters
     {
         public const int FormatVersion = 3;
 
-        private static readonly string[] SectionKinds = { "Body", "Head", "Leather", "Tail", "Attachment", "Misc" };
+        private static readonly string[] SectionKinds = { "Body", "Head", "Leather", "Tail", "Attachment", "Wings", "Misc" };
 
         public static string GenerateDescription(CompMonsterWithAttributes comp)
         {
@@ -76,6 +76,7 @@ namespace VEF.Monsters
                 + (sections["Head"].Count > 0 ? 1 : 0)
                 + (sections["Leather"].Count > 0 || sections["Tail"].Count > 0 ? 1 : 0)
                 + (sections["Attachment"].Count > 0 ? 1 : 0)
+                + (sections["Wings"].Count > 0 ? 1 : 0)
                 + (misc.Count > 0 ? 1 : 0)
                 + (misc.Count > split ? 1 : 0);
             List<string> details = additionalTraits.Distinct(StringComparer.OrdinalIgnoreCase)

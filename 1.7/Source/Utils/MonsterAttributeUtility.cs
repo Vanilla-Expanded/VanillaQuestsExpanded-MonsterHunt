@@ -215,9 +215,28 @@ namespace VEF.Monsters
                 }
             }
 
-            //Do the rest of the attributes in a loop, spending the remaining budget
+            //Select wing attribute, if possible 
+            if (Rand.Chance(InternalDefOf.VQEMH_Wings.categoryAppearanceChance))
+            {
+                List<MonsterAttributeDef> possibleWingsInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => x.powerLevel <= powerLevelBudget &&
+                x.category == InternalDefOf.VQEMH_Wings && comp.Props.partsPacks.ContainsAny(x.belongsToPartsPacks)
+                && collatedTags.ContainsNone(x.exclusionTags) && collatedTags.ContainsAll(x.prerequisiteTags)).ToList();
+                if (possibleWingsInBudget.Count > 0)
+                {
+                    MonsterAttributeDef chosenWing = possibleWingsInBudget.RandomElementByWeight(x => x.commonality);
+                    AddAttribute(comp, chosenWing);
+                    collatedTags.AddRange(chosenWing.attributeTags);
 
-            while(powerLevelBudget>0 && comp.attributes.Count < comp.Props.maxAmountOfAttributes-1)
+                    //Discount wing level from budget
+
+                    powerLevelBudget -= chosenWing.powerLevel;
+                    if (powerLevelBudget <= 0) { powerLevelBudget = 0; }
+                }
+            }
+
+            //Do the rest of the attributes, Attachment and Misc, in a loop, spending the remaining budget
+
+            while (powerLevelBudget>0 && comp.attributes.Count < comp.Props.maxAmountOfAttributes-1)
             {
                 List<MonsterAttributeDef> possibleMiscsInBudget = DefDatabase<MonsterAttributeDef>.AllDefsListForReading.Where(x => !comp.attributes.Contains(x) &&x.powerLevel <= powerLevelBudget &&
                 (x.category == InternalDefOf.VQEMH_Misc|| (x.category == InternalDefOf.VQEMH_Attachment && (comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Attachment).Count() < comp.Props.attachmentAmount)))

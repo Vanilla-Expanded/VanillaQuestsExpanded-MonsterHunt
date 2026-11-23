@@ -93,6 +93,10 @@ namespace VEF.Monsters
                 {
                     return comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Attachment).Select(x => x.genericAttachmentScale).FirstOrDefault();
                 }
+                if (Props.category == InternalDefOf.VQEMH_Wings)
+                {
+                    return comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Wings).Select(x => x.wingAttachmentScale).FirstOrDefault();
+                }
             }
             if (cachedScale == 0)
             {

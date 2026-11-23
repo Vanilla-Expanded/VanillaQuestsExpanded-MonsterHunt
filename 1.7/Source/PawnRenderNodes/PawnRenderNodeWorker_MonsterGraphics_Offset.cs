@@ -27,6 +27,9 @@ namespace VEF.Monsters
                 case var category when category == InternalDefOf.VQEMH_Attachment:
                     return attribute.genericAttachmentPoints?[node.Props.partIndex - 1];
 
+                case var category when category == InternalDefOf.VQEMH_Wings:
+                    return attribute.wingAttachmentPoints?[node.Props.partIndex - 1];
+
                 default:
                     return null;
             }

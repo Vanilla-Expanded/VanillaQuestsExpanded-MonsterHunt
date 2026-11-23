@@ -7,39 +7,7 @@
 		<uiOrder>10</uiOrder>
 		<category>VQEMH_Attachment</category>
 	</VEF.Monsters.MonsterAttributeDef>
-	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_AttachmentAttributes">
-		<defName>VQEMH_Featherwings</defName>
-		<label>featherwings</label>
-		<description>A pair of large feathered wings lets the beast make enormous wing-assisted leaps.</description>
-		<iconPath>UI/Attributes/Wings/Attribute_Wings_Featherwings</iconPath>
-		<powerLevel>3</powerLevel>
-		<commonality>1</commonality>
-		<attributeTags>
-			<li>Wings</li>
-			<li>SideAppendage</li>
-		</attributeTags>
-		<exclusionTags>
-			<li>Wings</li>
-			<li>Jump</li>
-			<li>SideAppendage</li>
-		</exclusionTags>
-		<prerequisiteTags>
-			<li>Feathered</li>
-		</prerequisiteTags>
-		<abilityToAdd>VQEMH_WingedLeap</abilityToAdd>
-		<texturePath>Things/BodyParts/Wings/BeastWings_Feather</texturePath>
-		<outlinePath>Things/BodyParts/Wings/BeastWings_Feather_Outline</outlinePath>
-		<symbolPacks>
-			<adjectives>
-				<li>featherwinged</li>
-				<li>winged</li>
-			</adjectives>
-			<traits>
-				<li>large feathered wings</li>
-				<li>wing-assisted leaps</li>
-			</traits>
-		</symbolPacks>
-	</VEF.Monsters.MonsterAttributeDef>
+	
 	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_AttachmentAttributes">
 		<defName>VQEMH_Spikewhips</defName>
 		<label>spikewhips</label>

@@ -26,7 +26,31 @@ namespace VEF.Monsters
                         for (int num = 0; num < attributeListForReading.Count; num++)
                         {
                             __result += attributeListForReading[num].statOffsets.GetStatOffsetFromList(___stat);
+                            if (attributeListForReading[num].conditionalStatAffecters != null)
+                            {
+                                for (int i = 0; i < attributeListForReading[num].conditionalStatAffecters.Count; i++)
+                                {
+                                    ConditionalStatAffecter conditionalStatAffecter = attributeListForReading[num].conditionalStatAffecters[i];
+                                    if (conditionalStatAffecter.Applies(req))
+                                    {
+                                        __result += conditionalStatAffecter.statOffsets.GetStatOffsetFromList(___stat);
+                                    }
+                                }
+                            }
+                            
+
                             __result *= attributeListForReading[num].statFactors.GetStatFactorFromList(___stat);
+                            if (attributeListForReading[num].conditionalStatAffecters != null)
+                            {
+                                for (int i = 0; i < attributeListForReading[num].conditionalStatAffecters.Count; i++)
+                                {
+                                    ConditionalStatAffecter conditionalStatAffecter = attributeListForReading[num].conditionalStatAffecters[i];
+                                    if (conditionalStatAffecter.Applies(req))
+                                    {
+                                        __result *= conditionalStatAffecter.statFactors.GetStatOffsetFromList(___stat);
+                                    }
+                                }
+                            }
                         }
                     }
 

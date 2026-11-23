@@ -38,6 +38,8 @@ namespace VEF.Monsters
 
         public List<StatModifier> statFactors = new List<StatModifier>();
 
+        public List<ConditionalStatAffecter> conditionalStatAffecters;
+
         public float marketValueFactor = 1f;
 
         public HediffDef hediffToAdd = null;
@@ -47,6 +49,8 @@ namespace VEF.Monsters
         public ThingDef weaponToAdd = null;
 
         public string extraDescriptions = "";
+
+        public string crossbreedsWith = "";
 
         public string DescriptionFull => cachedDescription ?? (cachedDescription = GetDescriptionFull());
 
@@ -66,6 +70,10 @@ namespace VEF.Monsters
 
         public float tailAttachmentScale;
 
+        public List<DrawData> wingAttachmentPoints;
+
+        public float wingAttachmentScale = 1;
+
         public List<DrawData> genericAttachmentPoints;
 
         public float genericAttachmentScale = 1;
@@ -79,6 +87,8 @@ namespace VEF.Monsters
         public ThingDef leatherOverride;
 
         public ThingDef meatDefOverride;
+
+        public ThingDef bloodFilthOverride;
 
         public AttributeSymbolPack symbolPacks;
 
@@ -232,7 +242,10 @@ namespace VEF.Monsters
             yield return new StatDrawEntry(StatCategoryDefOf.BasicsImportant, "VQEMH_PowerLevel".Translate(), powerLevel.ToString(), "VQEMH_PowerLevelDesc".Translate(), 4080);
             yield return new StatDrawEntry(StatCategoryDefOf.BasicsImportant, "VQEMH_AttributeCategory".Translate(), category.LabelCap, "VQEMH_AttributeCategoryDesc".Translate(), 4081);
 
-
+            if (!crossbreedsWith.NullOrEmpty())
+            {
+                yield return new StatDrawEntry(StatCategoryDefOf.BasicsPawn, "VQEMH_CrossbreedsWith".Translate(), crossbreedsWith, "VQEMH_CrossbreedsWith_Desc".Translate(), 3550, null);
+            }
             if (leatherOverride != null)
             {
                 yield return new StatDrawEntry(StatCategoryDefOf.BasicsPawn, "LeatherType".Translate(), leatherOverride.LabelCap, "Stat_Race_LeatherType_Desc".Translate(), 3550, null, new Dialog_InfoCard.Hyperlink[1]

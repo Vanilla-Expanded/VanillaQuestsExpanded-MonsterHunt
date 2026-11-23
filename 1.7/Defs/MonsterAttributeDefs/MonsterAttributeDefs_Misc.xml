@@ -397,6 +397,7 @@
 		<exclusionTags>
 			<li>Resurrection</li>
 		</exclusionTags>
+		<bloodFilthOverride>Filth_Fuel</bloodFilthOverride>
 		<hediffToAdd>VQEMH_ExplosiveDeath</hediffToAdd>
 		<symbolPacks>
 			<adjectives>

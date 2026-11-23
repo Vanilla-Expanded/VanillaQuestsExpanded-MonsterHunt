@@ -167,6 +167,50 @@
 								</dataWest>
 							</drawData>
 						</li>
+						<li Class="VEF.Monsters.PawnRenderNodeProperties_MonsterGraphics">
+							<debugLabel>Wings Outline</debugLabel>
+							<nodeClass>VEF.Monsters.PawnRenderNode_MonsterGraphics</nodeClass>
+							<workerClass>VEF.Monsters.PawnRenderNodeWorker_MonsterGraphics_Offset</workerClass>
+							<category>VQEMH_Wings</category>
+							<graphicType>Outline</graphicType>
+							<useRottenColor>true</useRottenColor>
+							<drawData>
+								<dataNorth>
+									<layer>6</layer>
+								</dataNorth>
+								<dataSouth>
+									<layer>8</layer>
+								</dataSouth>
+								<dataEast>
+									<layer>10</layer>
+								</dataEast>
+								<dataWest>
+									<layer>10</layer>
+								</dataWest>
+							</drawData>
+						</li>
+						<li Class="VEF.Monsters.PawnRenderNodeProperties_MonsterGraphics">
+							<debugLabel>Wings</debugLabel>
+							<nodeClass>VEF.Monsters.PawnRenderNode_MonsterGraphics</nodeClass>
+							<workerClass>VEF.Monsters.PawnRenderNodeWorker_MonsterGraphics_Offset</workerClass>
+							<category>VQEMH_Wings</category>
+							<graphicType>Main</graphicType>
+							<useRottenColor>true</useRottenColor>
+							<drawData>
+								<dataNorth>
+									<layer>7</layer>
+								</dataNorth>
+								<dataSouth>
+									<layer>14</layer>
+								</dataSouth>
+								<dataEast>
+									<layer>16</layer>
+								</dataEast>
+								<dataWest>
+									<layer>16</layer>
+								</dataWest>
+							</drawData>
+						</li>
 						<li>
 							<debugLabel>Pack</debugLabel>
 							<nodeClass>PawnRenderNode_AnimalPack</nodeClass>
