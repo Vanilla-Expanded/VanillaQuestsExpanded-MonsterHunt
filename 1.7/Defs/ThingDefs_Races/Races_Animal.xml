@@ -426,7 +426,7 @@
 			<li>
 				<bodyGraphicData>
 					<texPath>Things/Mote/Transparent</texPath>
-					<drawSize>4</drawSize>
+					<drawSize>3.7</drawSize>
 					<shadowData>
 						<volume>(0.7, 0.6, 0.4)</volume>
 						<offset>(0,0,-0.25)</offset>
@@ -436,7 +436,7 @@
 			<li>
 				<bodyGraphicData>
 					<texPath>Things/Mote/Transparent</texPath>
-					<drawSize>4.8</drawSize>
+					<drawSize>4</drawSize>
 					<shadowData>
 						<volume>(1, 0.8, 0.5)</volume>
 						<offset>(0,0,-0.5)</offset>
@@ -728,7 +728,7 @@
 			<li>
 				<bodyGraphicData>
 					<texPath>Things/Mote/Transparent</texPath>
-					<drawSize>3.8</drawSize>
+					<drawSize>3.2</drawSize>
 					<shadowData>
 						<volume>(1, 0.8, 0.5)</volume>
 						<offset>(0,0,-0.5)</offset>
