@@ -12,24 +12,24 @@
     </include>
     <rulePack>
       <rulesStrings>
-        <li>r_description->[BodySentence] [HeadSentence] [SurfaceSentence] [AttachmentSentence] [MiscSentences] [DetailSentence]</li>
-        <li>r_description->[BodySentence] [SurfaceSentence] [HeadSentence] [AttachmentSentence] [MiscSentences] [DetailSentence]</li>
-        <li>r_description->[BodySentence] [HeadSentence] [AttachmentSentence] [SurfaceSentence] [MiscSentences] [DetailSentence]</li>
-        <li>r_description->[BodySentence] [SurfaceSentence] [AttachmentSentence] [HeadSentence] [MiscSentences] [DetailSentence]</li>
-        <li>r_description->[BodySentence] [HeadSentence] [SurfaceSentence] [MiscSentences] [AttachmentSentence] [DetailSentence]</li>
-        <li>r_description->[BodySentence] [SurfaceSentence] [HeadSentence] [MiscSentences] [AttachmentSentence] [DetailSentence]</li>
-        <li>r_description->[BodySentence] [AttachmentSentence] [HeadSentence] [SurfaceSentence] [DetailSentence] [MiscSentences]</li>
-        <li>r_description->[BodySentence] [MiscSentences] [SurfaceSentence] [HeadSentence] [AttachmentSentence] [DetailSentence]</li>
-        <li>r_description->[BodySentence] [HeadSentence] [MiscSentences] [SurfaceSentence] [AttachmentSentence] [DetailSentence]</li>
-        <li>r_description->[BodySentence] [AttachmentSentence] [SurfaceSentence] [HeadSentence] [MiscSentences] [DetailSentence]</li>
-        <li>r_description(HasHead==true)->[NamedHeadSentence] [BodyContinuation] [SurfaceSentence] [AttachmentSentence] [DetailSentence] [MiscSentences]</li>
-        <li>r_description(HasHead==true)->[NamedHeadSentence] [SurfaceSentence] [BodyContinuation] [MiscSentences] [AttachmentSentence] [DetailSentence]</li>
-        <li>r_description(HasHead==true)->[NamedHeadSentence] [BodyContinuation] [AttachmentSentence] [SurfaceSentence] [MiscSentences] [DetailSentence]</li>
-        <li>r_description(HasHead==true)->[NamedHeadSentence] [AttachmentSentence] [BodyContinuation] [SurfaceSentence] [DetailSentence] [MiscSentences]</li>
-        <li>r_description(HasLeather==true)->[NamedSurfaceSentence] [BodyContinuation] [HeadSentence] [AttachmentSentence] [MiscSentences] [DetailSentence]</li>
-        <li>r_description(HasLeather==true)->[NamedSurfaceSentence] [HeadSentence] [BodyContinuation] [MiscSentences] [AttachmentSentence] [DetailSentence]</li>
-        <li>r_description(HasLeather==true)->[NamedSurfaceSentence] [AttachmentSentence] [BodyContinuation] [HeadSentence] [DetailSentence] [MiscSentences]</li>
-        <li>r_description(HasLeather==true)->[NamedSurfaceSentence] [BodyContinuation] [AttachmentSentence] [HeadSentence] [MiscSentences] [DetailSentence]</li>
+        <li>r_description->[BodySentence] [HeadSentence] [SurfaceSentence] [AttachmentSentence] [WingsSentence] [MiscSentences] [DetailSentence]</li>
+        <li>r_description->[BodySentence] [SurfaceSentence] [HeadSentence] [AttachmentSentence] [WingsSentence] [MiscSentences] [DetailSentence]</li>
+        <li>r_description->[BodySentence] [HeadSentence] [AttachmentSentence] [WingsSentence] [SurfaceSentence] [MiscSentences] [DetailSentence]</li>
+        <li>r_description->[BodySentence] [SurfaceSentence] [AttachmentSentence] [WingsSentence] [HeadSentence] [MiscSentences] [DetailSentence]</li>
+        <li>r_description->[BodySentence] [HeadSentence] [SurfaceSentence] [MiscSentences] [AttachmentSentence] [WingsSentence] [DetailSentence]</li>
+        <li>r_description->[BodySentence] [SurfaceSentence] [HeadSentence] [MiscSentences] [AttachmentSentence] [WingsSentence] [DetailSentence]</li>
+        <li>r_description->[BodySentence] [AttachmentSentence] [WingsSentence] [HeadSentence] [SurfaceSentence] [DetailSentence] [MiscSentences]</li>
+        <li>r_description->[BodySentence] [MiscSentences] [SurfaceSentence] [HeadSentence] [AttachmentSentence] [WingsSentence] [DetailSentence]</li>
+        <li>r_description->[BodySentence] [HeadSentence] [MiscSentences] [SurfaceSentence] [AttachmentSentence] [WingsSentence] [DetailSentence]</li>
+        <li>r_description->[BodySentence] [AttachmentSentence] [WingsSentence] [SurfaceSentence] [HeadSentence] [MiscSentences] [DetailSentence]</li>
+        <li>r_description(HasHead==true)->[NamedHeadSentence] [BodyContinuation] [SurfaceSentence] [AttachmentSentence] [WingsSentence] [DetailSentence] [MiscSentences]</li>
+        <li>r_description(HasHead==true)->[NamedHeadSentence] [SurfaceSentence] [BodyContinuation] [MiscSentences] [AttachmentSentence] [WingsSentence] [DetailSentence]</li>
+        <li>r_description(HasHead==true)->[NamedHeadSentence] [BodyContinuation] [AttachmentSentence] [WingsSentence] [SurfaceSentence] [MiscSentences] [DetailSentence]</li>
+        <li>r_description(HasHead==true)->[NamedHeadSentence] [AttachmentSentence] [WingsSentence] [BodyContinuation] [SurfaceSentence] [DetailSentence] [MiscSentences]</li>
+        <li>r_description(HasLeather==true)->[NamedSurfaceSentence] [BodyContinuation] [HeadSentence] [AttachmentSentence] [WingsSentence] [MiscSentences] [DetailSentence]</li>
+        <li>r_description(HasLeather==true)->[NamedSurfaceSentence] [HeadSentence] [BodyContinuation] [MiscSentences] [AttachmentSentence] [WingsSentence] [DetailSentence]</li>
+        <li>r_description(HasLeather==true)->[NamedSurfaceSentence] [AttachmentSentence] [WingsSentence] [BodyContinuation] [HeadSentence] [DetailSentence] [MiscSentences]</li>
+        <li>r_description(HasLeather==true)->[NamedSurfaceSentence] [BodyContinuation] [AttachmentSentence] [WingsSentence] [HeadSentence] [MiscSentences] [DetailSentence]</li>
       </rulesStrings>
     </rulePack>
   </RulePackDef>
@@ -125,15 +125,15 @@
         <li>AttachmentSentence(HasAttachment==true,Voice==oral)->The same hunters say [AttachmentDetails].</li>
         <li>AttachmentSentence(HasAttachment==true,Voice==oral)->In another remembered detail, [AttachmentDetails].</li>
         <li>AttachmentSentence(HasAttachment==true,Voice==field)->Another identifying feature is that [AttachmentDetails].</li>
-		 <li>AttachmentSentence(HasWings==false)-></li>
-		<li>AttachmentSentence(HasWings==true)->[AttachmentDetails].</li>
-        <li>AttachmentSentence(HasWings==true,Voice==oral)->[StoryTellers] add that [AttachmentDetails].</li>
-        <li>AttachmentSentence(HasWings==true,Voice==field)->Scouts also report that [AttachmentDetails].</li>
-        <li>AttachmentSentence(HasWings==true,Voice==scientific)->The survey further notes that [AttachmentDetails].</li>
-        <li>AttachmentSentence(HasWings==true,Voice==scientific)->A separate annotation records that [AttachmentDetails].</li>
-        <li>AttachmentSentence(HasWings==true,Voice==oral)->The same hunters say [AttachmentDetails].</li>
-        <li>AttachmentSentence(HasWings==true,Voice==oral)->In another remembered detail, [AttachmentDetails].</li>
-        <li>AttachmentSentence(HasWings==true,Voice==field)->Another identifying feature is that [AttachmentDetails].</li>
+		 <li>WingsSentence(HasWings==false)-></li>
+		<li>WingsSentence(HasWings==true)->[WingsDetails].</li>
+        <li>WingsSentence(HasWings==true,Voice==oral)->[StoryTellers] add that [WingsDetails].</li>
+        <li>WingsSentence(HasWings==true,Voice==field)->Scouts also report that [WingsDetails].</li>
+        <li>WingsSentence(HasWings==true,Voice==scientific)->The survey further notes that [WingsDetails].</li>
+        <li>WingsSentence(HasWings==true,Voice==scientific)->A separate annotation records that [WingsDetails].</li>
+        <li>WingsSentence(HasWings==true,Voice==oral)->The same hunters say [WingsDetails].</li>
+        <li>WingsSentence(HasWings==true,Voice==oral)->In another remembered detail, [WingsDetails].</li>
+        <li>WingsSentence(HasWings==true,Voice==field)->Another identifying feature is that [WingsDetails].</li>
 
         <li>MiscSentences(HasMisc==false)-></li>
         <li>MiscSentences(HasMisc==true)->[MiscSentenceOne] [MiscSentenceTwo]</li>
@@ -201,9 +201,9 @@
 		<li>r_observation(AttributeKind==Wings)->it is [AttributeAdjective], with its [AttributeTrait]</li>
         <li>r_observation(AttributeKind==Wings)->the creature is [AttributeAdjective], distinguished by its [AttributeTrait]</li>
         <li>r_observation(AttributeKind==Attachment)->its [AttributeAdjective] form is recognizable by its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Attachment,AttributeDef==VQEMH_Featherwings)->it covers great distances using its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Attachment,AttributeDef==VQEMH_Featherwings)->with its [AttributeTrait], it can leap far beyond an ordinary beast</li>
-        <li>r_observation(AttributeKind==Attachment,AttributeDef==VQEMH_Featherwings)->it can vault over obstacles by using its [AttributeTrait]</li>
+        <li>r_observation(AttributeKind==Wings)->it covers great distances using its [AttributeTrait]</li>
+        <li>r_observation(AttributeKind==Wings)->with its [AttributeTrait], it can leap far beyond an ordinary beast</li>
+        <li>r_observation(AttributeKind==Wings)->it can vault over obstacles by using its [AttributeTrait]</li>
         <li>r_observation(AttributeKind==Misc)->[AttributeTrait]</li>
       </rulesStrings>
     </rulePack>

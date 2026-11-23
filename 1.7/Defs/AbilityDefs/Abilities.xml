@@ -123,7 +123,7 @@
 	<AbilityDef>
 		<defName>VQEMH_WingedLeap</defName>
 		<label>winged leap</label>
-		<description>The beast spreads its feathered wings and makes a very long leap towards its prey.</description>
+		<description>The beast spreads its wings and makes a very long leap towards its prey.</description>
 		<iconPath>UI/Abilities/MonsterAbility_WingedLeap</iconPath>
 		<cooldownTicksRange>2500</cooldownTicksRange>
 		<hostile>false</hostile>

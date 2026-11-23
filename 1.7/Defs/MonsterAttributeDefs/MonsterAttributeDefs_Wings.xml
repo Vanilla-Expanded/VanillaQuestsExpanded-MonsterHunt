@@ -40,5 +40,71 @@
 			</traits>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
-	
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_WingAttributes">
+		<defName>VQEMH_Leatherwings</defName>
+		<label>leatherwings</label>
+		<description>A pair of large leathery wings lets the beast make enormous wing-assisted leaps.</description>
+		<iconPath>UI/Attributes/Wings/Attribute_Wings_Leatherwings</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>1</commonality>
+		<attributeTags>
+			<li>Wings</li>
+			<li>SideAppendage</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>Wings</li>
+			<li>Jump</li>
+			<li>SideAppendage</li>
+		</exclusionTags>
+		<abilityToAdd>VQEMH_WingedLeap</abilityToAdd>
+		<texturePath>Things/BodyParts/Wings/BeastWings_Leathery</texturePath>
+		<outlinePath>Things/BodyParts/Wings/BeastWings_Leathery_Outline</outlinePath>
+		<symbolPacks>
+			<adjectives>
+				<li>leatherwinged</li>
+				<li>membrane-winged</li>
+				<li>winged</li>
+			</adjectives>
+			<traits>
+				<li>large leathery wings</li>
+				<li>stretched wing membranes</li>
+				<li>wing-assisted leaps</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_WingAttributes">
+		<defName>VQEMH_Scalewings</defName>
+		<label>scalewings</label>
+		<description>A pair of large scale-covered wings lets the beast make enormous wing-assisted leaps.</description>
+		<iconPath>UI/Attributes/Wings/Attribute_Wings_Scalewings</iconPath>
+		<powerLevel>3</powerLevel>
+		<commonality>1</commonality>
+		<attributeTags>
+			<li>Wings</li>
+			<li>SideAppendage</li>
+		</attributeTags>
+		<exclusionTags>
+			<li>Wings</li>
+			<li>Jump</li>
+			<li>SideAppendage</li>
+		</exclusionTags>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
+		<abilityToAdd>VQEMH_WingedLeap</abilityToAdd>
+		<texturePath>Things/BodyParts/Wings/BeastWings_Scaly</texturePath>
+		<outlinePath>Things/BodyParts/Wings/BeastWings_Scaly_Outline</outlinePath>
+		<symbolPacks>
+			<adjectives>
+				<li>scalewinged</li>
+				<li>scaled-winged</li>
+				<li>winged</li>
+			</adjectives>
+			<traits>
+				<li>large scaled wings</li>
+				<li>overlapping wing scales</li>
+				<li>wing-assisted leaps</li>
+			</traits>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
 </Defs>
