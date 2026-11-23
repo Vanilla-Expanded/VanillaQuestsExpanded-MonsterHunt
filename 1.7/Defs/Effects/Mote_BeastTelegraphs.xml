@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <!-- The Hellsphere aim shader and distortion texture are Core resources, available without Biotech. -->
+  <ThingDef Name="VQEMH_BeastTelegraphBase" ParentName="MoteBase" Abstract="True">
+    <thingClass>VQEMonsterHunt.Mote_BeastTelegraph</thingClass>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <drawOffscreen>true</drawOffscreen>
+    <mote>
+      <fadeInTime>0.05</fadeInTime>
+      <fadeOutTime>0.1</fadeOutTime>
+      <solidTime>999999</solidTime>
+      <needsMaintenance>true</needsMaintenance>
+      <fadeOutUnmaintained>true</fadeOutUnmaintained>
+    </mote>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>MoteHellfireCannon_Aim</shaderType>
+      <shaderParameters>
+        <_DistortionTex>/Things/Mote/Cloudy_C</_DistortionTex>
+        <_FramesPerSec>1</_FramesPerSec>
+        <_DistortionScrollSpeed>(1.35, 1.35)</_DistortionScrollSpeed>
+        <_DistortionScale>0.082</_DistortionScale>
+      </shaderParameters>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="VQEMH_BeastTelegraphBase">
+    <defName>VQEMH_Mote_AimCone80Degrees</defName>
+    <graphicData><texPath>Effects/BeastAttack_80Degree_Aim</texPath></graphicData>
+    <modExtensions>
+      <li Class="VQEMonsterHunt.BeastTelegraphAnimation">
+        <frames>7</frames>
+        <pivot>(0.5, 0.041667)</pivot>
+        <radius>0.565</radius>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="VQEMH_BeastTelegraphBase">
+    <defName>VQEMH_Mote_AimCone110Degrees</defName>
+    <graphicData><texPath>Effects/BeastAttack_110Degree_Aim</texPath></graphicData>
+    <modExtensions>
+      <li Class="VQEMonsterHunt.BeastTelegraphAnimation">
+        <frames>7</frames>
+        <pivot>(0.5, 0.041667)</pivot>
+        <radius>0.565</radius>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="VQEMH_BeastTelegraphBase">
+    <defName>VQEMH_Mote_AimCone120Degrees</defName>
+    <graphicData><texPath>Effects/BeastAttack_120Degree_Aim</texPath></graphicData>
+    <modExtensions>
+      <li Class="VQEMonsterHunt.BeastTelegraphAnimation">
+        <frames>7</frames>
+        <pivot>(0.5, 0.041667)</pivot>
+        <radius>0.555</radius>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="VQEMH_BeastTelegraphBase">
+    <defName>VQEMH_Mote_AimCircle</defName>
+    <!-- Preserve the supplied filename ("BestAttack"). -->
+    <graphicData><texPath>Effects/BestAttack_Circle_Aim</texPath></graphicData>
+    <modExtensions>
+      <li Class="VQEMonsterHunt.BeastTelegraphAnimation">
+        <frames>7</frames>
+        <radius>0.46875</radius>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="VQEMH_BeastTelegraphBase">
+    <defName>VQEMH_Mote_AttackWarmup</defName>
+    <graphicData><texPath>Effects/BeastAttack_Warmup</texPath></graphicData>
+    <modExtensions>
+      <li Class="VQEMonsterHunt.BeastTelegraphAnimation"><frames>10</frames><aspectRatio>0.26041667</aspectRatio></li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef ParentName="VQEMH_BeastTelegraphBase">
+    <defName>VQEMH_Mote_ChargeAim</defName>
+    <graphicData><texPath>Effects/BeastCharge_Aim</texPath></graphicData>
+    <modExtensions>
+      <li Class="VQEMonsterHunt.BeastTelegraphAnimation"><frames>10</frames><aspectRatio>0.26041667</aspectRatio></li>
+    </modExtensions>
+  </ThingDef>
+</Defs>

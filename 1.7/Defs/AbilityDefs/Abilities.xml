@@ -31,6 +31,10 @@
 				<damageDef>VQEMH_AcidSpit</damageDef>
 				<penetration>0.5</penetration>
 			</li>
+			<li Class="VQEMonsterHunt.CompProperties_BeastTelegraph">
+				<shape>Cone</shape>
+				<aimMote>VQEMH_Mote_AimCone80Degrees</aimMote>
+			</li>
 		</comps>
 	</AbilityDef>
 	<AbilityDef>
@@ -65,6 +69,10 @@
 				<penetration>0.3</penetration>
 				<filthChance>0.5</filthChance>
 			</li>
+			<li Class="VQEMonsterHunt.CompProperties_BeastTelegraph">
+				<shape>Cone</shape>
+				<aimMote>VQEMH_Mote_AimCone80Degrees</aimMote>
+			</li>
 		</comps>
 	</AbilityDef>
 	<AbilityDef>
@@ -89,6 +97,11 @@
 		<comps>
 			<li Class="CompProperties_AbilityLaunchProjectile">
 				<projectileDef>VQEMH_Fireball</projectileDef>
+			</li>
+			<li Class="VQEMonsterHunt.CompProperties_BeastTelegraph">
+				<shape>Blast</shape>
+				<aimMote>VQEMH_Mote_AimCircle</aimMote>
+				<warmupMote>VQEMH_Mote_AttackWarmup</warmupMote>
 			</li>
 		</comps>
 	</AbilityDef>
@@ -119,6 +132,16 @@
 				<canTargetBuildings>false</canTargetBuildings>
 			</targetParams>
 		</verbProperties>
+		<comps>
+			<li Class="VQEMonsterHunt.CompProperties_BeastTelegraph">
+				<shape>Landing</shape>
+				<radius>1.125</radius>
+				<warmupLineLengthFactor>0.5</warmupLineLengthFactor>
+				<warmupLineMaxLength>6</warmupLineMaxLength>
+				<aimMote>VQEMH_Mote_AimCircle</aimMote>
+				<warmupMote>VQEMH_Mote_AttackWarmup</warmupMote>
+			</li>
+		</comps>
 	</AbilityDef>
 	<AbilityDef>
 		<defName>VQEMH_WingedLeap</defName>
@@ -147,6 +170,16 @@
 				<canTargetBuildings>false</canTargetBuildings>
 			</targetParams>
 		</verbProperties>
+		<comps>
+			<li Class="VQEMonsterHunt.CompProperties_BeastTelegraph">
+				<shape>Landing</shape>
+				<radius>1.125</radius>
+				<warmupLineLengthFactor>0.5</warmupLineLengthFactor>
+				<warmupLineMaxLength>6</warmupLineMaxLength>
+				<aimMote>VQEMH_Mote_AimCircle</aimMote>
+				<warmupMote>VQEMH_Mote_AttackWarmup</warmupMote>
+			</li>
+		</comps>
 	</AbilityDef>
 	<AbilityDef>
 		<defName>VQEMH_Charge</defName>
@@ -174,6 +207,12 @@
 			<minRange>1.9</minRange>
 		</verbProperties>
 		<jobDef>CastJump</jobDef>
+		<comps>
+			<li Class="VQEMonsterHunt.CompProperties_BeastTelegraph">
+				<shape>Charge</shape>
+				<aimMote>VQEMH_Mote_ChargeAim</aimMote>
+			</li>
+		</comps>
 	</AbilityDef>
 	<AbilityDef>
 		<defName>VQEMH_TailWhipStrike</defName>
@@ -204,6 +243,10 @@
 				<damageDef>Blunt</damageDef>
 				<penetration>0.4</penetration>
 				<damAmount>1</damAmount><!--Just a fallback in case the tail verb is missing-->
+			</li>
+			<li Class="VQEMonsterHunt.CompProperties_BeastTelegraph">
+				<shape>Cone</shape>
+				<aimMote>VQEMH_Mote_AimCone120Degrees</aimMote>
 			</li>
 		</comps>
 	</AbilityDef>
@@ -237,6 +280,10 @@
 				<penetration>0.55</penetration>
 				<damAmount>1</damAmount><!--Just a fallback in case the tail verb is missing-->
 			</li>
+			<li Class="VQEMonsterHunt.CompProperties_BeastTelegraph">
+				<shape>Cone</shape>
+				<aimMote>VQEMH_Mote_AimCone110Degrees</aimMote>
+			</li>
 		</comps>
 	</AbilityDef>
 	<AbilityDef>
@@ -268,6 +315,10 @@
 				<damageDef>Stab</damageDef>
 				<penetration>0.85</penetration>
 				<damAmount>1</damAmount><!--Just a fallback in case the tail verb is missing-->
+			</li>
+			<li Class="VQEMonsterHunt.CompProperties_BeastTelegraph">
+				<shape>Cone</shape>
+				<aimMote>VQEMH_Mote_AimCone80Degrees</aimMote>
 			</li>
 		</comps>
 	</AbilityDef>
