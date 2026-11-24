@@ -4,9 +4,9 @@ using Verse;
 
 namespace VEF.Monsters
 {
-    public class Mote_BeastTelegraph : Mote
+    public class Mote_MonsterTelegraph : Mote
     {
-        public CompAbilityEffect_BeastTelegraph owner;
+        public CompAbilityEffect_MonsterTelegraph owner;
         public bool isWarmupLine;
 
         private Mesh mesh;
@@ -34,7 +34,7 @@ namespace VEF.Monsters
             var delta = (target - caster).ToVector3();
             float distance = delta.magnitude;
             var forward = distance > 0f ? delta / distance : Vector3.forward;
-            bool circle = !isWarmupLine && (owner.Props.shape == BeastTelegraphShape.Blast || owner.Props.shape == BeastTelegraphShape.Landing);
+            bool circle = !isWarmupLine && (owner.Props.shape == MonsterTelegraphShape.Blast || owner.Props.shape == MonsterTelegraphShape.Landing);
             Position = circle ? target : caster;
             exactPosition = Position.ToVector3Shifted();
             exactPosition.y = def.altitudeLayer.AltitudeFor();
@@ -54,17 +54,13 @@ namespace VEF.Monsters
                 pivot = new Vector2(0.5f, 0.5f);
                 forward = Vector3.forward;
             }
-            else if (owner.Props.shape == BeastTelegraphShape.Cone)
+            else if (owner.Props.shape == MonsterTelegraphShape.Cone)
             {
-                // Draw the supplied sector as a complete square sprite, with its tip at the caster.
-                // Do not warp its angle or cut it into damage cells.
                 width = length = owner.ConeRange * owner.Props.coneVisualScale / Animation.radius;
                 pivot = Animation.pivot;
             }
             else
             {
-                // One strip from caster to target, preserving the 200 x 768 frame proportions.
-                // The old damage envelope added seven tiles of length and forced a seven-tile width.
                 length = distance;
                 width = length * Animation.aspectRatio;
                 pivot = new Vector2(0.5f, 0f);
@@ -77,7 +73,7 @@ namespace VEF.Monsters
 
             if (mesh == null)
             {
-                mesh = new Mesh { name = "Beast ability telegraph" };
+                mesh = new Mesh { name = "Monster ability telegraph" };
                 mesh.MarkDynamic();
             }
             mesh.Clear();
@@ -93,12 +89,9 @@ namespace VEF.Monsters
                 return;
             propertyBlock ??= new MaterialPropertyBlock();
             var material = Graphic.MatSingle;
-            // The Core aim shader doubles RGBA. Cancel that boost so the artwork's red channel
-            // does not clip first and shift the warning toward orange; also preserve linear fades.
             propertyBlock.SetColor(ShaderPropertyIDs.Color, instanceColor * new Color(0.5f, 0.5f, 0.5f, Alpha * 0.5f));
             propertyBlock.SetFloat("_NumFrames", MonsterTelegraphUtility.ShaderFrameCount(material.mainTexture.width, Animation.frames));
             propertyBlock.SetFloat("_FramesPerSec", 1f);
-            // Drive the shader's frame crossfade from the stance, including stuns and save/load.
             propertyBlock.SetFloat("_AgeSecs", owner.Progress * (Animation.frames - 1));
             UnityEngine.Graphics.DrawMesh(mesh, exactPosition, Quaternion.identity, material, 0, null, 0, propertyBlock);
         }

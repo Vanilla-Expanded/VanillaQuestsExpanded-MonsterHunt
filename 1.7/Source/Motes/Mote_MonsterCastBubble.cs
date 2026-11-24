@@ -3,9 +3,9 @@ using UnityEngine;
 
 namespace VEF.Monsters
 {
-    public class Mote_BeastCastBubble : MoteBubble
+    public class Mote_MonsterCastBubble : MoteBubble
     {
-        public CompAbilityEffect_BeastTelegraph owner;
+        public CompAbilityEffect_MonsterTelegraph owner;
 
         protected override void DrawAt(Vector3 drawLoc, bool flip = false)
         {

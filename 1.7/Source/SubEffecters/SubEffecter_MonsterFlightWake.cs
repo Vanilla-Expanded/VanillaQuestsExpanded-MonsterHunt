@@ -4,13 +4,13 @@ using Verse;
 
 namespace VEF.Monsters
 {
-    public class SubEffecter_BeastFlightWake : SubEffecter
+    public class SubEffecter_MonsterFlightWake : SubEffecter
     {
         private bool initialized;
         private Vector3 lastPosition;
         private int nextEmissionTick;
 
-        public SubEffecter_BeastFlightWake(SubEffecterDef def, Effecter parent) : base(def, parent) { }
+        public SubEffecter_MonsterFlightWake(SubEffecterDef def, Effecter parent) : base(def, parent) { }
 
         public override void SubTrigger(TargetInfo A, TargetInfo B, int overrideSpawnTick = -1, bool force = false)
         {
@@ -26,8 +26,6 @@ namespace VEF.Monsters
         {
             if (!(source.Thing is PawnFlyer flyer) || !flyer.Spawned || flyer.FlyingPawn == null)
                 return;
-            // DrawPos includes the projected flight height, so the wake follows the airborne
-            // creature instead of being left underneath it on the ground.
             var position = flyer.DrawPos.Yto0();
             var movement = position - lastPosition;
             lastPosition = position;

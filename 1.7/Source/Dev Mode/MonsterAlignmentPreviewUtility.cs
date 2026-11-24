@@ -57,7 +57,6 @@ namespace VEF.Monsters
                 }
             }
 
-            // Generate everything before clearing the map, so a generation failure leaves the area intact.
             List<(Pawn pawn, IntVec3 cell, Rot4 facing)> previews = new List<(Pawn, IntVec3, Rot4)>();
             try
             {
@@ -92,10 +91,8 @@ namespace VEF.Monsters
                         comp.attributesGenerated = true;
                         comp.hasGeneratedName = true;
                         pawn.Name = new NameSingle(body.LabelCap + " - " + facing.ToStringHuman());
-                        // This is deliberately a forced visual combination, including on limbless/non-feathered bodies.
                         foreach (MonsterAttributeDef attribute in new[] { body, head, leather, tail, wings })
                             MonsterAttributeUtility.AddAttribute(comp, attribute);
-                        // White is the normal "choose a random leather color" sentinel; use a fixed neutral gray instead.
                         comp.cachedLeatherColor = new Color(0.8f, 0.8f, 0.8f);
                         PawnDataCache.GetPawnDataCache(pawn, true);
                     }
@@ -165,7 +162,6 @@ namespace VEF.Monsters
 
         private static void ClearArea(Map map, CellRect bounds, List<Thing> things)
         {
-            // Remove roofs first so destroying supports does not collapse roofs onto the display.
             foreach (IntVec3 cell in bounds.Cells) map.roofGrid.SetRoof(cell, null);
             foreach (Thing thing in things)
                 if (!thing.Destroyed) thing.Destroy(DestroyMode.Vanish);

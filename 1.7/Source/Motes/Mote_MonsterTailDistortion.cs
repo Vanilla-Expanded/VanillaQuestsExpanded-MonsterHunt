@@ -5,7 +5,7 @@ using Verse;
 
 namespace VEF.Monsters
 {
-    public class Mote_BeastTailDistortion : Mote
+    public class Mote_MonsterTailDistortion : Mote
     {
         private const int Segments = 24;
         public float maxRadius = 4f;
@@ -29,7 +29,7 @@ namespace VEF.Monsters
 
         public static float WaveRadius(float age, float lifespan, float radius)
         {
-            // The Core ring texture is inset from its square frame.
+
             return Mathf.Lerp(0.2f, radius / 0.85f, Mathf.Clamp01(age / Mathf.Max(0.001f, lifespan)));
         }
 
@@ -65,8 +65,6 @@ namespace VEF.Monsters
             foreach (var direction in directions)
             {
                 vertices.Add(direction);
-                // Keep radial shader UVs aligned with the map, so distortion pushes outward
-                // from the attacker at every facing rather than rotating a screen-axis offset.
                 uvs.Add(new Vector2(0.5f + direction.x * 0.5f, 0.5f + direction.z * 0.5f));
             }
             for (int i = 0; i < Segments; i++)
@@ -75,7 +73,7 @@ namespace VEF.Monsters
                 triangles[i * 3 + 1] = i + 1;
                 triangles[i * 3 + 2] = i + 2;
             }
-            mesh = new Mesh { name = "Beast outward distortion" };
+            mesh = new Mesh { name = "Monster outward distortion" };
             mesh.MarkDynamic();
             mesh.SetVertices(vertices);
             mesh.SetUVs(0, uvs);

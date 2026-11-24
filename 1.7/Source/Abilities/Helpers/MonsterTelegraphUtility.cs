@@ -3,7 +3,7 @@ using Verse;
 
 namespace VEF.Monsters
 {
-    public enum BeastTelegraphShape { Cone, Blast, Landing, Charge }
+    public enum MonsterTelegraphShape { Cone, Blast, Landing, Charge }
 
     public static class MonsterTelegraphUtility
     {
@@ -18,7 +18,6 @@ namespace VEF.Monsters
             return maxLength > 0f ? Mathf.Min(length, maxLength) : length;
         }
 
-        // The circle sheet has one extra pixel after its seven square frames.
         public static float ShaderFrameCount(int textureWidth, int frames)
         {
             return (float)textureWidth / Mathf.Max(1, textureWidth / frames);

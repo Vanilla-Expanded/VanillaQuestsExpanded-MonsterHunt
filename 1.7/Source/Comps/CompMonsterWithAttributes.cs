@@ -85,6 +85,7 @@ namespace VEF.Monsters
             }
 
             MonsterNameUtility.EnsureName(this);
+            //Yeet the description 
             _ = Description;
         }
 
@@ -103,7 +104,6 @@ namespace VEF.Monsters
             Scribe_Collections.Look(ref unlockedWorkTypeCounts, "unlockedWorkTypeCounts", LookMode.Def, LookMode.Value, ref dictionaryWorkTypeList, ref dictionaryAmountList);
             Scribe_Collections.Look(ref unlockedWorkGiverCounts, "unlockedWorkGiverCounts", LookMode.Def, LookMode.Value, ref dictionaryWorkGiverList, ref dictionaryWorkGiverAmountList);
 
-            // Preserve names assigned before procedural naming was introduced, including player names.
             if (Scribe.mode == LoadSaveMode.PostLoadInit && parent is Pawn pawn && pawn.Name?.IsValid == true)
             {
                 hasGeneratedName = true;
@@ -139,6 +139,7 @@ namespace VEF.Monsters
             }
         }
 
+        // All these helper methods cache workgivers and types to try and reduce the impact
 
         public bool HasUnlockedWorkType(WorkTypeDef workType)
         {

@@ -3,7 +3,7 @@ using Verse;
 
 namespace VEF.Monsters
 {
-    public class Mote_BeastTailSwish : Mote
+    public class Mote_MonsterTailSwish : Mote
     {
         public const int FrameCount = 8;
         public const float FramesPerSecond = 20f;
@@ -15,7 +15,6 @@ namespace VEF.Monsters
         public static Vector4 FrameTransform(int frame)
         {
             frame = Mathf.Clamp(frame, 0, FrameCount - 1);
-            // PNG rows are read top-to-bottom, while texture UVs start at the bottom left.
             return new Vector4(0.25f, 0.5f, (frame % 4) * 0.25f, (1 - frame / 4) * 0.5f);
         }
 
@@ -37,13 +36,10 @@ namespace VEF.Monsters
             int frame = Mathf.Clamp(Mathf.FloorToInt(AgeSecs * FramesPerSecond), 0, FrameCount - 1);
             if (frame != lastFrame)
             {
-                // The distorted glow shader reads raw UVs, ignoring _MainTex_ST. Select the
-                // atlas frame in the mesh so it never renders the whole 4x2 sheet at once.
                 SetFrameUVs(frame, frameUVs);
                 mesh.uv = frameUVs;
                 lastFrame = frame;
             }
-            // Use simulation age so the rippling pauses and changes speed with the game.
             propertyBlock.SetFloat("_GameSeconds", AgeSecs);
             propertyBlock.SetFloat("_RandomPerObject", offsetRandom * 0.01f);
             var color = instanceColor;

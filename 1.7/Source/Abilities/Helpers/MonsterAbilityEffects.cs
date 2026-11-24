@@ -12,10 +12,9 @@ namespace VEF.Monsters
     {
         private static readonly Color DirtColor = new Color(0.48f, 0.43f, 0.36f, 0.9f);
         private static readonly Color TailDirtColor = new Color(0.68f, 0.6f, 0.49f, 1f);
-        private static readonly Func<CompAbilityConicalSpew, LocalTargetInfo, List<IntVec3>> ConeCells =
-        AccessTools.MethodDelegate<Func<CompAbilityConicalSpew, LocalTargetInfo, List<IntVec3>>>(AccessTools.Method(typeof(CompAbilityConicalSpew), "AffectedCells"));
+        
 
-        public static void TailImpact(CompAbilityEffect_BeastTelegraph comp, LocalTargetInfo target)
+        public static void TailImpact(CompAbilityEffect_MonsterTelegraph comp, LocalTargetInfo target)
         {
             var pawn = comp.parent.pawn;
             if (!pawn.Spawned || !target.IsValid)
@@ -27,17 +26,16 @@ namespace VEF.Monsters
             float angle = direction.AngleFlat();
             float range = comp.ConeRange;
 
-            var swish = (Mote_BeastTailSwish)ThingMaker.MakeThing(InternalDefOf.VQEMH_Mote_TailSwish);
+            var swish = (Mote_MonsterTailSwish)ThingMaker.MakeThing(InternalDefOf.VQEMH_Mote_TailSwish);
             swish.exactPosition = origin;
             swish.exactRotation = angle;
-            // The crescent is drawn around the upper half of each frame, about 0.43 from its pivot.
             swish.Scale = range * comp.Props.coneVisualScale / 0.43f;
             GenSpawn.Spawn(swish, pawn.Position, pawn.Map);
 
             var cone = comp.parent.CompOfType<CompAbilityConicalSpew>();
             var coneProps = (CompProperties_AbilityConicalSpew)cone.props;
             float spread = Mathf.Atan2(coneProps.lineWidthEnd * 0.5f, range) * Mathf.Rad2Deg;
-            var distortion = (Mote_BeastTailDistortion)ThingMaker.MakeThing(InternalDefOf.VQEMH_Mote_TailDistortion);
+            var distortion = (Mote_MonsterTailDistortion)ThingMaker.MakeThing(InternalDefOf.VQEMH_Mote_TailDistortion);
             distortion.exactPosition = origin;
             distortion.exactRotation = angle;
             distortion.maxRadius = range * comp.Props.coneVisualScale;
@@ -46,7 +44,6 @@ namespace VEF.Monsters
             const int dirtCount = 28;
             for (int i = 0; i < dirtCount; i++)
             {
-                // Cover the whole fan evenly so random clustering cannot hide most of the burst.
                 float dirtAngle = angle + Mathf.Lerp(-spread, spread, (i + Rand.Value) / dirtCount);
                 var dir = Quaternion.AngleAxis(dirtAngle, Vector3.up) * Vector3.forward;
                 var pos = origin + dir * Rand.Range(0.8f, Mathf.Max(0.8f, range * 0.35f));
@@ -55,8 +52,7 @@ namespace VEF.Monsters
 
             if (!comp.Props.groundCracks)
                 return;
-            // Only the temporary crack decals use damage cells; the animated swish stays unmasked.
-            var cells = new List<IntVec3>(ConeCells(cone, target));
+            var cells = new List<IntVec3>(ReflectionCache.ConeCells(cone, target));
             int count = Mathf.Min(9, cells.Count);
             for (int i = 0; i < count; i++)
             {

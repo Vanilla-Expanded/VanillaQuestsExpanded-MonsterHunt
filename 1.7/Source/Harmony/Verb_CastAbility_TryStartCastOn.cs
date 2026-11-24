@@ -7,8 +7,7 @@ using Verse;
 
 namespace VEF.Monsters
 {
-    public  class Verb_CastAbility_TryStartCastOn
-    {
+   
 
         [HarmonyPatch(typeof(Verb_CastAbility), nameof(Verb_CastAbility.TryStartCastOn),
         new[] { typeof(LocalTargetInfo), typeof(LocalTargetInfo), typeof(bool), typeof(bool), typeof(bool), typeof(bool) })]
@@ -16,10 +15,9 @@ namespace VEF.Monsters
         {
             public static void Postfix(Verb_CastAbility __instance, bool __result)
             {
-                if (__result && __instance.ability?.CompOfType<CompAbilityEffect_BeastTelegraph>() is { } telegraph
-                    && telegraph.Props.lockTargetTile)
-                    BeastAbilityTargeting.LockWarmupTarget(__instance);
+                if (__result && __instance.ability?.CompOfType<CompAbilityEffect_MonsterTelegraph>() is { } telegraph && telegraph.Props.lockTargetTile)
+                    MonsterAbilityTargeting.LockWarmupTarget(__instance);
             }
         }
-    }
+    
 }

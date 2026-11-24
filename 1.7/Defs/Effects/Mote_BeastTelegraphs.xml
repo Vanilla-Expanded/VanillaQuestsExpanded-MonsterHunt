@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-  <!-- The Hellsphere aim shader and distortion texture are Core resources, available without Biotech. -->
   <ThingDef Name="VQEMH_MonsterTelegraphBase" ParentName="MoteBase" Abstract="True">
-    <thingClass>VEF.Monsters.Mote_BeastTelegraph</thingClass>
+    <thingClass>VEF.Monsters.Mote_MonsterTelegraph</thingClass>
     <altitudeLayer>MoteOverhead</altitudeLayer>
     <drawOffscreen>true</drawOffscreen>
     <mote>
