@@ -93,7 +93,9 @@ namespace VQEMonsterHunt
                 return;
             propertyBlock ??= new MaterialPropertyBlock();
             var material = Graphic.MatSingle;
-            propertyBlock.SetColor(ShaderPropertyIDs.Color, instanceColor * new Color(1f, 1f, 1f, Alpha));
+            // The Core aim shader doubles RGBA. Cancel that boost so the artwork's red channel
+            // does not clip first and shift the warning toward orange; also preserve linear fades.
+            propertyBlock.SetColor(ShaderPropertyIDs.Color, instanceColor * new Color(0.5f, 0.5f, 0.5f, Alpha * 0.5f));
             propertyBlock.SetFloat("_NumFrames", BeastTelegraphUtility.ShaderFrameCount(material.mainTexture.width, Animation.frames));
             propertyBlock.SetFloat("_FramesPerSec", 1f);
             // Drive the shader's frame crossfade from the stance, including stuns and save/load.

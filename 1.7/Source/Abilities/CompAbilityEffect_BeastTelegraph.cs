@@ -16,6 +16,8 @@ namespace VQEMonsterHunt
         public float warmupLineLengthFactor = 1f;
         public float warmupLineMaxLength = -1f;
         public bool lockTargetTile = true;
+        public bool tailSwish;
+        public bool groundCracks;
 
         public CompProperties_BeastTelegraph()
         {
@@ -30,6 +32,7 @@ namespace VQEMonsterHunt
         private int warmupDurationTicks;
         private Mote_BeastTelegraph aimMote;
         private Mote_BeastTelegraph warmupMote;
+        private Mote_BeastCastBubble castBubble;
 
         public new CompProperties_BeastTelegraph Props => (CompProperties_BeastTelegraph)props;
         public float Progress => BeastTelegraphUtility.Progress(trackedStance?.ticksLeft ?? 0, warmupDurationTicks);
@@ -69,6 +72,22 @@ namespace VQEMonsterHunt
 
             MaintainMote(ref aimMote, Props.aimMote, false);
             MaintainMote(ref warmupMote, Props.warmupMote, true);
+            MaintainCastBubble();
+        }
+
+        private void MaintainCastBubble()
+        {
+            if (castBubble == null || castBubble.Destroyed)
+            {
+                castBubble = (Mote_BeastCastBubble)ThingMaker.MakeThing(BeastEffectDefOf.VQEMH_Mote_CastBubble);
+                castBubble.owner = this;
+                castBubble.SetupMoteBubble(parent.def.uiIcon, null);
+                // Interaction bubbles already point down-left. Lift larger beasts' bubbles a little
+                // further so the icon stays clear of the body.
+                castBubble.Attach(parent.pawn, new Vector3(0f, 0f, Mathf.Clamp(Mathf.Sqrt(parent.pawn.BodySize) * 0.2f, 0.15f, 0.65f)));
+                GenSpawn.Spawn(castBubble, parent.pawn.Position, parent.pawn.Map);
+            }
+            castBubble.Maintain();
         }
 
         private void MaintainMote(ref Mote_BeastTelegraph mote, ThingDef def, bool line)
@@ -113,6 +132,8 @@ namespace VQEMonsterHunt
 
         public override void Apply(LocalTargetInfo target, LocalTargetInfo dest)
         {
+            if (Props.tailSwish)
+                BeastAbilityEffects.TailImpact(this, target);
             Cleanup();
             base.Apply(target, dest);
         }
@@ -129,8 +150,10 @@ namespace VQEMonsterHunt
         {
             if (aimMote != null && !aimMote.Destroyed) aimMote.Destroy();
             if (warmupMote != null && !warmupMote.Destroyed) warmupMote.Destroy();
+            if (castBubble != null && !castBubble.Destroyed) castBubble.Destroy();
             aimMote = null;
             warmupMote = null;
+            castBubble = null;
         }
 
         public override void PostExposeData()

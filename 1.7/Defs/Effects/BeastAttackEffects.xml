@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <ThingDef ParentName="InteractionMoteBase">
+    <defName>VQEMH_Mote_CastBubble</defName>
+    <thingClass>VQEMonsterHunt.Mote_BeastCastBubble</thingClass>
+    <mote>
+      <solidTime>999999</solidTime>
+      <fadeOutTime>0.1</fadeOutTime>
+      <needsMaintenance>true</needsMaintenance>
+      <fadeOutUnmaintained>true</fadeOutUnmaintained>
+      <attachedDrawOffset>(0.8, 0, 0.9)</attachedDrawOffset>
+    </mote>
+    <graphicData>
+      <texPath>UI/MonsterAbility_Cast</texPath>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>1.35</drawSize>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="MoteBase">
+    <defName>VQEMH_Mote_TailDistortion</defName>
+    <thingClass>VQEMonsterHunt.Mote_BeastTailDistortion</thingClass>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <drawOffscreen>true</drawOffscreen>
+    <mote>
+      <fadeInTime>0.02</fadeInTime>
+      <solidTime>0.02</solidTime>
+      <fadeOutTime>0.32</fadeOutTime>
+    </mote>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Mote/Black</texPath>
+      <shaderType>MoteLargeDistortionWave</shaderType>
+      <shaderParameters>
+        <_DistortionTex>/Things/Mote/PsychicDistortionRing</_DistortionTex>
+        <_NoiseTex>/Things/Mote/PsycastNoise</_NoiseTex>
+        <_distortionIntensity>0.02</_distortionIntensity>
+        <_brightnessMultiplier>1</_brightnessMultiplier>
+        <_noiseIntensity>0</_noiseIntensity>
+      </shaderParameters>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="MoteBase">
+    <defName>VQEMH_Mote_TailSwish</defName>
+    <thingClass>VQEMonsterHunt.Mote_BeastTailSwish</thingClass>
+    <altitudeLayer>MoteOverheadLow</altitudeLayer>
+    <drawOffscreen>true</drawOffscreen>
+    <mote>
+      <!-- Eight frames, twenty frames per second, played once after the attack fires. -->
+      <solidTime>0.4</solidTime>
+    </mote>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>MoteGlowDistorted</shaderType>
+      <texPath>Effects/BeastTailSwish_Attack</texPath>
+      <shaderParameters>
+        <_DistortionTex>/Other/Ripples</_DistortionTex>
+        <_distortionIntensity>0.012</_distortionIntensity>
+        <_distortionScale>3</_distortionScale>
+        <_distortionScrollSpeed>(0.4, -0.5, 0)</_distortionScrollSpeed>
+      </shaderParameters>
+    </graphicData>
+  </ThingDef>
+
+  <FleckDef ParentName="FleckBase_RandomGraphic_Thrown" Name="VQEMH_DirtShotBase">
+    <defName>VQEMH_DirtShot</defName>
+    <altitudeLayer>MoteLow</altitudeLayer>
+    <fadeInTime>0.02</fadeInTime>
+    <solidTime>0.13</solidTime>
+    <fadeOutTime>0.35</fadeOutTime>
+    <speedPerTime>-6</speedPerTime>
+    <collide>true</collide>
+    <rotateTowardsMoveDirection>true</rotateTowardsMoveDirection>
+    <randomGraphics>
+      <li>
+        <texPath>Effects/DirtShot/DirtShotA</texPath>
+        <graphicClass>Graphic_Fleck</graphicClass>
+        <shaderType>Mote</shaderType>
+        <renderInstanced>false</renderInstanced>
+        <drawSize>(0.75, 1.25)</drawSize>
+      </li>
+      <li>
+        <texPath>Effects/DirtShot/DirtShotB</texPath>
+        <graphicClass>Graphic_Fleck</graphicClass>
+        <shaderType>Mote</shaderType>
+        <renderInstanced>false</renderInstanced>
+        <drawSize>(0.75, 1.25)</drawSize>
+      </li>
+      <li>
+        <texPath>Effects/DirtShot/DirtShotC</texPath>
+        <graphicClass>Graphic_Fleck</graphicClass>
+        <shaderType>Mote</shaderType>
+        <renderInstanced>false</renderInstanced>
+        <drawSize>(0.75, 1.25)</drawSize>
+      </li>
+    </randomGraphics>
+  </FleckDef>
+
+  <FleckDef ParentName="VQEMH_DirtShotBase">
+    <defName>VQEMH_TailDirtShot</defName>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <solidTime>0.32</solidTime>
+    <fadeOutTime>0.55</fadeOutTime>
+  </FleckDef>
+
+  <FleckDef ParentName="FleckBase">
+    <defName>VQEMH_MonsterFootprint</defName>
+    <altitudeLayer>Filth</altitudeLayer>
+    <fadeInTime>0.03</fadeInTime>
+    <solidTime>1.3</solidTime>
+    <fadeOutTime>2.2</fadeOutTime>
+    <graphicData>
+      <texPath>Effects/Monster_Footprint</texPath>
+      <renderInstanced>false</renderInstanced>
+    </graphicData>
+  </FleckDef>
+
+  <FleckDef ParentName="FleckBase_RandomGraphic">
+    <defName>VQEMH_TrampleRocks</defName>
+    <altitudeLayer>Filth</altitudeLayer>
+    <fadeInTime>0.02</fadeInTime>
+    <solidTime>0.8</solidTime>
+    <fadeOutTime>1.2</fadeOutTime>
+    <randomGraphics>
+      <li>
+        <texPath>Effects/TrampleRocks/Monster_TrampleRocksA</texPath>
+        <graphicClass>Graphic_Fleck</graphicClass>
+        <shaderType>Mote</shaderType>
+        <renderInstanced>false</renderInstanced>
+      </li>
+      <li>
+        <texPath>Effects/TrampleRocks/Monster_TrampleRocksB</texPath>
+        <graphicClass>Graphic_Fleck</graphicClass>
+        <shaderType>Mote</shaderType>
+        <renderInstanced>false</renderInstanced>
+      </li>
+      <li>
+        <texPath>Effects/TrampleRocks/Monster_TrampleRocksC</texPath>
+        <graphicClass>Graphic_Fleck</graphicClass>
+        <shaderType>Mote</shaderType>
+        <renderInstanced>false</renderInstanced>
+      </li>
+    </randomGraphics>
+  </FleckDef>
+
+  <!-- The four ground-crack textures are Core art, so this does not require a DLC. -->
+  <FleckDef ParentName="FleckBase_RandomGraphic" Name="VQEMH_GroundCrackBase">
+    <defName>VQEMH_GroundCrack</defName>
+    <altitudeLayer>Filth</altitudeLayer>
+    <fadeInTime>0.05</fadeInTime>
+    <solidTime>0.75</solidTime>
+    <fadeOutTime>2.2</fadeOutTime>
+    <randomGraphics>
+      <li>
+        <texPath>Things/Mote/GroundCracks/GroundCrackA</texPath>
+        <graphicClass>Graphic_Fleck</graphicClass>
+        <shaderType>Mote</shaderType>
+        <renderInstanced>false</renderInstanced>
+      </li>
+      <li>
+        <texPath>Things/Mote/GroundCracks/GroundCrackB</texPath>
+        <graphicClass>Graphic_Fleck</graphicClass>
+        <shaderType>Mote</shaderType>
+        <renderInstanced>false</renderInstanced>
+      </li>
+      <li>
+        <texPath>Things/Mote/GroundCracks/GroundCrackC</texPath>
+        <graphicClass>Graphic_Fleck</graphicClass>
+        <shaderType>Mote</shaderType>
+        <renderInstanced>false</renderInstanced>
+      </li>
+      <li>
+        <texPath>Things/Mote/GroundCracks/GroundCrackD</texPath>
+        <graphicClass>Graphic_Fleck</graphicClass>
+        <shaderType>Mote</shaderType>
+        <renderInstanced>false</renderInstanced>
+      </li>
+    </randomGraphics>
+  </FleckDef>
+
+  <FleckDef ParentName="VQEMH_GroundCrackBase">
+    <defName>VQEMH_LandingCrack</defName>
+    <fadeInTime>0.03</fadeInTime>
+    <solidTime>0.15</solidTime>
+    <fadeOutTime>1.3</fadeOutTime>
+  </FleckDef>
+
+  <FleckDef ParentName="FleckBase">
+    <defName>VQEMH_LandingShockwave</defName>
+    <altitudeLayer>MoteOverheadLow</altitudeLayer>
+    <fadeInTime>0.02</fadeInTime>
+    <solidTime>0.08</solidTime>
+    <fadeOutTime>0.5</fadeOutTime>
+    <growthRate>7</growthRate>
+    <graphicData>
+      <graphicClass>Graphic_FleckPulse</graphicClass>
+      <texPath>Things/Mote/Black</texPath>
+      <shaderType>MoteLargeDistortionWave</shaderType>
+      <renderInstanced>false</renderInstanced>
+      <drawSize>1.8</drawSize>
+      <shaderParameters>
+        <_DistortionTex>/Things/Mote/PsychicDistortionRing</_DistortionTex>
+        <_NoiseTex>/Things/Mote/PsycastNoise</_NoiseTex>
+        <_distortionIntensity>0.075</_distortionIntensity>
+        <_brightnessMultiplier>1</_brightnessMultiplier>
+        <_noiseIntensity>0</_noiseIntensity>
+      </shaderParameters>
+    </graphicData>
+  </FleckDef>
+
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>VQEMH_FlightWake</defName>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0.02</fadeInTime>
+    <solidTime>0.06</solidTime>
+    <fadeOutTime>0.32</fadeOutTime>
+    <growthRate>2</growthRate>
+    <graphicData>
+      <graphicClass>Graphic_FleckPulse</graphicClass>
+      <texPath>Things/Mote/Black</texPath>
+      <shaderType>MoteLargeDistortionWave</shaderType>
+      <renderInstanced>false</renderInstanced>
+      <drawSize>(1.4, 2.3)</drawSize>
+      <shaderParameters>
+        <_DistortionTex>/Things/Mote/PsychicDistortionRing</_DistortionTex>
+        <_NoiseTex>/Things/Mote/PsycastNoise</_NoiseTex>
+        <_distortionIntensity>0.06</_distortionIntensity>
+        <_brightnessMultiplier>1</_brightnessMultiplier>
+        <_noiseIntensity>0.2</_noiseIntensity>
+        <_ageToNoiseRatio>30</_ageToNoiseRatio>
+      </shaderParameters>
+    </graphicData>
+  </FleckDef>
+
+  <EffecterDef>
+    <defName>VQEMH_FlightWake</defName>
+    <children>
+      <li>
+        <subEffecterClass>VQEMonsterHunt.SubEffecter_BeastFlightWake</subEffecterClass>
+      </li>
+    </children>
+  </EffecterDef>
+
+  <EffecterDef>
+    <defName>VQEMH_ChargeTrail</defName>
+    <children>
+      <li>
+        <subEffecterClass>VQEMonsterHunt.SubEffecter_BeastChargeTrail</subEffecterClass>
+      </li>
+    </children>
+  </EffecterDef>
+</Defs>

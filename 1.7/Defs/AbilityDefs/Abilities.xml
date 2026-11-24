@@ -116,6 +116,7 @@
 		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
 		<verbProperties>
 			<verbClass>Verb_CastAbilityJump</verbClass>
+			<flightEffecterDef>VQEMH_FlightWake</flightEffecterDef>
 			<label>jump</label>
 			<violent>false</violent>
 			<forceNormalTimeSpeed>false</forceNormalTimeSpeed>
@@ -154,6 +155,7 @@
 		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
 		<verbProperties>
 			<verbClass>Verb_CastAbilityJump</verbClass>
+			<flightEffecterDef>VQEMH_FlightWake</flightEffecterDef>
 			<label>jump</label>
 			<violent>false</violent>
 			<forceNormalTimeSpeed>false</forceNormalTimeSpeed>
@@ -193,6 +195,7 @@
 		<verbProperties>
 			<verbClass>VEF.AnimalBehaviours.Verb_CastAbilityCharge</verbClass>
 			<meleeDamageBaseAmount>10</meleeDamageBaseAmount>
+			<flightEffecterDef>VQEMH_ChargeTrail</flightEffecterDef>
 			<violent>true</violent>
 			<forceNormalTimeSpeed>false</forceNormalTimeSpeed>
 			<requireLineOfSight>false</requireLineOfSight>
@@ -245,6 +248,7 @@
 				<damAmount>1</damAmount><!--Just a fallback in case the tail verb is missing-->
 			</li>
 			<li Class="VQEMonsterHunt.CompProperties_BeastTelegraph">
+				<tailSwish>true</tailSwish>
 				<shape>Cone</shape>
 				<aimMote>VQEMH_Mote_AimCone120Degrees</aimMote>
 			</li>
@@ -281,6 +285,8 @@
 				<damAmount>1</damAmount><!--Just a fallback in case the tail verb is missing-->
 			</li>
 			<li Class="VQEMonsterHunt.CompProperties_BeastTelegraph">
+				<tailSwish>true</tailSwish>
+				<groundCracks>true</groundCracks>
 				<shape>Cone</shape>
 				<aimMote>VQEMH_Mote_AimCone110Degrees</aimMote>
 			</li>
@@ -317,6 +323,7 @@
 				<damAmount>1</damAmount><!--Just a fallback in case the tail verb is missing-->
 			</li>
 			<li Class="VQEMonsterHunt.CompProperties_BeastTelegraph">
+				<tailSwish>true</tailSwish>
 				<shape>Cone</shape>
 				<aimMote>VQEMH_Mote_AimCone80Degrees</aimMote>
 			</li>
