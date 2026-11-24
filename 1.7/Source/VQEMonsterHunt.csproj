@@ -41,6 +41,10 @@
 	   <CopyLocal>false</CopyLocal>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Waylith.Injection">
+      <HintPath>..\..\..\..\Waylith.Injection.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
   </ItemGroup>
   <Target Name="DeployToAssemblies" AfterTargets="Build">
     <Exec Command="if not exist &quot;$(MSBuildThisFileDirectory)obj\trash&quot; mkdir &quot;$(MSBuildThisFileDirectory)obj\trash&quot;" IgnoreExitCode="true" />

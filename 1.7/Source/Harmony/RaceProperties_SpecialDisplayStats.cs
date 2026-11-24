@@ -12,7 +12,7 @@ namespace VEF.Monsters
         public static IEnumerable<StatDrawEntry> Postfix(IEnumerable<StatDrawEntry> __result, ThingDef parentDef, StatRequest req)
         {
             Pawn pawn = req.Pawn ?? req.Thing as Pawn;
-            CompMonsterWithAttributes comp = pawn?.GetComp<CompMonsterWithAttributes>();
+            CompMonsterWithAttributes comp = pawn?.MonsterAttributes;
 
             foreach (StatDrawEntry entry in __result)
             {

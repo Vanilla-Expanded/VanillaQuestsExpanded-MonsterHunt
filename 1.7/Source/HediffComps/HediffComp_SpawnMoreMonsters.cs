@@ -39,12 +39,12 @@ namespace VEF.Monsters
             {
                 if (this.parent.pawn.Map != null)
                 {
-                    CompMonsterWithAttributes comp = this.parent.pawn.TryGetComp<CompMonsterWithAttributes>();
+                    CompMonsterWithAttributes comp = this.parent.pawn.MonsterAttributes;
                     int numToSpawn = Props.monsterAmount.RandomInRange;
                     for (int i = 0; i < numToSpawn; i++)
                     {
                         Pawn summon = PawnGenerator.GeneratePawn(this.parent.pawn.kindDef, this.parent.pawn.Faction);
-                        CompMonsterWithAttributes summonComp = summon.TryGetComp<CompMonsterWithAttributes>();
+                        CompMonsterWithAttributes summonComp = summon.MonsterAttributes;
                         summonComp.attributes.AddRange(comp.attributes.Where(x => !x.summonsAdditionalMonsters && x.category!= InternalDefOf.VQEMH_Body).ToList());
                         summonComp.attributesGenerated = true;
                         GenSpawn.Spawn(summon, CellFinder.StandableCellNear(this.parent.pawn.Position, this.parent.pawn.Map, 4f), this.parent.pawn.Map);

@@ -43,13 +43,22 @@ namespace VEF.Monsters
 
         public CompProperties_MonsterWithAttributes Props => (CompProperties_MonsterWithAttributes)props;
 
+        public override void PostPostMake()
+        {
+            base.PostPostMake();
 
+            if (parent is Pawn pawn)
+            {
+                pawn.MonsterAttributes = this;
+            }
+        }
 
         public override void PostSpawnSetup(bool respawningAfterLoad)
         {
             base.PostSpawnSetup(respawningAfterLoad);
 
             Pawn pawn = parent as Pawn;
+  
             if (alignmentPreview && pawn != null)
             {
                 pawn.Rotation = alignmentPreviewRotation;

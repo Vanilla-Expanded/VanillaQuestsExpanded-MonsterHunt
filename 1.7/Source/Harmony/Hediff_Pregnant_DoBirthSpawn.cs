@@ -42,8 +42,8 @@ namespace VEF.Monsters
         public static void AdjustAttributes(Pawn pawn, Pawn mother, Pawn father)
         {
            
-            CompMonsterWithAttributes comp = pawn?.TryGetComp<CompMonsterWithAttributes>();
-            CompMonsterWithAttributes compMother = mother?.TryGetComp<CompMonsterWithAttributes>();
+            CompMonsterWithAttributes comp = pawn?.MonsterAttributes;
+            CompMonsterWithAttributes compMother = mother?.MonsterAttributes;
 
             if (comp == null || compMother == null) { return; }
 
@@ -56,7 +56,7 @@ namespace VEF.Monsters
                 }
             }
 
-            CompMonsterWithAttributes compFather = father?.TryGetComp<CompMonsterWithAttributes>();
+            CompMonsterWithAttributes compFather = father?.MonsterAttributes;
 
             // If there is no father, inherit all the mother's attributes
             if (compFather == null)

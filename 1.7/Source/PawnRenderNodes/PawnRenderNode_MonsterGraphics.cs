@@ -35,7 +35,7 @@ namespace VEF.Monsters
         {
             if (cachedTexPath.NullOrEmpty())
             {
-                CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();
+                CompMonsterWithAttributes comp = pawn.MonsterAttributes;
                 MonsterAttributeDef attribute;
 
                 List<MonsterAttributeDef> attributes = comp.attributes.Where(x => x.category == Props.category).ToList();
@@ -80,7 +80,7 @@ namespace VEF.Monsters
         {
             if (cachedScale == 0)
             {
-                CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();
+                CompMonsterWithAttributes comp = pawn.MonsterAttributes;
                 if (Props.category == InternalDefOf.VQEMH_Head)
                 {
                     return comp.attributes.Where(x => x.category == InternalDefOf.VQEMH_Body).Select(x => x.headAttachmentScale).FirstOrDefault();
@@ -109,7 +109,7 @@ namespace VEF.Monsters
         {
             if (!cachedAttribute.neverTint)
             {
-                CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();
+                CompMonsterWithAttributes comp = pawn.MonsterAttributes;
 
                 if (comp.cachedLeatherColor == Color.white)
                 {

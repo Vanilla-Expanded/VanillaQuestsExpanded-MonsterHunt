@@ -17,7 +17,7 @@ namespace VEF.Monsters
             Pawn pawn = req.Thing as Pawn;
             if (pawn != null)
             {
-                if (pawn?.TryGetComp<CompMonsterWithAttributes>() is CompMonsterWithAttributes comp)
+                if (pawn?.MonsterAttributes is CompMonsterWithAttributes comp)
                 {
 
                     bool flag2 = false;

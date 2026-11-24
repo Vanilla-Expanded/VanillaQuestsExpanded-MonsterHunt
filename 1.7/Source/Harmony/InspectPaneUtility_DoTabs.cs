@@ -16,9 +16,9 @@ namespace VEF.Monsters
             }
 
             Thing thing = Find.Selector.SingleSelectedThing;
-            Thing pawn = thing as Pawn ?? (thing as Corpse)?.InnerPawn;
+            Pawn pawn = thing as Pawn ?? (thing as Corpse)?.InnerPawn;
 
-            string label = pawn?.TryGetComp<CompMonsterWithAttributes>() is CompMonsterWithAttributes comp
+            string label = pawn?.MonsterAttributes is CompMonsterWithAttributes comp
                 ? comp.Props.tabLabel
                 : "VQEMH_TabMonster";
 

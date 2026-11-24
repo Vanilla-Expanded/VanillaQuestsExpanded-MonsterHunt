@@ -41,7 +41,7 @@ namespace VEF.Monsters
             List<Thing> contents = new List<Thing>();
             foreach (Thing thing in things)
             {
-                if (thing is Pawn pawn && pawn.TryGetComp<CompMonsterWithAttributes>()?.alignmentPreview != true)
+                if (thing is Pawn pawn && pawn.MonsterAttributes?.alignmentPreview != true)
                 {
                     Reject("Alignment grid: choose an area without existing pawns. Only previous alignment previews can be replaced.");
                     return;
@@ -86,7 +86,7 @@ namespace VEF.Monsters
                         }
                         Rot4 facing = Facings[direction];
                         previews.Add((pawn, GetPosition(bounds, rowsPerBlock, bodyIndex, direction), facing));
-                        CompMonsterWithAttributes comp = pawn.GetComp<CompMonsterWithAttributes>();
+                        CompMonsterWithAttributes comp = pawn.MonsterAttributes;
                         comp.alignmentPreview = true;
                         comp.alignmentPreviewRotation = facing;
                         comp.attributesGenerated = true;

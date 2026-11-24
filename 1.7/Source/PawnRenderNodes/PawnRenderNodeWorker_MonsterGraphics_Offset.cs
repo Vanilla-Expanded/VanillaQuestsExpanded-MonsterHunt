@@ -8,7 +8,7 @@ namespace VEF.Monsters
     {
         public MonsterAttributeDef GetAttribute(PawnDrawParms parms)
         {
-            CompMonsterWithAttributes comp = parms.pawn.GetComp<CompMonsterWithAttributes>();
+            CompMonsterWithAttributes comp = parms.pawn.MonsterAttributes;
             return comp.attributes.FirstOrFallback(x => x.category == InternalDefOf.VQEMH_Body);
         }
 

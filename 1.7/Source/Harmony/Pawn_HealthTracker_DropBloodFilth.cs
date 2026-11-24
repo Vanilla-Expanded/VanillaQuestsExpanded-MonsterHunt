@@ -44,7 +44,7 @@ namespace VEF.Monsters
 
         public static ThingDef TryChangeBloodFilth(ThingDef thingDef, Pawn pawn)
         {
-            CompMonsterWithAttributes comp = pawn?.GetComp<CompMonsterWithAttributes>();
+            CompMonsterWithAttributes comp = pawn?.MonsterAttributes;
             if (comp != null)
             {
                 foreach (MonsterAttributeDef attribute in comp.attributes)

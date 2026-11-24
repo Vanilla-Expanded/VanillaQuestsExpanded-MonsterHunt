@@ -145,12 +145,13 @@ namespace VEF.Monsters
                 PawnKindDef chosenMonsterPawnKind = DefDatabase<PawnKindDef>.AllDefsListForReading.Where(x => x.race == chosenMonster).First();
                 Faction faction = FactionUtility.DefaultFactionFrom(chosenMonsterPawnKind.defaultFactionDef);
                 pawn = PawnGenerator.GeneratePawn(chosenMonsterPawnKind, faction, Find.CurrentMap.Tile);
-                comp = pawn.TryGetComp<CompMonsterWithAttributes>();
+               
+                comp = pawn.MonsterAttributes;
                 comp.attributesGenerated = true;
             }
             else
             {
-                comp = existingPawn.TryGetComp<CompMonsterWithAttributes>();             
+                comp = existingPawn.MonsterAttributes;             
             }
            
             collatedTags.AddRange(comp.Props.forcedBodyAttribute.attributeTags);

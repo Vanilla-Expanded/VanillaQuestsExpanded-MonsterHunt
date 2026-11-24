@@ -58,8 +58,8 @@ namespace VEF.Monsters
         {
 
             Thing thing = ThingForAttributes(Find.Selector.SingleSelectedThing);
-
-            if (thing?.TryGetComp<CompMonsterWithAttributes>() is CompMonsterWithAttributes comp && !comp.attributes.NullOrEmpty())
+            Pawn pawn = thing as Pawn;
+            if (pawn?.MonsterAttributes is CompMonsterWithAttributes comp && !comp.attributes.NullOrEmpty())
             {
                 return true;
             }
@@ -70,7 +70,8 @@ namespace VEF.Monsters
         public static void DrawAttributesInfo(Rect rect, Thing target, float initialHeight, ref Vector2 size, ref Vector2 scrollPosition)
         {
             Thing sourcePawn = ThingForAttributes(target);
-            if (sourcePawn?.TryGetComp<CompMonsterWithAttributes>() is not CompMonsterWithAttributes comp)
+            Pawn pawn = sourcePawn as Pawn;
+            if (pawn?.MonsterAttributes is not CompMonsterWithAttributes comp)
             {
                 return;
             }

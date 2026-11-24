@@ -15,7 +15,7 @@ namespace VEF.Monsters
         {
             foreach (var thing in values) yield return thing;
 
-            if (__instance?.TryGetComp<CompMonsterWithAttributes>() is CompMonsterWithAttributes comp)
+            if (__instance?.MonsterAttributes is CompMonsterWithAttributes comp)
             {
                 foreach (MonsterAttributeDef attribute in comp.attributes)
                 {
@@ -48,7 +48,7 @@ namespace VEF.Monsters
         [HarmonyPostfix]
         public static IEnumerable<Thing> MeatOverride(IEnumerable<Thing> __result, Pawn __instance)
         {
-            CompMonsterWithAttributes comp = __instance.GetComp<CompMonsterWithAttributes>();
+            CompMonsterWithAttributes comp = __instance.MonsterAttributes;
 
             ThingDef originalMeatDef = __instance.RaceProps.meatDef;
             ThingDef meatOverride = comp?.attributes.FirstOrDefault(x => x.meatDefOverride != null)?.meatDefOverride;
