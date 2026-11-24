@@ -2,7 +2,7 @@ using HarmonyLib;
 using RimWorld;
 using Verse;
 
-namespace VQEMonsterHunt
+namespace VEF.Monsters
 {
     public static class BeastAbilityTargeting
     {
@@ -28,15 +28,5 @@ namespace VQEMonsterHunt
         }
     }
 
-    [HarmonyPatch(typeof(Verb_CastAbility), nameof(Verb_CastAbility.TryStartCastOn),
-        new[] { typeof(LocalTargetInfo), typeof(LocalTargetInfo), typeof(bool), typeof(bool), typeof(bool), typeof(bool) })]
-    public static class Verb_CastAbility_LockBeastTarget
-    {
-        public static void Postfix(Verb_CastAbility __instance, bool __result)
-        {
-            if (__result && __instance.ability?.CompOfType<CompAbilityEffect_BeastTelegraph>() is { } telegraph
-                && telegraph.Props.lockTargetTile)
-                BeastAbilityTargeting.LockWarmupTarget(__instance);
-        }
-    }
+    
 }

@@ -1,7 +1,7 @@
 using UnityEngine;
 using Verse;
 
-namespace VQEMonsterHunt
+namespace VEF.Monsters
 {
     public class Mote_BeastTailSwish : Mote
     {
@@ -50,8 +50,7 @@ namespace VQEMonsterHunt
             color.a *= Alpha;
             propertyBlock.SetColor(ShaderPropertyIDs.Color, color);
             exactPosition.y = def.altitudeLayer.AltitudeFor();
-            Graphics.DrawMesh(mesh, exactPosition, Quaternion.AngleAxis(exactRotation, Vector3.up),
-                Graphic.MatSingle, 0, null, 0, propertyBlock);
+            UnityEngine.Graphics.DrawMesh(mesh, exactPosition, Quaternion.AngleAxis(exactRotation, Vector3.up),Graphic.MatSingle, 0, null, 0, propertyBlock);
         }
 
         public override void DeSpawn(DestroyMode mode = DestroyMode.Vanish)

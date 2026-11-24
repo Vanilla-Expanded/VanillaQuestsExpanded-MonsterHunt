@@ -46,6 +46,9 @@
       <Private>False</Private>
     </Reference>
   </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Abilities\Helpers\" />
+  </ItemGroup>
   <Target Name="DeployToAssemblies" AfterTargets="Build">
     <Exec Command="if not exist &quot;$(MSBuildThisFileDirectory)obj\trash&quot; mkdir &quot;$(MSBuildThisFileDirectory)obj\trash&quot;" IgnoreExitCode="true" />
     <Exec Command="del /f /q &quot;$(MSBuildThisFileDirectory)obj\trash\$(AssemblyName).dll*&quot; &gt;nul 2&gt;nul" IgnoreExitCode="true" />

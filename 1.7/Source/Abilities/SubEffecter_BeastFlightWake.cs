@@ -2,7 +2,7 @@ using RimWorld;
 using UnityEngine;
 using Verse;
 
-namespace VQEMonsterHunt
+namespace VEF.Monsters
 {
     public class SubEffecter_BeastFlightWake : SubEffecter
     {
@@ -40,8 +40,7 @@ namespace VQEMonsterHunt
             if (tick < nextEmissionTick || movement.sqrMagnitude < 0.0004f)
                 return;
             nextEmissionTick = tick + 4;
-            BeastAbilityEffects.FlightWake(flyer.Map, position, movement.normalized,
-                BeastAbilityEffects.FootprintScale(flyer.FlyingPawn));
+            MonsterAbilityEffects.FlightWake(flyer.Map, position, movement.normalized, MonsterAbilityEffects.FootprintScale(flyer.FlyingPawn));
         }
     }
 }

@@ -25,10 +25,20 @@ namespace VEF.Monsters
         public static ThingDef VQEMH_Leather_Beasthide;
         public static ThingDef VQEMH_Leather_ThickBeasthide;
         public static ThingDef VQEMH_Leather_ArmouredBeasthide;
+        public static ThingDef VQEMH_Mote_CastBubble;
+        public static ThingDef VQEMH_Mote_TailSwish;
+        public static ThingDef VQEMH_Mote_TailDistortion;
 
         public static PawnRenderNodeTagDef Root;
 
-    
+        public static FleckDef VQEMH_DirtShot;
+        public static FleckDef VQEMH_TailDirtShot;
+        public static FleckDef VQEMH_MonsterFootprint;
+        public static FleckDef VQEMH_TrampleRocks;
+        public static FleckDef VQEMH_GroundCrack;
+        public static FleckDef VQEMH_LandingCrack;
+        public static FleckDef VQEMH_LandingShockwave;
+        public static FleckDef VQEMH_FlightWake;
 
 
         static InternalDefOf()

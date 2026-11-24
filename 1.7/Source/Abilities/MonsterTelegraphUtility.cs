@@ -1,19 +1,11 @@
 using UnityEngine;
 using Verse;
 
-namespace VQEMonsterHunt
+namespace VEF.Monsters
 {
     public enum BeastTelegraphShape { Cone, Blast, Landing, Charge }
 
-    public class BeastTelegraphAnimation : DefModExtension
-    {
-        public int frames = 7;
-        public Vector2 pivot = new Vector2(0.5f, 0.041667f);
-        public float radius = 0.565f;
-        public float aspectRatio = 1f;
-    }
-
-    public static class BeastTelegraphUtility
+    public static class MonsterTelegraphUtility
     {
         public static float Progress(int ticksLeft, int durationTicks)
         {

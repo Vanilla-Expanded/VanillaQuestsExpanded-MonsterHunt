@@ -6,15 +6,14 @@ using UnityEngine;
 using VEF.AnimalBehaviours;
 using Verse;
 
-namespace VQEMonsterHunt
+namespace VEF.Monsters
 {
-    public static class BeastAbilityEffects
+    public static class MonsterAbilityEffects
     {
         private static readonly Color DirtColor = new Color(0.48f, 0.43f, 0.36f, 0.9f);
         private static readonly Color TailDirtColor = new Color(0.68f, 0.6f, 0.49f, 1f);
         private static readonly Func<CompAbilityConicalSpew, LocalTargetInfo, List<IntVec3>> ConeCells =
-            AccessTools.MethodDelegate<Func<CompAbilityConicalSpew, LocalTargetInfo, List<IntVec3>>>(
-                AccessTools.Method(typeof(CompAbilityConicalSpew), "AffectedCells"));
+        AccessTools.MethodDelegate<Func<CompAbilityConicalSpew, LocalTargetInfo, List<IntVec3>>>(AccessTools.Method(typeof(CompAbilityConicalSpew), "AffectedCells"));
 
         public static void TailImpact(CompAbilityEffect_BeastTelegraph comp, LocalTargetInfo target)
         {
@@ -28,7 +27,7 @@ namespace VQEMonsterHunt
             float angle = direction.AngleFlat();
             float range = comp.ConeRange;
 
-            var swish = (Mote_BeastTailSwish)ThingMaker.MakeThing(BeastEffectDefOf.VQEMH_Mote_TailSwish);
+            var swish = (Mote_BeastTailSwish)ThingMaker.MakeThing(InternalDefOf.VQEMH_Mote_TailSwish);
             swish.exactPosition = origin;
             swish.exactRotation = angle;
             // The crescent is drawn around the upper half of each frame, about 0.43 from its pivot.
@@ -38,7 +37,7 @@ namespace VQEMonsterHunt
             var cone = comp.parent.CompOfType<CompAbilityConicalSpew>();
             var coneProps = (CompProperties_AbilityConicalSpew)cone.props;
             float spread = Mathf.Atan2(coneProps.lineWidthEnd * 0.5f, range) * Mathf.Rad2Deg;
-            var distortion = (Mote_BeastTailDistortion)ThingMaker.MakeThing(BeastEffectDefOf.VQEMH_Mote_TailDistortion);
+            var distortion = (Mote_BeastTailDistortion)ThingMaker.MakeThing(InternalDefOf.VQEMH_Mote_TailDistortion);
             distortion.exactPosition = origin;
             distortion.exactRotation = angle;
             distortion.maxRadius = range * comp.Props.coneVisualScale;
@@ -64,8 +63,7 @@ namespace VQEMonsterHunt
                 int pick = Rand.Range(i, cells.Count);
                 (cells[i], cells[pick]) = (cells[pick], cells[i]);
                 if (!cells[i].Filled(pawn.Map))
-                    Decal(pawn.Map, BeastEffectDefOf.VQEMH_GroundCrack,
-                        cells[i].ToVector3Shifted() + Gen.RandomHorizontalVector(0.2f), Rand.Range(0.8f, 1.5f), Rand.Range(0f, 360f));
+                    Decal(pawn.Map, InternalDefOf.VQEMH_GroundCrack,cells[i].ToVector3Shifted() + Gen.RandomHorizontalVector(0.2f), Rand.Range(0.8f, 1.5f), Rand.Range(0f, 360f));
             }
         }
 
@@ -79,18 +77,16 @@ namespace VQEMonsterHunt
             var side = new Vector3(direction.z, 0f, -direction.x);
             var foot = position + side * ((left ? -1f : 1f) * 0.32f * scale);
             float angle = direction.AngleFlat();
-            Decal(map, BeastEffectDefOf.VQEMH_MonsterFootprint, foot, scale, angle);
+            Decal(map, InternalDefOf.VQEMH_MonsterFootprint, foot, scale, angle);
             for (int i = 0; i < 3; i++)
-                Decal(map, BeastEffectDefOf.VQEMH_TrampleRocks, foot + Gen.RandomHorizontalVector(0.9f * scale),
-                    Rand.Range(0.55f, 1f) * scale, Rand.Range(0f, 360f));
+                Decal(map, InternalDefOf.VQEMH_TrampleRocks, foot + Gen.RandomHorizontalVector(0.9f * scale),Rand.Range(0.55f, 1f) * scale, Rand.Range(0f, 360f));
             for (int i = 0; i < 2; i++)
                 DirtShot(map, foot + Gen.RandomHorizontalVector(0.2f), angle + Rand.Range(-22f, 22f), Rand.Range(0.7f, 1.2f) * scale);
         }
 
         public static void FlightWake(Map map, Vector3 position, Vector3 direction, float scale)
         {
-            var data = FleckMaker.GetDataStatic(position - direction * 0.35f * scale, map,
-                BeastEffectDefOf.VQEMH_FlightWake, 0.65f * scale);
+            var data = FleckMaker.GetDataStatic(position - direction * 0.35f * scale, map,InternalDefOf.VQEMH_FlightWake, 0.65f * scale);
             data.rotation = direction.AngleFlat();
             data.velocityAngle = data.rotation + 180f;
             data.velocitySpeed = 1.5f;
@@ -104,7 +100,7 @@ namespace VQEMonsterHunt
             if (!cell.InBounds(map) || cell.Fogged(map))
                 return;
             float scale = FootprintScale(pawn);
-            CreateFleck(map, FleckMaker.GetDataStatic(position, map, BeastEffectDefOf.VQEMH_LandingShockwave, scale));
+            CreateFleck(map, FleckMaker.GetDataStatic(position, map, InternalDefOf.VQEMH_LandingShockwave, scale));
 
             var cells = new List<IntVec3>();
             foreach (var candidate in GenRadial.RadialCellsAround(cell, 1.7f * scale, true))
@@ -115,8 +111,7 @@ namespace VQEMonsterHunt
             {
                 int pick = Rand.Range(i, cells.Count);
                 (cells[i], cells[pick]) = (cells[pick], cells[i]);
-                Decal(map, BeastEffectDefOf.VQEMH_LandingCrack,
-                    cells[i].ToVector3Shifted() + Gen.RandomHorizontalVector(0.15f), Rand.Range(0.8f, 1.3f) * scale, Rand.Range(0f, 360f));
+                Decal(map, InternalDefOf.VQEMH_LandingCrack,cells[i].ToVector3Shifted() + Gen.RandomHorizontalVector(0.15f), Rand.Range(0.8f, 1.3f) * scale, Rand.Range(0f, 360f));
             }
 
             if (map == Find.CurrentMap && Find.CameraDriver != null)
@@ -136,7 +131,7 @@ namespace VQEMonsterHunt
 
         private static void DirtShot(Map map, Vector3 position, float angle, float scale, bool tailImpact = false)
         {
-            var def = tailImpact ? BeastEffectDefOf.VQEMH_TailDirtShot : BeastEffectDefOf.VQEMH_DirtShot;
+            var def = tailImpact ? InternalDefOf.VQEMH_TailDirtShot : InternalDefOf.VQEMH_DirtShot;
             var data = FleckMaker.GetDataStatic(position, map, def, scale);
             data.instanceColor = tailImpact ? TailDirtColor : DirtColor;
             data.rotation = angle;

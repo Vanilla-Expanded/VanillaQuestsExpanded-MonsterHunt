@@ -3,7 +3,7 @@ using RimWorld;
 using UnityEngine;
 using Verse;
 
-namespace VQEMonsterHunt
+namespace VEF.Monsters
 {
     // Distance-based emission leaves an even trail regardless of flight speed or tick batching.
     public class BeastChargeTrailTracker
@@ -73,7 +73,7 @@ namespace VQEMonsterHunt
             if (!(source.Thing is PawnFlyer flyer) || !flyer.Spawned || flyer.FlyingPawn == null)
                 return;
             map = flyer.Map;
-            scale = BeastAbilityEffects.FootprintScale(flyer.FlyingPawn);
+            scale = MonsterAbilityEffects.FootprintScale(flyer.FlyingPawn);
             // Charge's flyer has heightFactor=0, so DrawPos is its actual ground position.
             var position = flyer.DrawPos.Yto0();
             var direction = (flyer.DestinationPos.Yto0() - position).normalized;
@@ -84,7 +84,7 @@ namespace VQEMonsterHunt
 
         private void EmitStep(Vector3 position, Vector3 direction, bool left)
         {
-            BeastAbilityEffects.ChargeStep(map, position, direction, left, scale);
+            MonsterAbilityEffects.ChargeStep(map, position, direction, left, scale);
         }
     }
 }

@@ -1,22 +1,22 @@
 using HarmonyLib;
 using RimWorld;
-using VEF.Monsters;
 
-namespace VQEMonsterHunt
+
+namespace VEF.Monsters
 {
     [HarmonyPatch(typeof(PawnFlyer), "LandingEffects")]
-    public static class PawnFlyer_BeastLanding
+    public static class VEF_Monsters_PawnFlyer_LandingEffects
     {
         public static bool IsAirborneMonster(PawnFlyer flyer)
         {
             return flyer.Spawned && flyer.def.pawnFlyer.heightFactor > 0f
-                && flyer.FlyingPawn?.GetComp<CompMonsterWithAttributes>() != null;
+                && flyer.FlyingPawn?.MonsterAttributes != null;
         }
 
         public static void Postfix(PawnFlyer __instance)
         {
             if (IsAirborneMonster(__instance))
-                BeastAbilityEffects.LandingImpact(__instance.FlyingPawn, __instance.DestinationPos, __instance.Map);
+                MonsterAbilityEffects.LandingImpact(__instance.FlyingPawn, __instance.DestinationPos, __instance.Map);
         }
     }
 }

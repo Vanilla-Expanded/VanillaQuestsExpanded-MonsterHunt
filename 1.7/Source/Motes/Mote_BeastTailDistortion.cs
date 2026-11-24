@@ -2,7 +2,8 @@ using System.Collections.Generic;
 using UnityEngine;
 using Verse;
 
-namespace VQEMonsterHunt
+
+namespace VEF.Monsters
 {
     public class Mote_BeastTailDistortion : Mote
     {
@@ -51,7 +52,7 @@ namespace VQEMonsterHunt
             propertyBlock.SetColor(ShaderPropertyIDs.Color, color);
             propertyBlock.SetFloat(ShaderPropertyIDs.AgeSecs, AgeSecs);
             exactPosition.y = def.altitudeLayer.AltitudeFor();
-            Graphics.DrawMesh(drawMesh, exactPosition, Quaternion.identity, Graphic.MatSingle, 0, null, 0, propertyBlock);
+            UnityEngine.Graphics.DrawMesh(drawMesh, exactPosition, Quaternion.identity, Graphic.MatSingle, 0, null, 0, propertyBlock);
         }
 
         private Mesh InitializeMesh()

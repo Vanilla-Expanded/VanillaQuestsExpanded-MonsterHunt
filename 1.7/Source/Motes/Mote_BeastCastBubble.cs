@@ -1,7 +1,7 @@
 using RimWorld;
 using UnityEngine;
 
-namespace VQEMonsterHunt
+namespace VEF.Monsters
 {
     public class Mote_BeastCastBubble : MoteBubble
     {

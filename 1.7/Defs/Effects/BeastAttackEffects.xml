@@ -2,7 +2,7 @@
 <Defs>
   <ThingDef ParentName="InteractionMoteBase">
     <defName>VQEMH_Mote_CastBubble</defName>
-    <thingClass>VQEMonsterHunt.Mote_BeastCastBubble</thingClass>
+    <thingClass>VEF.Monsters.Mote_BeastCastBubble</thingClass>
     <mote>
       <solidTime>999999</solidTime>
       <fadeOutTime>0.1</fadeOutTime>
@@ -19,7 +19,7 @@
 
   <ThingDef ParentName="MoteBase">
     <defName>VQEMH_Mote_TailDistortion</defName>
-    <thingClass>VQEMonsterHunt.Mote_BeastTailDistortion</thingClass>
+    <thingClass>VEF.Monsters.Mote_BeastTailDistortion</thingClass>
     <altitudeLayer>MoteOverhead</altitudeLayer>
     <drawOffscreen>true</drawOffscreen>
     <mote>
@@ -43,7 +43,7 @@
 
   <ThingDef ParentName="MoteBase">
     <defName>VQEMH_Mote_TailSwish</defName>
-    <thingClass>VQEMonsterHunt.Mote_BeastTailSwish</thingClass>
+    <thingClass>VEF.Monsters.Mote_BeastTailSwish</thingClass>
     <altitudeLayer>MoteOverheadLow</altitudeLayer>
     <drawOffscreen>true</drawOffscreen>
     <mote>
@@ -237,7 +237,7 @@
     <defName>VQEMH_FlightWake</defName>
     <children>
       <li>
-        <subEffecterClass>VQEMonsterHunt.SubEffecter_BeastFlightWake</subEffecterClass>
+        <subEffecterClass>VEF.Monsters.SubEffecter_BeastFlightWake</subEffecterClass>
       </li>
     </children>
   </EffecterDef>
@@ -246,7 +246,7 @@
     <defName>VQEMH_ChargeTrail</defName>
     <children>
       <li>
-        <subEffecterClass>VQEMonsterHunt.SubEffecter_BeastChargeTrail</subEffecterClass>
+        <subEffecterClass>VEF.Monsters.SubEffecter_BeastChargeTrail</subEffecterClass>
       </li>
     </children>
   </EffecterDef>

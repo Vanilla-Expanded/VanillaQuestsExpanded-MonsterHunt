@@ -3,7 +3,7 @@ using UnityEngine;
 using VEF.AnimalBehaviours;
 using Verse;
 
-namespace VQEMonsterHunt
+namespace VEF.Monsters
 {
     public class CompProperties_BeastTelegraph : CompProperties_AbilityEffect
     {
@@ -35,7 +35,7 @@ namespace VQEMonsterHunt
         private Mote_BeastCastBubble castBubble;
 
         public new CompProperties_BeastTelegraph Props => (CompProperties_BeastTelegraph)props;
-        public float Progress => BeastTelegraphUtility.Progress(trackedStance?.ticksLeft ?? 0, warmupDurationTicks);
+        public float Progress => MonsterTelegraphUtility.Progress(trackedStance?.ticksLeft ?? 0, warmupDurationTicks);
         public bool Active => parent.pawn.Spawned && !parent.pawn.Dead && !parent.pawn.Downed
             && trackedStance != null && parent.verb.WarmupStance == trackedStance
             && parent.verb.CurrentTarget.IsValid
@@ -79,7 +79,7 @@ namespace VQEMonsterHunt
         {
             if (castBubble == null || castBubble.Destroyed)
             {
-                castBubble = (Mote_BeastCastBubble)ThingMaker.MakeThing(BeastEffectDefOf.VQEMH_Mote_CastBubble);
+                castBubble = (Mote_BeastCastBubble)ThingMaker.MakeThing(InternalDefOf.VQEMH_Mote_CastBubble);
                 castBubble.owner = this;
                 castBubble.SetupMoteBubble(parent.def.uiIcon, null);
                 // Interaction bubbles already point down-left. Lift larger beasts' bubbles a little
@@ -133,7 +133,7 @@ namespace VQEMonsterHunt
         public override void Apply(LocalTargetInfo target, LocalTargetInfo dest)
         {
             if (Props.tailSwish)
-                BeastAbilityEffects.TailImpact(this, target);
+                MonsterAbilityEffects.TailImpact(this, target);
             Cleanup();
             base.Apply(target, dest);
         }

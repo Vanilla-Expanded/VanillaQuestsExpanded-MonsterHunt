@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using Verse;
 
-namespace VQEMonsterHunt
+namespace VEF.Monsters
 {
     public class Mote_BeastTelegraph : Mote
     {
@@ -19,8 +19,8 @@ namespace VQEMonsterHunt
         private static readonly int[] Triangles = { 0, 1, 2, 0, 2, 3 };
         private IntVec3 lastCaster = IntVec3.Invalid;
         private IntVec3 lastTarget = IntVec3.Invalid;
-        private BeastTelegraphAnimation animation;
-        private BeastTelegraphAnimation Animation => animation ??= def.GetModExtension<BeastTelegraphAnimation>();
+        private MonsterTelegraphAnimationExtension animation;
+        private MonsterTelegraphAnimationExtension Animation => animation ??= def.GetModExtension<MonsterTelegraphAnimationExtension>();
 
         public void UpdateGeometry()
         {
@@ -45,7 +45,7 @@ namespace VQEMonsterHunt
             if (isWarmupLine)
             {
                 width = owner.Props.warmupLineWidth;
-                length = BeastTelegraphUtility.WarmupLineLength(distance, owner.Props.warmupLineLengthFactor, owner.Props.warmupLineMaxLength);
+                length = MonsterTelegraphUtility.WarmupLineLength(distance, owner.Props.warmupLineLengthFactor, owner.Props.warmupLineMaxLength);
                 pivot = new Vector2(0.5f, 0f);
             }
             else if (circle)
@@ -96,11 +96,11 @@ namespace VQEMonsterHunt
             // The Core aim shader doubles RGBA. Cancel that boost so the artwork's red channel
             // does not clip first and shift the warning toward orange; also preserve linear fades.
             propertyBlock.SetColor(ShaderPropertyIDs.Color, instanceColor * new Color(0.5f, 0.5f, 0.5f, Alpha * 0.5f));
-            propertyBlock.SetFloat("_NumFrames", BeastTelegraphUtility.ShaderFrameCount(material.mainTexture.width, Animation.frames));
+            propertyBlock.SetFloat("_NumFrames", MonsterTelegraphUtility.ShaderFrameCount(material.mainTexture.width, Animation.frames));
             propertyBlock.SetFloat("_FramesPerSec", 1f);
             // Drive the shader's frame crossfade from the stance, including stuns and save/load.
             propertyBlock.SetFloat("_AgeSecs", owner.Progress * (Animation.frames - 1));
-            Graphics.DrawMesh(mesh, exactPosition, Quaternion.identity, material, 0, null, 0, propertyBlock);
+            UnityEngine.Graphics.DrawMesh(mesh, exactPosition, Quaternion.identity, material, 0, null, 0, propertyBlock);
         }
 
         protected override void TimeInterval(float deltaTime)
