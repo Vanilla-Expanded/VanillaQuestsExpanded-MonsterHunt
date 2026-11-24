@@ -19,8 +19,13 @@ namespace VEF.Monsters
         public bool attributesGenerated;
         public bool alignmentPreview;
         public Rot4 alignmentPreviewRotation = Rot4.South;
-
-       
+        public Dictionary<WorkTypeDef, int> unlockedWorkTypeCounts = new Dictionary<WorkTypeDef, int>();
+        List<WorkTypeDef> dictionaryWorkTypeList;
+        List<int> dictionaryAmountList;
+        public Dictionary<WorkGiverDef, int> unlockedWorkGiverCounts = new Dictionary<WorkGiverDef, int>();
+        List<WorkGiverDef> dictionaryWorkGiverList;
+        List<int> dictionaryWorkGiverAmountList;
+        public List<WorkGiver> cachedUnlockedWorkGivers = new List<WorkGiver>();
 
         public string Description
         {
@@ -95,11 +100,17 @@ namespace VEF.Monsters
             Scribe_Values.Look(ref attributesGenerated, "attributesGenerated");
             Scribe_Values.Look(ref alignmentPreview, "alignmentPreview");
             Scribe_Values.Look(ref alignmentPreviewRotation, "alignmentPreviewRotation", Rot4.South);
+            Scribe_Collections.Look(ref unlockedWorkTypeCounts, "unlockedWorkTypeCounts", LookMode.Def, LookMode.Value, ref dictionaryWorkTypeList, ref dictionaryAmountList);
+            Scribe_Collections.Look(ref unlockedWorkGiverCounts, "unlockedWorkGiverCounts", LookMode.Def, LookMode.Value, ref dictionaryWorkGiverList, ref dictionaryWorkGiverAmountList);
 
             // Preserve names assigned before procedural naming was introduced, including player names.
             if (Scribe.mode == LoadSaveMode.PostLoadInit && parent is Pawn pawn && pawn.Name?.IsValid == true)
             {
                 hasGeneratedName = true;
+            }
+            if (Scribe.mode == LoadSaveMode.PostLoadInit)
+            {
+                RebuildUnlockedWorkGivers();
             }
         }
 
@@ -108,13 +119,10 @@ namespace VEF.Monsters
             foreach (Gizmo item in base.CompGetGizmosExtra())
             {
                 yield return item;
-            }
-
-            
+            }          
 
             if (DebugSettings.ShowDevGizmos && parent is Pawn pawn&& pawn.IsColonyAnimal)
             {
-
                 Command_Action command_Action = new Command_Action();
                 command_Action.defaultLabel = "DEV: Do birth";
                 command_Action.action = delegate
@@ -126,16 +134,117 @@ namespace VEF.Monsters
                         pregnantHediff.Severity = 1;
                     }
                     else Messages.Message("VRE_NotPregnant".Translate(), pawn, MessageTypeDefOf.RejectInput);
-
                 };
                 yield return command_Action;
-
-
             }
         }
 
 
+        public bool HasUnlockedWorkType(WorkTypeDef workType)
+        {
+            return unlockedWorkTypeCounts.ContainsKey(workType);
+        }
+        public bool HasUnlockedWorkGiver(WorkGiverDef workGiver)
+        {
+            return unlockedWorkGiverCounts.ContainsKey(workGiver);
+        }
 
+        public void AddUnlockedWorkTypes(MonsterAttributeDef attribute)
+        {
+            if (attribute.unlockedWorkTypes == null) return;
+
+            foreach (WorkTypeDef workType in attribute.unlockedWorkTypes)
+            {
+                if (unlockedWorkTypeCounts.TryGetValue(workType, out int count))
+                {
+                    unlockedWorkTypeCounts[workType] = count + 1;
+                }
+                else
+                {
+                    unlockedWorkTypeCounts.Add(workType, 1);
+                }
+            }
+        }
+        public void AddUnlockedWorkGivers(MonsterAttributeDef attribute)
+        {
+            if (attribute.unlockedWorkGivers == null) return;
+
+            foreach (WorkGiverDef workGiver in attribute.unlockedWorkGivers)
+            {
+                if (unlockedWorkGiverCounts.TryGetValue(workGiver, out int count))
+                {
+                    unlockedWorkGiverCounts[workGiver] = count + 1;
+                }
+                else
+                {
+                    unlockedWorkGiverCounts.Add(workGiver, 1);
+                }
+            }
+        }
+
+        public void RemoveUnlockedWorkTypes(MonsterAttributeDef attribute)
+        {
+            if (attribute.unlockedWorkTypes == null) return;
+
+            foreach (WorkTypeDef workType in attribute.unlockedWorkTypes)
+            {
+                if (unlockedWorkTypeCounts.TryGetValue(workType, out int count))
+                {
+                    if (count <= 1)
+                    {
+                        unlockedWorkTypeCounts.Remove(workType);
+                    }
+                    else
+                    {
+                        unlockedWorkTypeCounts[workType] = count - 1;
+                    }
+                }
+            }
+        }
+        public void RemoveUnlockedWorkGivers(MonsterAttributeDef attribute)
+        {
+            if (attribute.unlockedWorkGivers == null) return;
+
+            foreach (WorkGiverDef workGiver in attribute.unlockedWorkGivers)
+            {
+                if (unlockedWorkGiverCounts.TryGetValue(workGiver, out int count))
+                {
+                    if (count <= 1)
+                    {
+                        unlockedWorkGiverCounts.Remove(workGiver);
+                    }
+                    else
+                    {
+                        unlockedWorkGiverCounts[workGiver] = count - 1;
+                    }
+                }
+            }
+        }
+        public void RebuildUnlockedWorkGivers()
+        {
+            cachedUnlockedWorkGivers.Clear();
+
+            HashSet<WorkGiverDef> added = new HashSet<WorkGiverDef>();
+
+            foreach (WorkTypeDef workType in unlockedWorkTypeCounts.Keys)
+            {
+                foreach (WorkGiverDef workGiverDef in workType.workGiversByPriority)
+                {               
+                    if (added.Add(workGiverDef))
+                    {
+                        cachedUnlockedWorkGivers.Add(workGiverDef.Worker);
+                    }
+                }
+            }
+
+            foreach (WorkGiverDef workGiverDef in unlockedWorkGiverCounts.Keys)
+            {
+                if (added.Add(workGiverDef))
+                {
+                    cachedUnlockedWorkGivers.Add(workGiverDef.Worker);
+                }
+            }
+        }
 
     }
 }

@@ -28,6 +28,8 @@ namespace VEF.Monsters
         {
             if (comp?.attributes?.Contains(attribute) == true) return;
             comp?.attributes?.Add(attribute);
+            comp?.AddUnlockedWorkTypes(attribute);
+            comp?.AddUnlockedWorkGivers(attribute);
             comp?.cachedLeatherColor = Color.white;
             comp?.InvalidateDescription();
             Pawn pawn = comp?.parent as Pawn;
@@ -64,14 +66,17 @@ namespace VEF.Monsters
                     {
                         pawn.apparel = new Pawn_ApparelTracker(pawn);
                     }
-                    pawn.equipment.DestroyEquipment(pawn.equipment.Primary);
+                    if ( pawn.equipment?.Primary?.def != null)
+                    {
+                        pawn.equipment?.DestroyEquipment(pawn.equipment.Primary);
+
+                    }
                     ThingDef stuff = GenStuff.RandomStuffFor(attribute.weaponToAdd);
                     ThingWithComps newEq = (ThingWithComps)ThingMaker.MakeThing(attribute.weaponToAdd, stuff);
                     pawn.equipment.AddEquipment(newEq);
-
-                }
-                
+                }               
             }
+            comp?.RebuildUnlockedWorkGivers();
         }
 
         public static void AddRandomAttribute(CompMonsterWithAttributes comp, MonsterAttributeCategoryDef attributeCategory, string partsPack)
@@ -83,9 +88,12 @@ namespace VEF.Monsters
 
         public static void RemoveAttribute(CompMonsterWithAttributes comp, MonsterAttributeDef attribute)
         {
-            comp?.attributes?.Remove(attribute);
-            comp?.cachedLeatherColor = Color.white;
-            comp?.InvalidateDescription();
+            if (comp?.attributes?.Remove(attribute) != true) return;
+
+            comp.RemoveUnlockedWorkTypes(attribute);
+            comp.RemoveUnlockedWorkGivers(attribute);
+            comp.cachedLeatherColor = Color.white;
+            comp.InvalidateDescription();
             Pawn pawn = comp?.parent as Pawn;
             if (pawn != null)
             {
@@ -111,10 +119,11 @@ namespace VEF.Monsters
                 }
                 if (attribute.weaponToAdd != null && pawn.equipment?.Primary.def == attribute.weaponToAdd)
                 {
-                    pawn.equipment.DestroyEquipment(pawn.equipment.Primary);
+                    pawn.equipment?.DestroyEquipment(pawn.equipment.Primary);
                    
                 }
             }
+            comp?.RebuildUnlockedWorkGivers();
         }
 
         public static void SpawnRandomMonster(IntVec3 pos, Map map, int basePowerLevelBudget = -1, bool doPostSpawn = false, Pawn existingPawn = null, bool onlyHostile = true)
@@ -258,8 +267,6 @@ namespace VEF.Monsters
                 else { 
                     break;
                 }
-
-
             }
            
             MonsterNameUtility.EnsureName(comp);

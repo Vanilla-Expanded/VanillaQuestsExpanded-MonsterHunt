@@ -104,6 +104,8 @@ namespace VEF.Monsters
 
         public string forceDescription = "";
 
+        public List<WorkTypeDef> unlockedWorkTypes;
+        public List<WorkGiverDef> unlockedWorkGivers;
 
         public override IEnumerable<string> ConfigErrors()
         {
