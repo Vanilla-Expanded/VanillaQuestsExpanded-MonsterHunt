@@ -48,9 +48,9 @@ namespace VEF.Monsters
 
         public CompProperties_MonsterWithAttributes Props => (CompProperties_MonsterWithAttributes)props;
 
-        public override void PostPostMake()
+        public override void Initialize(CompProperties props)
         {
-            base.PostPostMake();
+            base.Initialize(props);
 
             if (parent is Pawn pawn)
             {

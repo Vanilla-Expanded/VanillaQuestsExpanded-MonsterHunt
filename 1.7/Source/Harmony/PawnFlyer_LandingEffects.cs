@@ -9,8 +9,7 @@ namespace VEF.Monsters
     {
         public static bool IsAirborneMonster(PawnFlyer flyer)
         {
-            return flyer.Spawned && flyer.def.pawnFlyer.heightFactor > 0f
-                && flyer.FlyingPawn?.MonsterAttributes != null;
+            return flyer.Spawned && flyer.def.pawnFlyer.heightFactor > 0f && flyer.FlyingPawn?.MonsterAttributes != null;
         }
 
         public static void Postfix(PawnFlyer __instance)
