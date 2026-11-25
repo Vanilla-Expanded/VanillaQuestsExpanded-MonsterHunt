@@ -18,14 +18,10 @@ namespace VEF.Monsters
         {
             var codes = codeInstructions.ToList();
             var adjustAttributesTargetMethod = AccessTools.Method(typeof(TaleRecorder), "RecordTale");
-            
-
             var adjustAttributesMethod = AccessTools.Method(typeof(VEF_Monsters_Hediff_Pregnant_DoBirthSpawn_Patch), "AdjustAttributes");
-     
 
             for (var i = 0; i < codes.Count; i++)
             {
-
                 if (i > 0 && codes[i - 1].opcode == OpCodes.Call && codes[i - 1].OperandIs(adjustAttributesTargetMethod))
                 {
                     yield return codes[i];
@@ -34,20 +30,24 @@ namespace VEF.Monsters
                     yield return new CodeInstruction(OpCodes.Ldarg_1);
                     yield return new CodeInstruction(OpCodes.Call, adjustAttributesMethod);
                 }
-                
-                    else yield return codes[i];
+                else
+                {
+                    yield return codes[i];
+                }
             }
         }
 
         public static void AdjustAttributes(Pawn pawn, Pawn mother, Pawn father)
         {
-           
             CompMonsterWithAttributes comp = pawn?.MonsterAttributes;
             CompMonsterWithAttributes compMother = mother?.MonsterAttributes;
 
-            if (comp == null || compMother == null) { return; }
+            if (comp == null || compMother == null)
+            {
+                return;
+            }
 
-            // Remove randomly generated attributes, preserving the body
+            // Remove all attributes except the body
             foreach (MonsterAttributeDef attribute in comp.attributes.ToList())
             {
                 if (attribute.category != InternalDefOf.VQEMH_Body)
@@ -68,29 +68,37 @@ namespace VEF.Monsters
                         MonsterAttributeUtility.AddAttribute(comp, attribute);
                     }
                 }
-               
+
                 return;
             }
 
             List<MonsterAttributeDef> motherAttributes = compMother.attributes;
             List<MonsterAttributeDef> fatherAttributes = compFather.attributes;
 
-            InheritAttributes(comp, motherAttributes, fatherAttributes, x => x.category == InternalDefOf.VQEMH_Head, comp.Props.headAmount);
-            InheritAttributes(comp, motherAttributes, fatherAttributes, x => x.category == InternalDefOf.VQEMH_Tail, comp.Props.tailAmount);
-            InheritAttributes(comp, motherAttributes, fatherAttributes, x => x.category == InternalDefOf.VQEMH_Attachment, comp.Props.attachmentAmount);
-            InheritAttributes(comp, motherAttributes, fatherAttributes, x => x.category == InternalDefOf.VQEMH_Leather, 1);
+            InheritAttributes(comp, motherAttributes, fatherAttributes,x => x.category == InternalDefOf.VQEMH_Head, comp.Props.headAmount);
+            InheritAttributes(comp, motherAttributes, fatherAttributes,x => x.category == InternalDefOf.VQEMH_Tail, comp.Props.tailAmount);
+            InheritAttributes(comp, motherAttributes, fatherAttributes,x => x.category == InternalDefOf.VQEMH_Attachment, comp.Props.attachmentAmount);
+            InheritAttributes(comp, motherAttributes, fatherAttributes,x => x.category == InternalDefOf.VQEMH_Wings, 1);
+            InheritAttributes(comp, motherAttributes, fatherAttributes,x => x.category == InternalDefOf.VQEMH_Leather, 1);
 
-            int remainingSlots = comp.Props.maxAmountOfAttributes - comp.attributes.Count;
+            // Inherit the average number of Misc attributes possessed by the parents, otherwise the offspring tend to accumulate the maximum!
+            int motherMiscCount = motherAttributes.Count(x => x.category == InternalDefOf.VQEMH_Misc);
+            int fatherMiscCount = fatherAttributes.Count(x => x.category == InternalDefOf.VQEMH_Misc);
 
-            if (remainingSlots > 0)
+            int targetMiscCount = (int)Math.Round((motherMiscCount + fatherMiscCount) / 2f,MidpointRounding.AwayFromZero);
+            int currentMiscCount = comp.attributes.Count(x => x.category == InternalDefOf.VQEMH_Misc);
+
+            int miscToInherit = Math.Min(targetMiscCount - currentMiscCount,comp.Props.maxAmountOfAttributes - comp.attributes.Count);
+
+            if (miscToInherit > 0)
             {
-                InheritAttributes(comp, motherAttributes, fatherAttributes, x => x.category == InternalDefOf.VQEMH_Misc, remainingSlots);
+                InheritAttributes(comp, motherAttributes, fatherAttributes,x => x.category == InternalDefOf.VQEMH_Misc, miscToInherit);
             }
-            comp.attributesGenerated = true;
 
+            comp.attributesGenerated = true;
         }
 
-        private static void InheritAttributes(CompMonsterWithAttributes comp, List<MonsterAttributeDef> motherAttributes, List<MonsterAttributeDef> fatherAttributes, Func<MonsterAttributeDef, bool> predicate, int amount)
+        private static void InheritAttributes(CompMonsterWithAttributes comp,List<MonsterAttributeDef> motherAttributes,List<MonsterAttributeDef> fatherAttributes,Func<MonsterAttributeDef, bool> predicate,int amount)
         {
             List<MonsterAttributeDef> candidates = motherAttributes.Concat(fatherAttributes).Where(x => predicate(x) && !comp.attributes.Contains(x)).Distinct().ToList();
 
@@ -101,10 +109,5 @@ namespace VEF.Monsters
                 MonsterAttributeUtility.AddAttribute(comp, chosen);
             }
         }
-
-
-
-    
-
     }
 }
