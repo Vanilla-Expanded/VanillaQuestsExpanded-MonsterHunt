@@ -38,6 +38,7 @@ namespace VEF.Monsters
         public RulePackDef nameMaker;
         public RulePackDef descriptionMaker;
         public RulePackDef descriptionMaker_Observations;
+        public bool useProceduralDescription = true;
 
         public CompProperties_MonsterWithAttributes()
         {

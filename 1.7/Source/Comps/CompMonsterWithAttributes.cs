@@ -83,10 +83,13 @@ namespace VEF.Monsters
                 MonsterAttributeUtility.SpawnRandomMonster(IntVec3.Zero, null, doPostSpawn: false, existingPawn: pawn);
                 attributesGenerated = true;
             }
-
-            MonsterNameUtility.EnsureName(this);
-            //Yeet the description 
-            _ = Description;
+            if (Props.useProceduralDescription)
+            {
+                MonsterNameUtility.EnsureName(this);
+                //Yeet the description 
+                _ = Description;
+            }
+            
         }
 
         public override void PostExposeData()

@@ -249,7 +249,7 @@ namespace VEF.Monsters
             const float horizontalPadding = 16f;
             const float verticalPadding = 8f;
 
-            string description = comp.Description;
+            string description = comp.Props.useProceduralDescription ? comp.Description : comp.parent.def.description;
 
             if (descriptionOwner != comp)
             {

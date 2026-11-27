@@ -10,7 +10,7 @@ namespace VEF.Monsters
     {
         public static void EnsureName(CompMonsterWithAttributes comp)
         {
-            if (comp.hasGeneratedName || comp.parent is not Pawn pawn)
+            if (comp.hasGeneratedName || comp.parent is not Pawn pawn || !comp.Props.useProceduralDescription)
             {
                 return;
             }

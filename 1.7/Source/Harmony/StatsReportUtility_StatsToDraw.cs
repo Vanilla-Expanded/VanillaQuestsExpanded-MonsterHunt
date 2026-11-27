@@ -15,9 +15,10 @@ namespace VEF.Monsters
             Pawn pawn = thing as Pawn;
             CompMonsterWithAttributes comp = pawn?.MonsterAttributes;
 
+           
             foreach (StatDrawEntry entry in __result)
             {
-                if (comp != null && entry.category == StatCategoryDefOf.BasicsImportant && entry.DisplayPriorityWithinCategory == 99999)
+                if (comp != null && comp.Props.useProceduralDescription && entry.category == StatCategoryDefOf.BasicsImportant && entry.DisplayPriorityWithinCategory == 99999)
                 {
                     entry.SetReportText(comp.Description);
                 }

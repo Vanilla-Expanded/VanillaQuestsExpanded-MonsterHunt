@@ -16,7 +16,7 @@ namespace VEF.Monsters
 
             foreach (StatDrawEntry entry in __result)
             {
-                if (comp != null && entry.category == StatCategoryDefOf.BasicsPawn && entry.DisplayPriorityWithinCategory == 4205)
+                if (comp != null && comp.Props.useProceduralDescription && entry.category == StatCategoryDefOf.BasicsPawn && entry.DisplayPriorityWithinCategory == 4205)
                 {
                     entry.SetReportText(comp.Description);
                 }
