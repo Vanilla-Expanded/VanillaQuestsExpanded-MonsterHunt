@@ -6,7 +6,7 @@ using Verse;
 
 namespace VEF.Monsters;
 
-/*[HarmonyPatch(typeof(StatDef), "PopulateMutableStats")]
+[HarmonyPatch(typeof(StatDef), "PopulateMutableStats")]
 public static class VEF_Monsters_StatDef_PopulateMutableStats
 {
     
@@ -37,4 +37,4 @@ public static class VEF_Monsters_StatDef_PopulateMutableStats
                 ___mutableStats.AddRange(mods.Select(mod => mod.stat));
         }
     }
-}*/
+}

@@ -201,6 +201,24 @@ namespace VEF.Monsters
                     }
                 }
             }
+            if (!conditionalStatAffecters.NullOrEmpty())
+            {
+                for (int num2 = 0; num2 < conditionalStatAffecters.Count; num2++)
+                {
+                    if (conditionalStatAffecters[num2].statFactors.NullOrEmpty())
+                    {
+                        continue;
+                    }
+                    for (int num3 = 0; num3 < conditionalStatAffecters[num2].statFactors.Count; num3++)
+                    {
+                        StatModifier statModifier2 = conditionalStatAffecters[num2].statFactors[num3];
+                        if (statModifier2.stat.CanShowWithLoadedMods())
+                        {
+                            AppendEffectLine(statModifier2.stat.LabelCap + " " + statModifier2.ToStringAsFactor + " (" + conditionalStatAffecters[num2].Label + ")");
+                        }
+                    }
+                }
+            }
 
             if (!statOffsets.NullOrEmpty())
             {
@@ -210,6 +228,25 @@ namespace VEF.Monsters
                     if (statModifier3.stat.CanShowWithLoadedMods())
                     {
                         AppendEffectLine(statModifier3.stat.LabelCap + " " + statModifier3.ValueToStringAsOffset);
+                    }
+                }
+            }
+
+            if (!conditionalStatAffecters.NullOrEmpty())
+            {
+                for (int num5 = 0; num5 < conditionalStatAffecters.Count; num5++)
+                {
+                    if (conditionalStatAffecters[num5].statOffsets.NullOrEmpty())
+                    {
+                        continue;
+                    }
+                    for (int num6 = 0; num6 < conditionalStatAffecters[num5].statOffsets.Count; num6++)
+                    {
+                        StatModifier statModifier4 = conditionalStatAffecters[num5].statOffsets[num6];
+                        if (statModifier4.stat.CanShowWithLoadedMods())
+                        {
+                            AppendEffectLine(statModifier4.stat.LabelCap + " " + statModifier4.ValueToStringAsOffset + " (" + conditionalStatAffecters[num5].Label.UncapitalizeFirst() + ")");
+                        }
                     }
                 }
             }
@@ -301,6 +338,41 @@ namespace VEF.Monsters
                     if (statModifier2.stat.CanShowWithLoadedMods())
                     {
                         yield return new StatDrawEntry(StatCategoryDefOf.CapacityEffects, statModifier2.stat.LabelCap, statModifier2.ToStringAsFactor, statModifier2.stat.description, 4070);
+                    }
+                }
+            }
+
+            if (!conditionalStatAffecters.NullOrEmpty())
+            {
+                for (int num2 = 0; num2 < conditionalStatAffecters.Count; num2++)
+                {
+                    if (conditionalStatAffecters[num2].statFactors.NullOrEmpty())
+                    {
+                        continue;
+                    }
+                    for (int num3 = 0; num3 < conditionalStatAffecters[num2].statFactors.Count; num3++)
+                    {
+                        StatModifier statModifier2 = conditionalStatAffecters[num2].statFactors[num3];
+                        if (statModifier2.stat.CanShowWithLoadedMods())
+                        {
+                            yield return new StatDrawEntry(StatCategoryDefOf.CapacityEffects, statModifier2.stat.LabelCap, statModifier2.ToStringAsFactor + " (" + conditionalStatAffecters[num2].Label + ")", statModifier2.stat.description, 4070);
+
+                        }
+                    }
+                }
+                for (int num5 = 0; num5 < conditionalStatAffecters.Count; num5++)
+                {
+                    if (conditionalStatAffecters[num5].statOffsets.NullOrEmpty())
+                    {
+                        continue;
+                    }
+                    for (int num6 = 0; num6 < conditionalStatAffecters[num5].statOffsets.Count; num6++)
+                    {
+                        StatModifier statModifier4 = conditionalStatAffecters[num5].statOffsets[num6];
+                        if (statModifier4.stat.CanShowWithLoadedMods())
+                        {
+                            yield return new StatDrawEntry(StatCategoryDefOf.CapacityEffects, statModifier4.stat.LabelCap, statModifier4.ToStringAsFactor + " (" + conditionalStatAffecters[num6].Label + ")", statModifier4.stat.description, 4070);
+                        }
                     }
                 }
             }

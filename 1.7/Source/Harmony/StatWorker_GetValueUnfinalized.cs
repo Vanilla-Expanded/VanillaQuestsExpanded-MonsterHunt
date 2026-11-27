@@ -16,7 +16,7 @@ namespace VEF.Monsters
             Pawn pawn = req.Thing as Pawn;
             if (pawn != null)
             {
-                if (pawn?.MonsterAttributes is CompMonsterWithAttributes comp)
+                if (pawn.MonsterAttributes is CompMonsterWithAttributes comp)
                 {
 
                     List<MonsterAttributeDef> attributeListForReading = comp.attributes;
@@ -47,7 +47,7 @@ namespace VEF.Monsters
                                     ConditionalStatAffecter conditionalStatAffecter = attributeListForReading[num].conditionalStatAffecters[i];
                                     if (conditionalStatAffecter.Applies(req))
                                     {
-                                        __result *= conditionalStatAffecter.statFactors.GetStatOffsetFromList(___stat);
+                                        __result *= conditionalStatAffecter.statFactors.GetStatFactorFromList(___stat);
                                     }
                                 }
                             }
