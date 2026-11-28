@@ -27,6 +27,8 @@ namespace VEF.Monsters
 
         public int attachmentAmount = 1;
 
+        public int essentialAttachmentAmount = 1;
+
         public string attributeName = "VQEMH_MonsterAttributes";
 
         public string attributeDesc = "VQEMH_MonsterAttributes_Desc";

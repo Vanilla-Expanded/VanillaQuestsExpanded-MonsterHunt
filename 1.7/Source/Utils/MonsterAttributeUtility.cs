@@ -229,6 +229,19 @@ namespace VEF.Monsters
                 }
             }
 
+            //Select essential attachment attributes
+            for (int i = 0; i < comp.Props.essentialAttachmentAmount; i++)
+            {
+                List<MonsterAttributeDef> possibleEssentialAttachmentInBudget = GetPossibleAttributes(comp, collatedTags, powerLevelBudget, x => x.category == InternalDefOf.VQEMH_EssentialAttachment);
+                if (possibleEssentialAttachmentInBudget.Count > 0)
+                {
+                    MonsterAttributeDef chosenEssentialAttachment = possibleEssentialAttachmentInBudget.RandomElementByWeight(x => x.commonality);
+                    AddAttribute(comp, chosenEssentialAttachment);
+                    collatedTags.AddRange(chosenEssentialAttachment.attributeTags);
+                    SpendBudget(ref powerLevelBudget, chosenEssentialAttachment);
+                }
+            }
+
             //Do the rest of the attributes, Attachment and Misc, in a loop, spending the remaining budget
             while (powerLevelBudget > 0 && comp.attributes.Count < comp.Props.maxAmountOfAttributes)
             {

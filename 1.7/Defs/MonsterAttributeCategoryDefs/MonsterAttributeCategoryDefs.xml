@@ -27,6 +27,11 @@
 		<description>This represents wings or similar appendages.</description>
 	</VEF.Monsters.MonsterAttributeCategoryDef>
 	<VEF.Monsters.MonsterAttributeCategoryDef>
+		<defName>VQEMH_EssentialAttachment</defName>
+		<label>essential attachment</label>
+		<description>This represents other attachments that will always appear.</description>
+	</VEF.Monsters.MonsterAttributeCategoryDef>
+	<VEF.Monsters.MonsterAttributeCategoryDef>
 		<defName>VQEMH_Attachment</defName>
 		<label>attachment</label>
 		<description>This represents other attachments such as spikes, tentacles, etc.</description>

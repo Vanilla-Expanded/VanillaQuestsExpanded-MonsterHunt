@@ -15,6 +15,7 @@ namespace VEF.Monsters
         public static MonsterAttributeCategoryDef VQEMH_Tail;
         public static MonsterAttributeCategoryDef VQEMH_Leather;
         public static MonsterAttributeCategoryDef VQEMH_Wings;
+        public static MonsterAttributeCategoryDef VQEMH_EssentialAttachment;
         public static MonsterAttributeCategoryDef VQEMH_Attachment;
         public static MonsterAttributeCategoryDef VQEMH_Misc;
 
