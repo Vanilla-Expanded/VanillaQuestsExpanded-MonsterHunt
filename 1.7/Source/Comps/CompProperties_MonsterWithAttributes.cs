@@ -11,10 +11,14 @@ namespace VEF.Monsters
     {
         public MonsterAttributeDef forcedBodyAttribute;
 
+        public List<MonsterAttributeDef> forcedAttributes = new List<MonsterAttributeDef>();
+
         public List<string> partsPacks;
 
         public int maxAmountOfAttributes = 12;
-    
+
+        public IntRange powerLevelBudget = new IntRange(0, 30);
+
         public bool goManhunterOnSpawn = true;
 
         public int headAmount = 1;

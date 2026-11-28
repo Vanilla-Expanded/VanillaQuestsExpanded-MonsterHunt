@@ -81,21 +81,24 @@ namespace VEF.Monsters
             Rect rect2 = rect;
             Rect position = rect2.ContractedBy(10f);
             GUI.BeginGroup(position);
+
             float num = Text.LineHeight * 3f;
             float descriptionHeight = 145f;
             float spacing = 6f;
 
-            Rect rect3 = new Rect(0f, 0f, position.width, position.height - num - descriptionHeight - spacing * 2f - 12f);
+            float attributeHeight = position.height - num - descriptionHeight - spacing * 2f - 12f;
+
+            Rect rect3 = new Rect(0f, 0f, position.width, attributeHeight);
             DrawMonsterAttributeSections(rect3, target, comp, ref scrollPosition);
 
-            Rect descriptionRect = new Rect(0f, rect3.yMax + spacing, position.width, descriptionHeight);
+            Rect descriptionRect = new Rect(0f, rect3.yMax + spacing, position.width,
+                position.height - rect3.yMax - num - spacing - 12f);
             DrawMonsterDescription(descriptionRect, comp);
 
             Rect rect4 = new Rect(0f, descriptionRect.yMax + spacing, position.width - 140f - 4f, num);
-            rect4.yMax = descriptionRect.yMax + num + spacing;
 
             Rect rect5 = new Rect(0f, descriptionRect.yMax + spacing, position.width - 440f, num);
-            TryDrawPowerLevel(rect5, totalPowerLevel,comp);
+            TryDrawPowerLevel(rect5, totalPowerLevel, comp);
 
             Text.Anchor = TextAnchor.UpperLeft;
             Rect rect6 = new Rect(rect5.xMax, descriptionRect.yMax + spacing, 250f, num);
