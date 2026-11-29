@@ -100,8 +100,14 @@ namespace VEF.Monsters
 
             var cells = new List<IntVec3>();
             foreach (var candidate in GenRadial.RadialCellsAround(cell, 1.7f * scale, true))
+            {
                 if (candidate.InBounds(map) && !candidate.Filled(map))
+                {
                     cells.Add(candidate);
+                }
+                    
+            }
+                
             int count = Mathf.Min(8, cells.Count);
             for (int i = 0; i < count; i++)
             {
@@ -136,7 +142,7 @@ namespace VEF.Monsters
             CreateFleck(map, data);
         }
 
-        private static void Decal(Map map, FleckDef def, Vector3 position, float scale, float angle)
+        public static void Decal(Map map, FleckDef def, Vector3 position, float scale, float angle)
         {
             var data = FleckMaker.GetDataStatic(position, map, def, scale);
             data.rotation = angle;

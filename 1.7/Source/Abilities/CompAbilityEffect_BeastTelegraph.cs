@@ -1,7 +1,10 @@
 using RimWorld;
+using System.Collections.Generic;
 using UnityEngine;
 using VEF.AnimalBehaviours;
 using Verse;
+using Verse.Noise;
+using static UnityEngine.GraphicsBuffer;
 
 namespace VEF.Monsters
 {
@@ -18,6 +21,8 @@ namespace VEF.Monsters
         public bool lockTargetTile = true;
         public bool tailSwish;
         public bool groundCracks;
+        public FleckDef finalAbilityFleck;
+        public int finalFleckRadius = 3;
 
         public CompProperties_MonsterTelegraph()
         {
@@ -54,10 +59,16 @@ namespace VEF.Monsters
             if (stance != trackedStance)
             {
                 if (Props.lockTargetTile)
+                {
                     MonsterAbilityTargeting.LockWarmupTarget((Verb_CastAbility)parent.verb);
+                }
+                    
                 DestroyMotes();
                 if (warmupStartedTick != stance.startedTick || warmupDurationTicks <= 0)
+                {
                     warmupDurationTicks = Mathf.Max(1, stance.ticksLeft + Find.TickManager.TicksGame - stance.startedTick);
+                }
+                    
                 warmupStartedTick = stance.startedTick;
                 trackedStance = stance;
             }
@@ -129,9 +140,38 @@ namespace VEF.Monsters
         public override void Apply(LocalTargetInfo target, LocalTargetInfo dest)
         {
             if (Props.tailSwish)
+            {
                 MonsterAbilityEffects.TailImpact(this, target);
+            }
+                
             Cleanup();
+            if (Props.finalAbilityFleck != null)
+            {
+                DoExtraFinalMotes(target);
+            }
+            
+           
             base.Apply(target, dest);
+        }
+
+        public void DoExtraFinalMotes(LocalTargetInfo target)
+        {
+            var cells = new List<IntVec3>();
+            foreach (var candidate in GenRadial.RadialCellsAround(((IntVec3)target), 3, true))
+            {
+                if (candidate.InBounds(parent.pawn.Map) && !candidate.Filled(parent.pawn.Map))
+                {
+                    cells.Add(candidate);
+                }
+            }
+            int count = Mathf.Min(8, cells.Count);
+            for (int i = 0; i < count; i++)
+            {
+                int pick = Rand.Range(i, cells.Count);
+                (cells[i], cells[pick]) = (cells[pick], cells[i]);
+                MonsterAbilityEffects.Decal(parent.pawn.Map, Props.finalAbilityFleck, cells[i].ToVector3Shifted() + Gen.RandomHorizontalVector(0.15f), Rand.Range(0.8f, 1.3f) * Props.finalFleckRadius, Rand.Range(0f, 360f));
+            }
+
         }
 
         private void Cleanup()
@@ -140,6 +180,7 @@ namespace VEF.Monsters
             trackedStance = null;
             warmupStartedTick = -1;
             warmupDurationTicks = 0;
+           
         }
 
         private void DestroyMotes()

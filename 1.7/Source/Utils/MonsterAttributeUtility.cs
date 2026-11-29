@@ -173,19 +173,7 @@ namespace VEF.Monsters
             collatedTags.AddRange(comp.Props.forcedBodyAttribute.attributeTags);
             SpendBudget(ref powerLevelBudget, comp.Props.forcedBodyAttribute);
 
-            //Add the forced attributes if there are any, and respecting the exclusion and prerequisites of the body (which is the only part present at this point)
-            foreach (MonsterAttributeDef forcedAttribute in comp.Props.forcedAttributes)
-            {
-                if (forcedAttribute.exclusionTags.ContainsAny(collatedTags))
-                    continue;
-
-                if (!collatedTags.ContainsAll(forcedAttribute.prerequisiteTags))
-                    continue;
-
-                AddAttribute(comp, forcedAttribute);
-                collatedTags.AddRange(forcedAttribute.attributeTags);
-                SpendBudget(ref powerLevelBudget, forcedAttribute);
-            }
+            
 
             //Select head attribute
             for (int i = 0; i < comp.Props.headAmount; i++)
@@ -247,6 +235,20 @@ namespace VEF.Monsters
                     collatedTags.AddRange(chosenEssentialAttachment.attributeTags);
                     SpendBudget(ref powerLevelBudget, chosenEssentialAttachment);
                 }
+            }
+
+            //Add the forced attributes if there are any, and respecting the exclusion and prerequisites of the parts added so far
+            foreach (MonsterAttributeDef forcedAttribute in comp.Props.forcedAttributes)
+            {
+                if (forcedAttribute.exclusionTags.ContainsAny(collatedTags))
+                    continue;
+
+                if (!collatedTags.ContainsAll(forcedAttribute.prerequisiteTags))
+                    continue;
+
+                AddAttribute(comp, forcedAttribute);
+                collatedTags.AddRange(forcedAttribute.attributeTags);
+                SpendBudget(ref powerLevelBudget, forcedAttribute);
             }
 
             //Do the rest of the attributes, Attachment and Misc, in a loop, spending the remaining budget

@@ -194,7 +194,7 @@
 		<cooldownTicksRange>5000</cooldownTicksRange>
 		<verbProperties>
 			<verbClass>VEF.AnimalBehaviours.Verb_CastAbilityCharge</verbClass>
-			<meleeDamageBaseAmount>10</meleeDamageBaseAmount>
+			<meleeDamageBaseAmount>10</meleeDamageBaseAmount><!-- This acts as a damage multiplier -->
 			<flightEffecterDef>VQEMH_ChargeTrail</flightEffecterDef>
 			<violent>true</violent>
 			<forceNormalTimeSpeed>false</forceNormalTimeSpeed>
