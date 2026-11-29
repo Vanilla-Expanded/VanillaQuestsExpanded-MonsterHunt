@@ -27,7 +27,7 @@
 			<VQEMH_HungerRateFactor>1.2</VQEMH_HungerRateFactor>
 		</statFactors>
 		<statOffsets>
-			<MeleeHitChance>0.05</MeleeHitChance>
+			<MeleeHitChance>5</MeleeHitChance>
 			<PainShockThreshold>0.1</PainShockThreshold>
 		</statOffsets>
 		<hediffToAdd>VQEMH_CanineHead</hediffToAdd>
