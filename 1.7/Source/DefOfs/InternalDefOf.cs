@@ -30,7 +30,7 @@ namespace VEF.Monsters
         public static ThingDef VQEMH_Mote_TailSwish;
         public static ThingDef VQEMH_Mote_TailDistortion;
 
-        public static PawnRenderNodeTagDef Root;
+        public static PawnRenderNodeTagDef Body;
 
         public static FleckDef VQEMH_DirtShot;
         public static FleckDef VQEMH_TailDirtShot;

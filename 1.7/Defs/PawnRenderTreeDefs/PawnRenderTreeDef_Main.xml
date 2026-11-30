@@ -8,7 +8,7 @@
 			<children>
 				<li Class="VEF.Monsters.PawnRenderNodeProperties_MonsterGraphics">
 					<debugLabel>Body Outline</debugLabel>
-					<tagDef>Root</tagDef>
+					<tagDef>Body</tagDef>
 					<useRottenColor>true</useRottenColor>
 					<nodeClass>VEF.Monsters.PawnRenderNode_MonsterGraphics</nodeClass>
 					<category>VQEMH_Body</category>

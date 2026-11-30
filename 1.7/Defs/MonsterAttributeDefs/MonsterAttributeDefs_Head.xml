@@ -149,6 +149,10 @@
 			<MeleeCooldownFactor>0.9</MeleeCooldownFactor>
 			<VQEMH_HungerRateFactor>1.15</VQEMH_HungerRateFactor>
 		</statFactors>
+		<soundWounded>Pawn_Chick_Call</soundWounded>
+		<soundDeath>Pawn_Chick_Call</soundDeath>
+		<soundCall>Pawn_Chick_Call</soundCall>
+		<soundAngry>Pawn_Chick_Call</soundAngry>
 		<statOffsets>
 			<ArmorRating_Blunt>-0.05</ArmorRating_Blunt>
 		</statOffsets>

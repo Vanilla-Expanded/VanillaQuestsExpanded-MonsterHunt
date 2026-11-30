@@ -107,6 +107,11 @@ namespace VEF.Monsters
         public List<WorkTypeDef> unlockedWorkTypes;
         public List<WorkGiverDef> unlockedWorkGivers;
 
+        public SoundDef soundWounded;
+        public SoundDef soundDeath;
+        public SoundDef soundCall;
+        public SoundDef soundAngry;
+
         public override IEnumerable<string> ConfigErrors()
         {
             foreach (string item in base.ConfigErrors())
