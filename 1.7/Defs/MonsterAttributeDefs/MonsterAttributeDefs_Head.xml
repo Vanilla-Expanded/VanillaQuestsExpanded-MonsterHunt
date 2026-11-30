@@ -31,6 +31,10 @@
 			<PainShockThreshold>0.1</PainShockThreshold>
 		</statOffsets>
 		<hediffToAdd>VQEMH_CanineHead</hediffToAdd>
+		<soundWounded>Pawn_Dog_Injured</soundWounded>
+		<soundDeath>Pawn_Dog_Death</soundDeath>
+		<soundCall>Pawn_Dog_Call</soundCall>
+		<soundAngry>Pawn_Dog_Angry</soundAngry>
 		<symbolPacks>
 			<adjectives>
 				<li>furious</li>
@@ -92,6 +96,10 @@
 			<PainShockThreshold>0.15</PainShockThreshold>
 		</statOffsets>
 		<hediffToAdd>VQEMH_BoarHead</hediffToAdd>
+		<soundWounded>Pawn_Wildboar_Wounded</soundWounded>
+		<soundDeath>Pawn_Wildboar_Death</soundDeath>
+		<soundCall>Pawn_Wildboar_Call</soundCall>
+		<soundAngry>Pawn_Wildboar_Angry</soundAngry>
 		<symbolPacks>
 			<adjectives>
 				<li>tusked</li>
@@ -149,10 +157,10 @@
 			<MeleeCooldownFactor>0.9</MeleeCooldownFactor>
 			<VQEMH_HungerRateFactor>1.15</VQEMH_HungerRateFactor>
 		</statFactors>
-		<soundWounded>Pawn_Chick_Call</soundWounded>
-		<soundDeath>Pawn_Chick_Call</soundDeath>
-		<soundCall>Pawn_Chick_Call</soundCall>
-		<soundAngry>Pawn_Chick_Call</soundAngry>
+		<soundWounded>Pawn_Chicken_Wounded</soundWounded>
+		<soundDeath>Pawn_Chicken_Death</soundDeath>
+		<soundCall>Pawn_Chicken_Call</soundCall>
+		<soundAngry>Pawn_Chicken_Angry</soundAngry>
 		<statOffsets>
 			<ArmorRating_Blunt>-0.05</ArmorRating_Blunt>
 		</statOffsets>
@@ -279,6 +287,10 @@
 		<statOffsets>
 			<PainShockThreshold>0.15</PainShockThreshold>
 		</statOffsets>
+		<soundWounded>Pawn_Bear_Injured</soundWounded>
+		<soundDeath>Pawn_Bear_Death</soundDeath>
+		<soundCall>Pawn_Bear_Call</soundCall>
+		<soundAngry>Pawn_Bear_Angry</soundAngry>
 		<hediffToAdd>VQEMH_UrsineHead</hediffToAdd>
 		<symbolPacks>
 			<adjectives>
@@ -336,6 +348,10 @@
 			<MeleeDamageFactor>1.1</MeleeDamageFactor>
 			<VQEMH_HungerRateFactor>1.2</VQEMH_HungerRateFactor>
 		</statFactors>
+		<soundWounded>Pawn_Iguana_Wounded</soundWounded>
+		<soundDeath>Pawn_Iguana_Death</soundDeath>
+		<soundCall>Pawn_Iguana_Call</soundCall>
+		<soundAngry>Pawn_Iguana_Angry</soundAngry>
 		<statOffsets>
 			<ArmorRating_Sharp>0.1</ArmorRating_Sharp>
 		</statOffsets>
@@ -392,6 +408,10 @@
 		<texturePath>Things/BodyParts/Heads/BeastHead_Stag</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Stag_Outline</outlinePath>
 		<shaderOverride>CutoutComplex</shaderOverride>
+		<soundWounded>Pawn_Elk_Wounded</soundWounded>
+		<soundDeath>Pawn_Elk_Death</soundDeath>
+		<soundCall>Pawn_Elk_Call</soundCall>
+		<soundAngry>Pawn_Elk_Angry</soundAngry>
 		<statFactors>
 			<MoveSpeed>1.1</MoveSpeed>
 			<MeleeCooldownFactor>0.95</MeleeCooldownFactor>
@@ -521,6 +541,10 @@
 			<VQEMH_HungerRateFactor>1.3</VQEMH_HungerRateFactor>
 		</statFactors>
 		<abilityToAdd>VQEMH_Charge</abilityToAdd>
+		<soundWounded>Pawn_Iguana_Wounded</soundWounded>
+		<soundDeath>Pawn_Iguana_Death</soundDeath>
+		<soundCall>Pawn_Iguana_Call</soundCall>
+		<soundAngry>Pawn_Iguana_Angry</soundAngry>
 		<statOffsets>
 			<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
 		</statOffsets>
@@ -575,6 +599,10 @@
 		<prerequisiteTags>
 			<li>Scaly</li>
 		</prerequisiteTags>
+		<soundWounded>Pawn_Cobra_Wounded</soundWounded>
+		<soundDeath>Pawn_Cobra_Death</soundDeath>
+		<soundCall>Pawn_Cobra_Call</soundCall>
+		<soundAngry>Pawn_Cobra_Angry</soundAngry>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Serpentine</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Serpentine_Outline</outlinePath>
 		<statFactors>
@@ -882,6 +910,10 @@
 			<VQEMH_HungerRateFactor>1.15</VQEMH_HungerRateFactor>
 			<MoveSpeed>1.1</MoveSpeed>
 		</statFactors>
+		<soundWounded>Pawn_Cat_Injured</soundWounded>
+          <soundDeath>Pawn_Cat_Death</soundDeath>
+          <soundCall>Pawn_Cat_Call</soundCall>
+          <soundAngry>Pawn_Cat_Angry</soundAngry>
 		<statOffsets>
 			<MeleeDodgeChance>10</MeleeDodgeChance>
 			<MeleeHitChance>5</MeleeHitChance>
@@ -943,6 +975,10 @@
 		<texturePath>Things/BodyParts/Heads/BeastHead_Ram</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Ram_Outline</outlinePath>
 		<shaderOverride>CutoutComplex</shaderOverride>
+		<soundWounded>Pawn_Goat_Wounded</soundWounded>
+		<soundDeath>Pawn_Goat_Death</soundDeath>
+		<soundCall>Pawn_Goat_Call</soundCall>
+		<soundAngry>Pawn_Goat_Angry</soundAngry>
 		<statFactors>
 			<VQEMH_HungerRateFactor>1.2</VQEMH_HungerRateFactor>
 			<MeleeCooldownFactor>1.1</MeleeCooldownFactor>
@@ -1018,6 +1054,10 @@
 			<ArmorRating_Blunt>0.15</ArmorRating_Blunt>
 			<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
 		</statOffsets>
+		<soundWounded>Pawn_Rhinoceros_Wounded</soundWounded>
+		<soundDeath>Pawn_Rhinoceros_Death</soundDeath>
+		<soundCall>Pawn_Rhinoceros_Call</soundCall>
+		<soundAngry>Pawn_Rhinoceros_Angry</soundAngry>
 		<hediffToAdd>VQEMH_RhinoHead</hediffToAdd>
 		<abilityToAdd>VQEMH_Charge</abilityToAdd>
 		<symbolPacks>
@@ -1068,6 +1108,10 @@
 		<prerequisiteTags>
 			<li>Furry</li>
 		</prerequisiteTags>
+		<soundWounded>Pawn_Cat_Injured</soundWounded>
+          <soundDeath>Pawn_Cat_Death</soundDeath>
+          <soundCall>Pawn_Cat_Call</soundCall>
+          <soundAngry>Pawn_Cat_Angry</soundAngry>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Sabretooth</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Sabretooth_Outline</outlinePath>
 		<shaderOverride>CutoutComplex</shaderOverride>
@@ -1193,6 +1237,10 @@
 		<exclusionTags>
 			<li>Limbless</li>
 		</exclusionTags>
+		<soundCall>Pawn_Thrumbo_Call</soundCall>
+		<soundAngry>Pawn_Thrumbo_Angry</soundAngry>
+		<soundWounded>Pawn_Thrumbo_Pain</soundWounded>
+		<soundDeath>Pawn_Thrumbo_Death</soundDeath>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Thrumbo</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Thrumbo_Outline</outlinePath>
 		<shaderOverride>CutoutComplex</shaderOverride>
@@ -1271,6 +1319,10 @@
 			<ToxicResistance>0.25</ToxicResistance>
 			<ArmorRating_Blunt>-0.1</ArmorRating_Blunt>
 		</statOffsets>
+		<soundWounded>Pawn_Cobra_Wounded</soundWounded>
+		<soundDeath>Pawn_Cobra_Death</soundDeath>
+		<soundCall>Pawn_Cobra_Call</soundCall>
+		<soundAngry>Pawn_Cobra_Angry</soundAngry>
 		<hediffToAdd>VQEMH_ViperHead</hediffToAdd>
 		<symbolPacks>
 			<adjectives>
