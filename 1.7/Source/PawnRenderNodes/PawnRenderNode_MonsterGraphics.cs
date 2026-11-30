@@ -143,7 +143,7 @@ namespace VEF.Monsters
 
             PawnKindLifeStage curKindLifeStage = pawn.ageTracker.CurKindLifeStage;
             Graphic OGgraphic = pawn.ageTracker.CurKindLifeStage.bodyGraphicData.Graphic;
-            float extraOutlineScale = Props.tagDef == InternalDefOf.Body ? pawn.GetCachePrePatched().bodyRenderSize : 1;
+            float extraOutlineScale = Props.tagDef == InternalDefOf.Body ? pawn.ScalingData().bodyRenderSize : 1;
 
             Graphic graphic = GraphicDatabase.Get<Graphic_Multi>(partGraphic, cachedShader != null ? cachedShader.Shader : OGgraphic.Shader, PartScale(pawn) * OGgraphic.drawSize* extraOutlineScale, PartColor(pawn));
             if ((pawn.Dead || (pawn.IsMutant && pawn.mutant.Def.useCorpseGraphics)) && curKindLifeStage.corpseGraphicData != null)

@@ -94,7 +94,8 @@ namespace VEF.Monsters
                         foreach (MonsterAttributeDef attribute in new[] { body, head, leather, tail, wings })
                             MonsterAttributeUtility.AddAttribute(comp, attribute);
                         comp.cachedLeatherColor = new Color(0.8f, 0.8f, 0.8f);
-                        PawnDataCache.GetPawnDataCache(pawn, true);
+                        pawn.ScalingData();
+                        //PawnDataCache.GetPawnDataCache(pawn, true);
                     }
                 }
             }

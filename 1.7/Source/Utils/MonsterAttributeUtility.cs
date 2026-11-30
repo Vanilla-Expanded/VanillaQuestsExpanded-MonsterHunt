@@ -282,11 +282,13 @@ namespace VEF.Monsters
                 {
                     PostPawnSpawn(pawn);
                 }
-                PawnDataCache.GetPawnDataCache(pawn, true);
+                pawn.ScalingData();
+                //PawnDataCache.GetPawnDataCache(pawn, true);
             }
             else
             {
-                PawnDataCache.GetPawnDataCache(existingPawn, true);
+                existingPawn.ScalingData();
+                //PawnDataCache.GetPawnDataCache(existingPawn, true);
             }
         }
 

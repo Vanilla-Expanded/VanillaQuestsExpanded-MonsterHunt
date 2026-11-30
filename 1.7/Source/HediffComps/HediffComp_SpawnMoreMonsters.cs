@@ -49,8 +49,8 @@ namespace VEF.Monsters
                         summonComp.attributesGenerated = true;
                         GenSpawn.Spawn(summon, CellFinder.StandableCellNear(this.parent.pawn.Position, this.parent.pawn.Map, 4f), this.parent.pawn.Map);
                         MonsterAttributeUtility.PostPawnSpawn(summon);
-                        
-                        PawnDataCache.GetPawnDataCache(summon, true);
+                        summon.ScalingData();
+                        //PawnDataCache.GetPawnDataCache(summon, true);
                     }
                     
                     summonOnce = false;
