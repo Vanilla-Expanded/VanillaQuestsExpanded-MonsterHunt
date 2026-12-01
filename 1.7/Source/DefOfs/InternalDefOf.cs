@@ -41,6 +41,7 @@ namespace VEF.Monsters
         public static FleckDef VQEMH_LandingShockwave;
         public static FleckDef VQEMH_FlightWake;
 
+        public static JobDef VQEMH_MonsterHunt;
 
         static InternalDefOf()
 		{

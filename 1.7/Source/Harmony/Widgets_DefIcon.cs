@@ -1,10 +1,10 @@
 ﻿using HarmonyLib;
 using RimWorld;
 using UnityEngine;
-using VEF.Monsters;
+
 using Verse;
 
-namespace VEF.AnimalGenes
+namespace VEF.Monsters
 {
 
     [HarmonyPatch(typeof(Widgets))]
