@@ -1,5 +1,6 @@
 ﻿using System.Collections.Generic;
 using Verse;
+using Verse.Grammar;
 
 namespace VEF.Monsters
 {
@@ -13,6 +14,8 @@ namespace VEF.Monsters
         public List<string> adjectives;
 
         public List<string> traits;
+
+        public RulePack descriptionRules;
 
 
     }

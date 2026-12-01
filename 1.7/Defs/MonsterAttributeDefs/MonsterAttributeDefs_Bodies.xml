@@ -58,6 +58,15 @@
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.66</tailAttachmentScale>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its four-legged frame supports long, ground-covering strides.</li>
+					<li>AttributeWitness->that it bounded forward on four powerful legs.</li>
+					<li>AttributeState->built for pursuit, with a muscular torso carried on four strong legs.</li>
+					<li>AttributeCapability->cover ground in long bounds and rake opponents with its forepaws.</li>
+					<li>AttributeStandalone->Broad paws and a lean canine frame give its movements a predatory rhythm.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>furious</li>
 				<li>predatory</li>
@@ -144,6 +153,15 @@
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.66</tailAttachmentScale>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its heavy forequarters support powerful claw strikes.</li>
+					<li>AttributeWitness->that it lumbered forward behind massive shoulders.</li>
+					<li>AttributeState->broad across the shoulders and heavily built through the forequarters.</li>
+					<li>AttributeCapability->put the weight of its bear-like frame behind powerful claw strikes.</li>
+					<li>AttributeStandalone->Enormous clawed paws support a thick torso beneath its heavy coat.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>hulking</li>
 				<li>brutish</li>
@@ -230,6 +248,15 @@
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.66</tailAttachmentScale>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its immense mass is supported by pillar-like legs.</li>
+					<li>AttributeWitness->that its footsteps shook the ground beneath it.</li>
+					<li>AttributeState->immense, with a towering torso balanced on pillar-like legs.</li>
+					<li>AttributeCapability->bring its great hooves down with bone-crushing force.</li>
+					<li>AttributeStandalone->Every step places an extraordinary weight behind its broad, heavy hooves.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>colossal</li>
 				<li>titanic</li>
@@ -327,6 +354,15 @@
 			</li>
 		</wingAttachmentPoints>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its long legs provide rapid ground movement.</li>
+					<li>AttributeWitness->that it pursued its quarry with long bounding strides.</li>
+					<li>AttributeState->feathered and long-legged, with a frame suited to rapid ground movement.</li>
+					<li>AttributeCapability->race after prey and strike with its powerful taloned feet.</li>
+					<li>AttributeStandalone->Long legs carry its feathered torso in swift, bounding strides.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>striding</li>
 				<li>feathered</li>
@@ -413,6 +449,15 @@
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.66</tailAttachmentScale>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its shaggy frame supports oversized claw-bearing forelimbs.</li>
+					<li>AttributeWitness->that it dragged enormous curved claws through the dirt.</li>
+					<li>AttributeState->shaggy and ponderous, with oversized claws hanging from its forelimbs.</li>
+					<li>AttributeCapability->tear into nearby enemies with its enormous curved claws.</li>
+					<li>AttributeStandalone->A heavy coat hangs around a broad frame built to endure punishment.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>shaggy</li>
 				<li>hulking</li>
@@ -499,6 +544,15 @@
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.66</tailAttachmentScale>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its muscular hindquarters support swift, agile movement.</li>
+					<li>AttributeWitness->that it moved with the low, fluid stride of a great cat.</li>
+					<li>AttributeState->lean and muscular, with the low stance of a hunting cat.</li>
+					<li>AttributeCapability->close the distance quickly before striking with its clawed forepaws.</li>
+					<li>AttributeStandalone->Powerful hindquarters drive the fluid stride of its feline body.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>leonine</li>
 				<li>regal</li>
@@ -585,6 +639,15 @@
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.66</tailAttachmentScale>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its sprawling legs support a heavily armoured torso.</li>
+					<li>AttributeWitness->that it crawled forward on thick, spreading legs.</li>
+					<li>AttributeState->low to the ground, with a broad scaled torso and spreading legs.</li>
+					<li>AttributeCapability->brace its heavy frame on splayed limbs and strike with its claws.</li>
+					<li>AttributeStandalone->Thick scales cover the sprawling body of an oversized monitor-like predator.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>reptilian</li>
 				<li>scaled</li>
@@ -652,6 +715,15 @@
 		</headAttachmentPoints>
 		<headAttachmentScale>0.66</headAttachmentScale>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its limbless body moves through muscular undulation.</li>
+					<li>AttributeWitness->that it slithered forward in great muscular waves.</li>
+					<li>AttributeState->limbless, with a long body packed with powerful muscles.</li>
+					<li>AttributeCapability->drive its heavy coils against an enemy with crushing force.</li>
+					<li>AttributeStandalone->Waves of muscle travel along its length as it slides across the ground.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>serpentine</li>
 				<li>coiling</li>
@@ -738,6 +810,15 @@
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.66</tailAttachmentScale>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its broad torso provides substantial resistance to blunt impacts.</li>
+					<li>AttributeWitness->that it advanced with a barrel chest and massive forelimbs.</li>
+					<li>AttributeState->barrel-chested and heavily furred, with massive weight over its forelimbs.</li>
+					<li>AttributeCapability->weather heavy impacts and answer with forceful blows from its paws.</li>
+					<li>AttributeStandalone->A broad back and thick shoulders give its furry body a squat, imposing outline.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>bulky</li>
 				<li>broad-shouldered</li>
@@ -821,6 +902,15 @@
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.66</tailAttachmentScale>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its raised chest is supported by long legs.</li>
+					<li>AttributeWitness->that it stood high above the ground on four long legs.</li>
+					<li>AttributeState->high-chested, with its torso raised above four long supporting legs.</li>
+					<li>AttributeCapability->stamp at nearby threats with its powerful front hooves.</li>
+					<li>AttributeStandalone->Its elevated shoulders give this four-legged creature an unusually upright silhouette.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>upright</li>
 				<li>towering</li>
@@ -902,6 +992,15 @@
 		</tailAttachmentPoints>
 		<tailAttachmentScale>0.66</tailAttachmentScale>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its long coat provides substantial insulation against cold.</li>
+					<li>AttributeWitness->that its coat dragged close to the ground.</li>
+					<li>AttributeState->low-slung and almost hidden beneath long, hanging fur.</li>
+					<li>AttributeCapability->retain warmth beneath its dense coat and strike quickly with its claws.</li>
+					<li>AttributeStandalone->Long fur trails close to the ground beneath its low, compact torso.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>shaggy</li>
 				<li>woolly</li>

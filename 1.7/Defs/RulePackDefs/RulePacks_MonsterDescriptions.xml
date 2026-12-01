@@ -1,282 +1,167 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-  <!-- One factual sentence per section; hide and tail share a sentence.
-       Miscellaneous traits occupy at most two sentences. No introductory or closing filler. -->
+  <!-- The generator consumes each attribute once, either as an adjective, a sentence,
+       or a noun phrase in the final list. Each slot contains complete sentences.
+       At seven or more attributes, three or four narrative sentences precede the list. -->
   <RulePackDef>
     <defName>VQEMH_MonsterDescription</defName>
     <include>
-      <li>VQEMH_MonsterDescription_Openings</li>
-      <li>VQEMH_MonsterDescription_Sections</li>
-      <li>VQEMH_MonsterDescription_Closings</li>
-      <li>VQEMH_MonsterDescription_Lexicon</li>
+      <li>VQEMH_MonsterDescription_Beginnings</li>
     </include>
     <rulePack>
       <rulesStrings>
-        <li>r_description->[BodySentence] [HeadSentence] [SurfaceSentence] [AttachmentSentence] [WingsSentence] [MiscSentences] [DetailSentence]</li>
-        <li>r_description->[BodySentence] [SurfaceSentence] [HeadSentence] [AttachmentSentence] [WingsSentence] [MiscSentences] [DetailSentence]</li>
-        <li>r_description->[BodySentence] [HeadSentence] [AttachmentSentence] [WingsSentence] [SurfaceSentence] [MiscSentences] [DetailSentence]</li>
-        <li>r_description->[BodySentence] [SurfaceSentence] [AttachmentSentence] [WingsSentence] [HeadSentence] [MiscSentences] [DetailSentence]</li>
-        <li>r_description->[BodySentence] [HeadSentence] [SurfaceSentence] [MiscSentences] [AttachmentSentence] [WingsSentence] [DetailSentence]</li>
-        <li>r_description->[BodySentence] [SurfaceSentence] [HeadSentence] [MiscSentences] [AttachmentSentence] [WingsSentence] [DetailSentence]</li>
-        <li>r_description->[BodySentence] [AttachmentSentence] [WingsSentence] [HeadSentence] [SurfaceSentence] [DetailSentence] [MiscSentences]</li>
-        <li>r_description->[BodySentence] [MiscSentences] [SurfaceSentence] [HeadSentence] [AttachmentSentence] [WingsSentence] [DetailSentence]</li>
-        <li>r_description->[BodySentence] [HeadSentence] [MiscSentences] [SurfaceSentence] [AttachmentSentence] [WingsSentence] [DetailSentence]</li>
-        <li>r_description->[BodySentence] [AttachmentSentence] [WingsSentence] [SurfaceSentence] [HeadSentence] [MiscSentences] [DetailSentence]</li>
-        <li>r_description(HasHead==true)->[NamedHeadSentence] [BodyContinuation] [SurfaceSentence] [AttachmentSentence] [WingsSentence] [DetailSentence] [MiscSentences]</li>
-        <li>r_description(HasHead==true)->[NamedHeadSentence] [SurfaceSentence] [BodyContinuation] [MiscSentences] [AttachmentSentence] [WingsSentence] [DetailSentence]</li>
-        <li>r_description(HasHead==true)->[NamedHeadSentence] [BodyContinuation] [AttachmentSentence] [WingsSentence] [SurfaceSentence] [MiscSentences] [DetailSentence]</li>
-        <li>r_description(HasHead==true)->[NamedHeadSentence] [AttachmentSentence] [WingsSentence] [BodyContinuation] [SurfaceSentence] [DetailSentence] [MiscSentences]</li>
-        <li>r_description(HasLeather==true)->[NamedSurfaceSentence] [BodyContinuation] [HeadSentence] [AttachmentSentence] [WingsSentence] [MiscSentences] [DetailSentence]</li>
-        <li>r_description(HasLeather==true)->[NamedSurfaceSentence] [HeadSentence] [BodyContinuation] [MiscSentences] [AttachmentSentence] [WingsSentence] [DetailSentence]</li>
-        <li>r_description(HasLeather==true)->[NamedSurfaceSentence] [AttachmentSentence] [WingsSentence] [BodyContinuation] [HeadSentence] [DetailSentence] [MiscSentences]</li>
-        <li>r_description(HasLeather==true)->[NamedSurfaceSentence] [BodyContinuation] [AttachmentSentence] [WingsSentence] [HeadSentence] [MiscSentences] [DetailSentence]</li>
+        <li>r_description(HasAttributes==false)->Little is known about [MonsterName].</li>
+        <li>r_description(HasAttributes==true)->[OpeningSentence] [AttributeSentences] [RemainingTraitsSentence]</li>
+        <li>RemainingTraitsSentence(HasRemainingTraits==false)-></li>
+        <li>RemainingTraitsSentence(HasRemainingTraits==true)->[RemainingTraitsBeginning] [RemainingTraits].</li>
       </rulesStrings>
     </rulePack>
   </RulePackDef>
 
-  <!-- A brief source phrase preserves the scientific, oral, or field-report voice. -->
-  <RulePackDef>
-    <defName>VQEMH_MonsterDescription_Openings</defName>
-    <rulePack>
-      <rulesStrings>
-        <li>BodySentence(HasBody==false)-></li>
-        <li>BodySentence(HasBody==true,Voice==scientific)->[ScientificSource] describe [MonsterName] as [BodyDetails].</li>
-        <li>BodySentence(HasBody==true,Voice==scientific)->In [ScientificArchive], [MonsterName] is recorded as [BodyDetails].</li>
-        <li>BodySentence(HasBody==true,Voice==scientific)->The entry for [MonsterName] describes it as [BodyDetails].</li>
-        <li>BodySentence(HasBody==true,Voice==oral)->According to [TribalStories], [MonsterName] is [BodyDetails].</li>
-        <li>BodySentence(HasBody==true,Voice==oral)->In [TribalStories], [MonsterName] is remembered as [BodyDetails].</li>
-        <li>BodySentence(HasBody==true,Voice==oral)->[StoryTellers] describe [MonsterName] as [BodyDetails].</li>
-        <li>BodySentence(HasBody==true,Voice==field)->Scouts describe [MonsterName] as [BodyDetails].</li>
-        <li>BodySentence(HasBody==true,Voice==field)->The field report describes [MonsterName] as [BodyDetails].</li>
-        <li>BodySentence(HasBody==true,Voice==field)->Observers recognize [MonsterName] as [BodyDetails].</li>
-        <li>BodySentence(HasBody==true,Voice==scientific)->The specimen called [MonsterName] is [BodyDetails].</li>
-        <li>BodySentence(HasBody==true,Voice==scientific)->A survey in [ScientificArchive] describes [MonsterName] as [BodyDetails].</li>
-        <li>BodySentence(HasBody==true,Voice==scientific)->[MonsterName] is [BodyDetails], according to [ScientificSource].</li>
-        <li>BodySentence(HasBody==true,Voice==oral)->[MonsterName] is [BodyDetails], if [TribalStories] can be believed.</li>
-        <li>BodySentence(HasBody==true,Voice==oral)->[StoryTellers] remember [MonsterName] as [BodyDetails].</li>
-        <li>BodySentence(HasBody==true,Voice==oral)->The beast called [MonsterName] is [BodyDetails] in [TribalStories].</li>
-        <li>BodySentence(HasBody==true,Voice==field)->[MonsterName] is [BodyDetails]; those features recur in the scouts' sketches.</li>
-        <li>BodySentence(HasBody==true,Voice==field)->The animal identified as [MonsterName] is [BodyDetails].</li>
-        <li>BodySentence(HasBody==true,Voice==field)->By the scouts' account, [MonsterName] is [BodyDetails].</li>
-
-        <li>BodyContinuation(HasBody==false)-></li>
-        <li>BodyContinuation(HasBody==true,Voice==scientific)->The specimen itself is [BodyDetails].</li>
-        <li>BodyContinuation(HasBody==true,Voice==scientific)->Its overall form is described as [BodyDetails].</li>
-        <li>BodyContinuation(HasBody==true,Voice==oral)->The creature itself is [BodyDetails], according to [StoryTellers].</li>
-        <li>BodyContinuation(HasBody==true,Voice==oral)->The same tales describe the beast as [BodyDetails].</li>
-        <li>BodyContinuation(HasBody==true,Voice==field)->The animal itself is [BodyDetails].</li>
-        <li>BodyContinuation(HasBody==true,Voice==field)->The rest of the field sketch shows a creature described as [BodyDetails].</li>
-
-        <li>NamedHeadSentence(Voice==scientific)->[ScientificSource] identify [MonsterName] by its [HeadTraits].</li>
-        <li>NamedHeadSentence(Voice==scientific)->The head of [MonsterName] is notable for its [HeadTraits].</li>
-        <li>NamedHeadSentence(Voice==scientific)->An examination of [MonsterName]'s head reveals its [HeadTraits].</li>
-        <li>NamedHeadSentence(Voice==oral)->In [TribalStories], [MonsterName] is known for its [HeadTraits].</li>
-        <li>NamedHeadSentence(Voice==oral)->[StoryTellers] remember the [HeadTraits] of [MonsterName]'s head.</li>
-        <li>NamedHeadSentence(Voice==oral)->Ask about [MonsterName], and [StoryTellers] begin with its [HeadTraits].</li>
-        <li>NamedHeadSentence(Voice==field)->Scouts identify [MonsterName] by the [HeadTraits] of its head.</li>
-        <li>NamedHeadSentence(Voice==field)->Look for the [HeadTraits] of [MonsterName]'s head.</li>
-        <li>NamedHeadSentence(Voice==field)->The field sketches of [MonsterName] single out its [HeadTraits].</li>
-
-        <li>NamedSurfaceSentence(HasTail==false,Voice==scientific)->[MonsterName] has an outer covering of [LeatherDetails].</li>
-        <li>NamedSurfaceSentence(HasTail==true,Voice==scientific)->[MonsterName] has an outer covering of [LeatherDetails]; [TailDetails].</li>
-        <li>NamedSurfaceSentence(HasTail==false,Voice==oral)->[StoryTellers] remember [MonsterName] wrapped in [LeatherDetails].</li>
-        <li>NamedSurfaceSentence(HasTail==true,Voice==oral)->[StoryTellers] remember [MonsterName] clad in [LeatherDetails], and say that [TailDetails].</li>
-        <li>NamedSurfaceSentence(HasTail==false,Voice==field)->A covering of [LeatherDetails] helps scouts identify [MonsterName].</li>
-        <li>NamedSurfaceSentence(HasTail==true,Voice==field)->[MonsterName] is recognizable by its covering of [LeatherDetails], while [TailDetails].</li>
-      </rulesStrings>
-    </rulePack>
-  </RulePackDef>
-
-  <RulePackDef>
-    <defName>VQEMH_MonsterDescription_Sections</defName>
-    <rulePack>
-      <rulesStrings>
-        <li>HeadSentence(HasHead==false)-></li>
-        <li>HeadSentence(HasHead==true)->[HeadDetails].</li>
-        <li>HeadSentence(HasHead==true,Voice==oral)->Tellers dwell on how [HeadDetails].</li>
-        <li>HeadSentence(HasHead==true,Voice==scientific)->Examination shows that [HeadDetails].</li>
-        <li>HeadSentence(HasHead==true,Voice==scientific)->The anatomical sketch shows that [HeadDetails].</li>
-        <li>HeadSentence(HasHead==true,Voice==scientific)->In detail, [HeadDetails].</li>
-        <li>HeadSentence(HasHead==true,Voice==oral)->In the hunters' telling, [HeadDetails].</li>
-        <li>HeadSentence(HasHead==true,Voice==oral)->[StoryTellers] insist that [HeadDetails].</li>
-        <li>HeadSentence(HasHead==true,Voice==field)->At closer range, [HeadDetails].</li>
-        <li>HeadSentence(HasHead==true,Voice==field)->Scouts note that [HeadDetails].</li>
-
-        <li>SurfaceSentence(HasLeather==false,HasTail==false)-></li>
-        <li>SurfaceSentence(HasLeather==true,HasTail==false)->The body is covered in [LeatherDetails].</li>
-        <li>SurfaceSentence(HasLeather==true,HasTail==false)->The creature is clad in [LeatherDetails].</li>
-        <li>SurfaceSentence(HasLeather==false,HasTail==true)->[TailDetails].</li>
-        <li>SurfaceSentence(HasLeather==true,HasTail==true)->The body is covered in [LeatherDetails], while [TailDetails].</li>
-        <li>SurfaceSentence(HasLeather==true,HasTail==true)->It is clad in [LeatherDetails], and [TailDetails].</li>
-        <li>SurfaceSentence(HasLeather==true,HasTail==false)->An outer covering of [LeatherDetails] completes its appearance.</li>
-        <li>SurfaceSentence(HasLeather==true,HasTail==false)->Over its body lies a covering of [LeatherDetails].</li>
-        <li>SurfaceSentence(HasLeather==true,HasTail==false,Voice==oral)->The stories give it a covering of [LeatherDetails].</li>
-        <li>SurfaceSentence(HasLeather==true,HasTail==true)->While [TailDetails], the body is clad in [LeatherDetails].</li>
-        <li>SurfaceSentence(HasLeather==true,HasTail==true)->Its outer covering consists of [LeatherDetails]; [TailDetails].</li>
-        <li>SurfaceSentence(HasLeather==true,HasTail==true,Voice==oral)->[StoryTellers] recall its [LeatherDetails], and how [TailDetails].</li>
-        <li>SurfaceSentence(HasLeather==true,HasTail==true,Voice==field)->Scouts report a covering of [LeatherDetails], and note that [TailDetails].</li>
-
-        <li>AttachmentSentence(HasAttachment==false)-></li>
-        <li>AttachmentSentence(HasAttachment==true)->[AttachmentDetails].</li>
-        <li>AttachmentSentence(HasAttachment==true,Voice==oral)->[StoryTellers] add that [AttachmentDetails].</li>
-        <li>AttachmentSentence(HasAttachment==true,Voice==field)->Scouts also report that [AttachmentDetails].</li>
-        <li>AttachmentSentence(HasAttachment==true,Voice==scientific)->The survey further notes that [AttachmentDetails].</li>
-        <li>AttachmentSentence(HasAttachment==true,Voice==scientific)->A separate annotation records that [AttachmentDetails].</li>
-        <li>AttachmentSentence(HasAttachment==true,Voice==oral)->The same hunters say [AttachmentDetails].</li>
-        <li>AttachmentSentence(HasAttachment==true,Voice==oral)->In another remembered detail, [AttachmentDetails].</li>
-        <li>AttachmentSentence(HasAttachment==true,Voice==field)->Another identifying feature is that [AttachmentDetails].</li>
-		 <li>WingsSentence(HasWings==false)-></li>
-		<li>WingsSentence(HasWings==true)->[WingsDetails].</li>
-        <li>WingsSentence(HasWings==true,Voice==oral)->[StoryTellers] add that [WingsDetails].</li>
-        <li>WingsSentence(HasWings==true,Voice==field)->Scouts also report that [WingsDetails].</li>
-        <li>WingsSentence(HasWings==true,Voice==scientific)->The survey further notes that [WingsDetails].</li>
-        <li>WingsSentence(HasWings==true,Voice==scientific)->A separate annotation records that [WingsDetails].</li>
-        <li>WingsSentence(HasWings==true,Voice==oral)->The same hunters say [WingsDetails].</li>
-        <li>WingsSentence(HasWings==true,Voice==oral)->In another remembered detail, [WingsDetails].</li>
-        <li>WingsSentence(HasWings==true,Voice==field)->Another identifying feature is that [WingsDetails].</li>
-
-        <li>MiscSentences(HasMisc==false)-></li>
-        <li>MiscSentences(HasMisc==true)->[MiscSentenceOne] [MiscSentenceTwo]</li>
-        <li>MiscSentenceOne(Voice==scientific)->[ScientificSource] also document its [MiscFirst].</li>
-        <li>MiscSentenceOne(Voice==scientific)->The report singles out its [MiscFirst].</li>
-        <li>MiscSentenceOne(Voice==oral)->Hunters also speak of its [MiscFirst].</li>
-        <li>MiscSentenceOne(Voice==oral)->The stories warn of its [MiscFirst].</li>
-        <li>MiscSentenceOne(Voice==field)->Reports also mention its [MiscFirst].</li>
-        <li>MiscSentenceOne(Voice==field)->Scouts caution hunters about its [MiscFirst].</li>
-        <li>MiscSentenceOne(Voice==scientific)->Recorded adaptations include its [MiscFirst].</li>
-        <li>MiscSentenceOne(Voice==scientific)->Its capabilities are further distinguished by its [MiscFirst].</li>
-        <li>MiscSentenceOne(Voice==scientific)->The notes on this specimen emphasize its [MiscFirst].</li>
-        <li>MiscSentenceOne(Voice==oral)->Anyone hunting it is warned to expect its [MiscFirst].</li>
-        <li>MiscSentenceOne(Voice==oral)->The old accounts linger on its [MiscFirst].</li>
-        <li>MiscSentenceOne(Voice==oral)->In [TribalStories], particular mention is made of its [MiscFirst].</li>
-        <li>MiscSentenceOne(Voice==field)->Any hunter's briefing should cover its [MiscFirst].</li>
-        <li>MiscSentenceOne(Voice==field)->Hunters are advised to account for its [MiscFirst].</li>
-        <li>MiscSentenceOne(Voice==field)->The practical notes concern its [MiscFirst].</li>
-
-        <li>MiscSentenceTwo(HasSecondMisc==false)-></li>
-        <li>MiscSentenceTwo(HasSecondMisc==true,Voice==scientific)->The same records note its [MiscSecond].</li>
-        <li>MiscSentenceTwo(HasSecondMisc==true,Voice==scientific)->Further observations concern its [MiscSecond].</li>
-        <li>MiscSentenceTwo(HasSecondMisc==true,Voice==oral)->[StoryTellers] also remember its [MiscSecond].</li>
-        <li>MiscSentenceTwo(HasSecondMisc==true,Voice==oral)->Other accounts tell of its [MiscSecond].</li>
-        <li>MiscSentenceTwo(HasSecondMisc==true,Voice==field)->The report also draws attention to its [MiscSecond].</li>
-        <li>MiscSentenceTwo(HasSecondMisc==true,Voice==field)->Other distinctive traits include its [MiscSecond].</li>
-        <li>MiscSentenceTwo(HasSecondMisc==true,Voice==scientific)->The survey also describes its [MiscSecond].</li>
-        <li>MiscSentenceTwo(HasSecondMisc==true,Voice==scientific)->The account additionally records its [MiscSecond].</li>
-        <li>MiscSentenceTwo(HasSecondMisc==true,Voice==oral)->The tale also credits it with its [MiscSecond].</li>
-        <li>MiscSentenceTwo(HasSecondMisc==true,Voice==oral)->Few tellings leave out its [MiscSecond].</li>
-        <li>MiscSentenceTwo(HasSecondMisc==true,Voice==field)->A second warning concerns its [MiscSecond].</li>
-        <li>MiscSentenceTwo(HasSecondMisc==true,Voice==field)->The scouts separately list its [MiscSecond].</li>
-      </rulesStrings>
-    </rulePack>
-  </RulePackDef>
-
-  <!-- These are grammatical fragments, not separate mini-descriptions.
-       Attribute words use the normal text color; noun traits take possessive determiners
-       wherever singular, plural, and mass nouns need to fit the same template. -->
+  <!-- Attribute continuations already include their full stop.
+       A paired opening uses an adjective from one attribute and a continuation from another.
+       Standalone strings are complete sentences and receive no extra opening. -->
   <RulePackDef>
     <defName>VQEMH_MonsterDescription_Observations</defName>
+    <include>
+      <li>VQEMH_MonsterDescription_Beginnings</li>
+    </include>
     <rulePack>
       <rulesStrings>
-        <li>r_observation(AttributeKind==Body)->[AttributeAdjective], with its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Body)->[AttributeAdjective], recognizable by its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Body)->[AttributeAdjective], distinguished by its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Body)->[AttributeAdjective] and identifiable by its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Body)->[AttributeAdjective], its [AttributeTrait] among its defining features</li>
-        <li>r_observation(AttributeKind==Body)->[AttributeAdjective], with its characteristic [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Head)->its [AttributeAdjective] head is marked by its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Head)->its [AttributeAdjective] head draws attention to its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Head)->its [AttributeAdjective] head is distinguished by its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Head)->a closer look at its [AttributeAdjective] head reveals its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Head)->observers single out the [AttributeTrait] of its [AttributeAdjective] head</li>
-        <li>r_observation(AttributeKind==Head)->its head has a distinctly [AttributeAdjective] appearance, with its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Leather)->[AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Tail)->its [AttributeAdjective] tail is distinguished by its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Tail)->its [AttributeAdjective] tail shows off its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Tail)->its [AttributeAdjective] tail is marked by its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Tail)->its tail is [AttributeAdjective], recognizable by its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Tail)->the outline of its [AttributeAdjective] tail is defined by its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Tail)->observers note its [AttributeTrait] along the [AttributeAdjective] tail</li>
-        <li>r_observation(AttributeKind==Attachment)->it is [AttributeAdjective], with its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Attachment)->the creature is [AttributeAdjective], distinguished by its [AttributeTrait]</li>
-		<li>r_observation(AttributeKind==Wings)->it is [AttributeAdjective], with its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Wings)->the creature is [AttributeAdjective], distinguished by its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Attachment)->its [AttributeAdjective] form is recognizable by its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Wings)->it covers great distances using its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Wings)->with its [AttributeTrait], it can leap far beyond an ordinary beast</li>
-        <li>r_observation(AttributeKind==Wings)->it can vault over obstacles by using its [AttributeTrait]</li>
-        <li>r_observation(AttributeKind==Misc)->[AttributeTrait]</li>
+        <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)->The [AttributeAdjective] [MonsterName] is [AttributeState]</li>
+        <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)->The [AttributeAdjective] [MonsterName] is often described as [AttributeState]</li>
+        <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)->Researchers describe the [AttributeAdjective] [MonsterName] as [AttributeState]</li>
+        <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)->Field notes describe the [AttributeAdjective] [MonsterName] as [AttributeState]</li>
+        <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)->Hunters describe the [AttributeAdjective] [MonsterName] as [AttributeState]</li>
+        <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)->Accounts portray the [AttributeAdjective] [MonsterName] as [AttributeState]</li>
+        <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)->Close observation reveals that the [AttributeAdjective] [MonsterName] is [AttributeState]</li>
+        <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)->The [AttributeAdjective] [MonsterName] appears to be [AttributeState]</li>
+        <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)->Witnesses remember the [AttributeAdjective] [MonsterName] as [AttributeState]</li>
+        <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)->Observers agree that the [AttributeAdjective] [MonsterName] is [AttributeState]</li>
+        <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)->Reports characterize the [AttributeAdjective] [MonsterName] as [AttributeState]</li>
+        <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)->A closer look shows that the [AttributeAdjective] [MonsterName] is [AttributeState]</li>
+        <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)->[MonsterName] is [AttributeState]</li>
+        <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)->[MonsterName] is often described as [AttributeState]</li>
+        <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)->Researchers describe [MonsterName] as [AttributeState]</li>
+        <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)->Field notes describe [MonsterName] as [AttributeState]</li>
+        <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)->Hunters describe [MonsterName] as [AttributeState]</li>
+        <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)->Accounts portray [MonsterName] as [AttributeState]</li>
+        <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)->Close observation reveals that [MonsterName] is [AttributeState]</li>
+        <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)->[MonsterName] appears to be [AttributeState]</li>
+        <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)->Witnesses remember [MonsterName] as [AttributeState]</li>
+        <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)->Observers agree that [MonsterName] is [AttributeState]</li>
+        <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)->Reports characterize [MonsterName] as [AttributeState]</li>
+        <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)->A closer look shows that [MonsterName] is [AttributeState]</li>
+        <li>r_opening(HasAdjective==true,SentenceForm==Trait)->The [AttributeAdjective] [MonsterName] is recognizable by its [AttributeTrait].</li>
+        <li>r_opening(HasAdjective==true,SentenceForm==Trait)->Hunters recognize the [AttributeAdjective] [MonsterName] by its [AttributeTrait].</li>
+        <li>r_opening(HasAdjective==false,SentenceForm==Trait)->[MonsterName] is recognizable by its [AttributeTrait].</li>
+        <li>r_opening(HasAdjective==false,SentenceForm==Trait)->Hunters recognize [MonsterName] by its [AttributeTrait].</li>
+        <li>OpeningSubject(HasAdjective==true)->the [AttributeAdjective] [MonsterName]</li>
+        <li>OpeningSubject(HasAdjective==false)->[MonsterName]</li>
+        <li>r_opening(SentenceForm==AttributeScientific)->Researchers studying [OpeningSubject] agree that [AttributeScientific]</li>
+        <li>r_opening(SentenceForm==AttributeScientific)->Studies of [OpeningSubject] suggest that [AttributeScientific]</li>
+        <li>r_opening(SentenceForm==AttributeScientific)->Close examination of [OpeningSubject] shows that [AttributeScientific]</li>
+        <li>r_opening(SentenceForm==AttributeWitness)->Those who encountered [OpeningSubject] reported [AttributeWitness]</li>
+        <li>r_opening(SentenceForm==AttributeWitness)->Survivors of encounters with [OpeningSubject] recalled [AttributeWitness]</li>
+        <li>r_opening(SentenceForm==AttributeWitness)->Witnesses who saw [OpeningSubject] agreed [AttributeWitness]</li>
+        <li>r_opening(SentenceForm==AttributeCapability)->[OpeningSubject] can [AttributeCapability]</li>
+        <li>r_opening(SentenceForm==AttributeCapability)->Hunters have seen [OpeningSubject] [AttributeCapability]</li>
+        <li>r_opening(SentenceForm==AttributeCapability)->[OpeningSubject] has been known to [AttributeCapability]</li>
+        <li>r_opening(HasAdjective==false,SentenceForm==AttributeStandalone)->[AttributeStandalone]</li>
+        <li>r_observation(SentenceForm==AttributeScientific)->[AttributeScientificBeginning] [AttributeScientific]</li>
+        <li>r_observation(SentenceForm==AttributeWitness)->[AttributeWitnessBeginning] [AttributeWitness]</li>
+        <li>r_observation(SentenceForm==AttributeState)->[AttributeStateBeginning] [AttributeState]</li>
+        <li>r_observation(SentenceForm==AttributeCapability)->[AttributeCapabilityBeginning] [AttributeCapability]</li>
+        <li>r_observation(SentenceForm==AttributeStandalone)->[AttributeStandalone]</li>
+        <li>r_observation(SentenceForm==Trait)->[AttributeTraitBeginning] [AttributeTrait].</li>
       </rulesStrings>
     </rulePack>
   </RulePackDef>
 
-  <!-- Sparse specimens get one extra anatomical detail rather than a generic conclusion. -->
+  <!-- Keep openings interchangeable within their grammatical form.
+       Witness continuations supply their own "that" and use the past tense.
+       State openings take a complement; capability openings take a bare verb. -->
   <RulePackDef>
-    <defName>VQEMH_MonsterDescription_Closings</defName>
+    <defName>VQEMH_MonsterDescription_Beginnings</defName>
     <rulePack>
       <rulesStrings>
-        <li>DetailSentence(HasDetails==false)-></li>
-        <li>DetailSentence(HasDetails==true,Voice==scientific)->Closer inspection also reveals its [DetailTraits].</li>
-        <li>DetailSentence(HasDetails==true,Voice==scientific)->The anatomical notes also record its [DetailTraits].</li>
-        <li>DetailSentence(HasDetails==true,Voice==oral)->Other tellers remember its [DetailTraits].</li>
-        <li>DetailSentence(HasDetails==true,Voice==oral)->Even brief accounts mention its [DetailTraits].</li>
-        <li>DetailSentence(HasDetails==true,Voice==field)->Observers also note its [DetailTraits].</li>
-        <li>DetailSentence(HasDetails==true,Voice==field)->Other identifying features include its [DetailTraits].</li>
-        <li>DetailSentence(HasDetails==true,Voice==scientific)->Anatomical sketches also show its [DetailTraits].</li>
-        <li>DetailSentence(HasDetails==true,Voice==scientific)->The specimen is further characterized by its [DetailTraits].</li>
-        <li>DetailSentence(HasDetails==true,Voice==oral)->[StoryTellers] make a point of describing its [DetailTraits].</li>
-        <li>DetailSentence(HasDetails==true,Voice==oral)->Even the shortest retellings feature its [DetailTraits].</li>
-        <li>DetailSentence(HasDetails==true,Voice==field)->For identification, scouts also recommend looking for its [DetailTraits].</li>
-        <li>DetailSentence(HasDetails==true,Voice==field)->The sketches include its [DetailTraits] as well.</li>
-      </rulesStrings>
-    </rulePack>
-  </RulePackDef>
+        <li>AttributeScientificBeginning->Researchers agree that</li>
+        <li>AttributeScientificBeginning->Field studies suggest that</li>
+        <li>AttributeScientificBeginning->Close examination shows that</li>
+        <li>AttributeScientificBeginning->Anatomical surveys indicate that</li>
+        <li>AttributeScientificBeginning->Current observations suggest that</li>
+        <li>AttributeScientificBeginning->Researchers have established that</li>
+        <li>AttributeScientificBeginning->The available evidence suggests that</li>
+        <li>AttributeScientificBeginning->Studies of the creature show that</li>
+        <li>AttributeScientificBeginning->Field research indicates that</li>
+        <li>AttributeScientificBeginning->Investigators have noted that</li>
+        <li>AttributeScientificBeginning->Careful observation reveals that</li>
+        <li>AttributeScientificBeginning->The prevailing scientific view is that</li>
 
-  <RulePackDef>
-    <defName>VQEMH_MonsterDescription_Lexicon</defName>
-    <rulePack>
-      <rulesStrings>
-        <li>ScientificSource->field notes</li>
-        <li>ScientificSource->anatomical surveys</li>
-        <li>ScientificSource->naturalists' records</li>
-        <li>ScientificSource->comparative studies</li>
-        <li>ScientificSource->expedition records</li>
-        <li>ScientificSource->zoological records</li>
-        <li>ScientificSource->the notes of frontier naturalists</li>
-        <li>ScientificSource->colonial wildlife surveys</li>
-        <li>ScientificSource->dissections and field sketches</li>
-        <li>ScientificSource->independent expedition reports</li>
-        <li>ScientificArchive->a frontier bestiary</li>
-        <li>ScientificArchive->the colony's zoological register</li>
-        <li>ScientificArchive->an expedition's field catalogue</li>
-        <li>ScientificArchive->a naturalist's notebook</li>
-        <li>ScientificArchive->a survey of frontier megafauna</li>
-        <li>ScientificArchive->an annotated hunting manual</li>
-        <li>ScientificArchive->the records of a lost research station</li>
-        <li>ScientificArchive->a collection of comparative anatomical drawings</li>
-        <li>TribalStories->stories told by tribals</li>
-        <li>TribalStories->the ramblings of an old shaman</li>
-        <li>TribalStories->accounts passed between tribal scouts</li>
-        <li>TribalStories->a hunter's fireside tale</li>
-        <li>TribalStories->songs remembered by caravan guards</li>
-        <li>TribalStories->the recollections of a scarred trapper</li>
-        <li>TribalStories->warnings shared by travelling hunters</li>
-        <li>TribalStories->the testimony of an elderly beast hunter</li>
-        <li>TribalStories->a warning carved beside an old hunting trail</li>
-        <li>TribalStories->the boasts of a retired caravan guard</li>
-        <li>TribalStories->a tale traded for shelter during a dust storm</li>
-        <li>TribalStories->the hunting songs of a mountain tribe</li>
-        <li>TribalStories->an account passed from apprentice to apprentice</li>
-        <li>TribalStories->a nomad's description of a failed hunt</li>
-        <li>StoryTellers->tribal hunters</li>
-        <li>StoryTellers->caravan scouts</li>
-        <li>StoryTellers->veteran trappers</li>
-        <li>StoryTellers->frontier storytellers</li>
-        <li>StoryTellers->survivors of earlier hunts</li>
-        <li>StoryTellers->travelling beast hunters</li>
-        <li>StoryTellers->nomads from the dry country</li>
-        <li>StoryTellers->tribal trackers</li>
-        <li>StoryTellers->hunters wintering at frontier settlements</li>
-        <li>StoryTellers->the elders of an isolated tribe</li>
+        <li>AttributeWitnessBeginning->Witnesses reported</li>
+        <li>AttributeWitnessBeginning->Survivors recalled</li>
+        <li>AttributeWitnessBeginning->Scouts observed</li>
+        <li>AttributeWitnessBeginning->Hunters claimed</li>
+        <li>AttributeWitnessBeginning->Those who encountered it said</li>
+        <li>AttributeWitnessBeginning->Local accounts recorded</li>
+        <li>AttributeWitnessBeginning->A surviving hunter reported</li>
+        <li>AttributeWitnessBeginning->Eyewitnesses recalled</li>
+        <li>AttributeWitnessBeginning->Trackers noted</li>
+        <li>AttributeWitnessBeginning->Field observers reported</li>
+        <li>AttributeWitnessBeginning->Several witnesses agreed</li>
+        <li>AttributeWitnessBeginning->Those who escaped remembered</li>
+
+        <li>AttributeStateBeginning->The beast is</li>
+        <li>AttributeStateBeginning->The creature is</li>
+        <li>AttributeStateBeginning->The animal is</li>
+        <li>AttributeStateBeginning->It is</li>
+        <li>AttributeStateBeginning->The beast is described as</li>
+        <li>AttributeStateBeginning->The creature is often described as</li>
+        <li>AttributeStateBeginning->Accounts describe the beast as</li>
+        <li>AttributeStateBeginning->Observers describe it as</li>
+        <li>AttributeStateBeginning->Field notes describe it as</li>
+        <li>AttributeStateBeginning->Hunters describe the creature as</li>
+        <li>AttributeStateBeginning->Reports describe it as</li>
+        <li>AttributeStateBeginning->Close observation reveals a creature that is</li>
+
+        <li>AttributeCapabilityBeginning->The beast can</li>
+        <li>AttributeCapabilityBeginning->The creature can</li>
+        <li>AttributeCapabilityBeginning->It can</li>
+        <li>AttributeCapabilityBeginning->The animal can</li>
+        <li>AttributeCapabilityBeginning->The beast is able to</li>
+        <li>AttributeCapabilityBeginning->The creature is able to</li>
+        <li>AttributeCapabilityBeginning->It is able to</li>
+        <li>AttributeCapabilityBeginning->This creature can</li>
+        <li>AttributeCapabilityBeginning->Observers have seen it</li>
+        <li>AttributeCapabilityBeginning->Hunters have watched it</li>
+        <li>AttributeCapabilityBeginning->It has been known to</li>
+        <li>AttributeCapabilityBeginning->When it needs to, the beast can</li>
+
+        <li>RemainingTraitsBeginning->Other distinguishing traits include its</li>
+        <li>RemainingTraitsBeginning->Other accounts describe its</li>
+        <li>RemainingTraitsBeginning->It also stands out for its</li>
+        <li>RemainingTraitsBeginning->Observers also note its</li>
+        <li>RemainingTraitsBeginning->Other recorded features include its</li>
+        <li>RemainingTraitsBeginning->Further identifying features include its</li>
+        <li>RemainingTraitsBeginning->Other accounts mention its</li>
+        <li>RemainingTraitsBeginning->Hunters also recognize it by its</li>
+        <li>RemainingTraitsBeginning->Reports also describe its</li>
+        <li>RemainingTraitsBeginning->It is further distinguished by its</li>
+        <li>RemainingTraitsBeginning->Accounts also make note of its</li>
+        <li>RemainingTraitsBeginning->It is also recognizable by its</li>
+
+        <li>AttributeTraitBeginning->The beast is recognizable by its</li>
+        <li>AttributeTraitBeginning->The creature is notable for its</li>
+        <li>AttributeTraitBeginning->Observers single out its</li>
+        <li>AttributeTraitBeginning->Accounts mention its</li>
+        <li>AttributeTraitBeginning->Hunters recognize it by its</li>
+        <li>AttributeTraitBeginning->A distinguishing feature is its</li>
+        <li>AttributeTraitBeginning->Field notes draw attention to its</li>
+        <li>AttributeTraitBeginning->The creature is known for its</li>
+        <li>AttributeTraitBeginning->The beast is marked by its</li>
+        <li>AttributeTraitBeginning->It is distinguished by its</li>
+        <li>AttributeTraitBeginning->Reports make note of its</li>
+        <li>AttributeTraitBeginning->One notable feature is its</li>
       </rulesStrings>
     </rulePack>
   </RulePackDef>

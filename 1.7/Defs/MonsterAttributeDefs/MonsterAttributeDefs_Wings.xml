@@ -30,6 +30,15 @@
 		<texturePath>Things/BodyParts/Wings/BeastWings_Feather</texturePath>
 		<outlinePath>Things/BodyParts/Wings/BeastWings_Feather_Outline</outlinePath>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its large feathered wings assist exceptionally long leaps.</li>
+					<li>AttributeWitness->that it spread great feathered wings before leaving the ground.</li>
+					<li>AttributeState->equipped with broad wings covered in layered feathers.</li>
+					<li>AttributeCapability->use its feathered wings to carry a leap across a very long distance.</li>
+					<li>AttributeStandalone->Great feathered wings spread to support its long, bounding passage through the air.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>featherwinged</li>
 				<li>winged</li>
@@ -60,6 +69,15 @@
 		<texturePath>Things/BodyParts/Wings/BeastWings_Leathery</texturePath>
 		<outlinePath>Things/BodyParts/Wings/BeastWings_Leathery_Outline</outlinePath>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its membranous wings assist exceptionally long leaps.</li>
+					<li>AttributeWitness->that it unfurled great leathery wings before leaping.</li>
+					<li>AttributeState->equipped with broad leathery membranes stretched between wing supports.</li>
+					<li>AttributeCapability->cross a very long distance in a leap assisted by its membranous wings.</li>
+					<li>AttributeStandalone->Wide sheets of leathery membrane unfurl before its wing-assisted leap.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>leatherwinged</li>
 				<li>membrane-winged</li>
@@ -95,6 +113,15 @@
 		<texturePath>Things/BodyParts/Wings/BeastWings_Scaly</texturePath>
 		<outlinePath>Things/BodyParts/Wings/BeastWings_Scaly_Outline</outlinePath>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its scale-covered wings assist exceptionally long leaps.</li>
+					<li>AttributeWitness->that it spread scale-covered wings before launching itself.</li>
+					<li>AttributeState->equipped with broad membranous wings supported by scaled limbs.</li>
+					<li>AttributeCapability->carry itself across a very long gap with a powerful wing-assisted leap.</li>
+					<li>AttributeStandalone->Scaled supports spread wide membranes as it launches into a long leap.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>scalewinged</li>
 				<li>scaled-winged</li>

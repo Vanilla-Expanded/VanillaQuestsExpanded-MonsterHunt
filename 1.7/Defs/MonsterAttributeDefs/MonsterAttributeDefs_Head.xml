@@ -36,6 +36,15 @@
 		<soundCall>Pawn_Dog_Call</soundCall>
 		<soundAngry>Pawn_Dog_Angry</soundAngry>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its long muzzle houses sharp predatory teeth.</li>
+					<li>AttributeWitness->that its wolfish muzzle drew back in a snarl.</li>
+					<li>AttributeState->long-muzzled and wolfish, with sharp teeth behind a snarling lip.</li>
+					<li>AttributeCapability->snap at nearby enemies with quick, accurately placed bites.</li>
+					<li>AttributeStandalone->A row of predatory teeth lines the narrow jaws of its canine head.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>furious</li>
 				<li>predatory</li>
@@ -101,6 +110,15 @@
 		<soundCall>Pawn_Wildboar_Call</soundCall>
 		<soundAngry>Pawn_Wildboar_Angry</soundAngry>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its upward-curving tusks provide penetrating stabbing attacks.</li>
+					<li>AttributeWitness->that its great tusks curved upward beside a bristly snout.</li>
+					<li>AttributeState->bristly around the snout, with enormous tusks curving beside its jaws.</li>
+					<li>AttributeCapability->gore opponents with its tusks or batter them with its heavy head.</li>
+					<li>AttributeStandalone->Two great tusks sweep upward from a broad, boar-like snout.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>tusked</li>
 				<li>bristling</li>
@@ -166,6 +184,15 @@
 		</statOffsets>
 		<hediffToAdd>VQEMH_AvianHead</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its hooked beak provides a rapid penetrating bite.</li>
+					<li>AttributeWitness->that its feather crest swept back as it struck.</li>
+					<li>AttributeState->crested with feathers and armed with a sharply hooked beak.</li>
+					<li>AttributeCapability->strike rapidly with the piercing tip of its beak.</li>
+					<li>AttributeStandalone->A curved beak forms the sharp leading edge of its feathered head.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>avian</li>
 				<li>sharp-eyed</li>
@@ -229,6 +256,15 @@
 		</statOffsets>
 		<hediffToAdd>VQEMH_ChargerHead</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its reinforced brow supports a large forward-pointing horn.</li>
+					<li>AttributeWitness->that it lowered a great horn before surging forward.</li>
+					<li>AttributeState->furred around a reinforced brow and a large forward-pointing horn.</li>
+					<li>AttributeCapability->lower its horn and charge straight into an opponent.</li>
+					<li>AttributeStandalone->A heavy horn projects ahead of its thick, furry forehead.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>horned</li>
 				<li>charging</li>
@@ -293,6 +329,15 @@
 		<soundAngry>Pawn_Bear_Angry</soundAngry>
 		<hediffToAdd>VQEMH_UrsineHead</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its broad muzzle contains powerful crushing jaws.</li>
+					<li>AttributeWitness->that its great bear-like jaws closed with crushing force.</li>
+					<li>AttributeState->broad-muzzled and shaggy, with great jaws set into a heavy skull.</li>
+					<li>AttributeCapability->crush an opponent between its powerful bear-like jaws.</li>
+					<li>AttributeStandalone->Coarse fur frames a wide muzzle and a mouth full of heavy teeth.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>ursine</li>
 				<li>broad-muzzled</li>
@@ -357,6 +402,15 @@
 		</statOffsets>
 		<hediffToAdd>VQEMH_ReptilianHead</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its long scaled skull carries rows of serrated teeth.</li>
+					<li>AttributeWitness->that its serrated teeth showed beneath a heavy bony brow.</li>
+					<li>AttributeState->long-skulled and scaly, with serrated teeth beneath a bony brow.</li>
+					<li>AttributeCapability->tear into opponents with its rows of jagged teeth.</li>
+					<li>AttributeStandalone->Its heavy reptilian skull gives a long, tooth-filled mouth a dinosaur-like profile.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>reptilian</li>
 				<li>saurian</li>
@@ -422,6 +476,15 @@
 		</statOffsets>
 		<hediffToAdd>VQEMH_StagHead</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its branching antlers provide several goring points.</li>
+					<li>AttributeWitness->that its branching rack swept across the space before it.</li>
+					<li>AttributeState->crowned with a huge rack of branching antlers.</li>
+					<li>AttributeCapability->gore an enemy with its antler points or sweep them aside with the rack.</li>
+					<li>AttributeStandalone->Several sharp branches extend from the enormous antlers above its brow.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>antlered</li>
 				<li>regal</li>
@@ -483,6 +546,15 @@
 		</statOffsets>
 		<hediffToAdd>VQEMH_TyrantHead</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its enormous jaws carry large penetrating teeth.</li>
+					<li>AttributeWitness->that its immense jaws opened beneath a crown of heavy horns.</li>
+					<li>AttributeState->massive-jawed and horned, with long teeth crowding its mouth.</li>
+					<li>AttributeCapability->bite deeply, gore with its horns and batter enemies with its skull.</li>
+					<li>AttributeStandalone->A crown of heavy horns rises over jaws lined with dagger-like teeth.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>tyrannical</li>
 				<li>horned</li>
@@ -550,6 +622,15 @@
 		</statOffsets>
 		<hediffToAdd>VQEMH_ReptilianChargerHead</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its reinforced snout supports a large charging horn.</li>
+					<li>AttributeWitness->that its horn led a sudden rush across the ground.</li>
+					<li>AttributeState->scaly and heavy-skulled, with a charging horn above its toothed jaws.</li>
+					<li>AttributeCapability->rush horn-first into an enemy before bringing its teeth to bear.</li>
+					<li>AttributeStandalone->A reinforced reptilian snout carries a single prominent horn into battle.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>horned</li>
 				<li>reptilian</li>
@@ -615,6 +696,15 @@
 		</statOffsets>
 		<hediffToAdd>VQEMH_SerpentineHead</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its long fangs deliver venom through puncture wounds.</li>
+					<li>AttributeWitness->that its snake-like head darted forward with exposed fangs.</li>
+					<li>AttributeState->snake-like and unblinking, with long venom-bearing fangs.</li>
+					<li>AttributeCapability->deliver venom through the punctures made by its fangs.</li>
+					<li>AttributeStandalone->Its smooth-scaled head ends in jaws that expose long, poisonous fangs.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>serpentine</li>
 				<li>venomous</li>
@@ -676,6 +766,15 @@
 		</statOffsets>
 		<hediffToAdd>VQEMH_BatHead</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its broad ears assist rapid reactions to nearby movement.</li>
+					<li>AttributeWitness->that its broad ears turned before its head snapped around.</li>
+					<li>AttributeState->broad-eared and wrinkled around the muzzle, with fine pointed teeth.</li>
+					<li>AttributeCapability->react quickly to nearby threats and answer with sharp bites.</li>
+					<li>AttributeStandalone->Large ears rise above a creased snout and a mouth of needle-like teeth.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>batlike</li>
 				<li>broad-eared</li>
@@ -736,6 +835,15 @@
 		</statOffsets>
 		<hediffToAdd>VQEMH_CatfishHead</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its broad bony skull withstands blunt impacts.</li>
+					<li>AttributeWitness->that its long whiskers brushed the ground as it advanced.</li>
+					<li>AttributeState->flat-headed and whiskered, with a broad mouth beneath a bony skull.</li>
+					<li>AttributeCapability->bite with its wide jaws and endure blows against its reinforced head.</li>
+					<li>AttributeStandalone->Long fleshy whiskers extend from the edges of its broad, flattened face.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>whiskered</li>
 				<li>broad-mouthed</li>
@@ -796,6 +904,15 @@
 		</statOffsets>
 		<hediffToAdd>VQEMH_FalconHead</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its narrow hooked beak delivers precise penetrating strikes.</li>
+					<li>AttributeWitness->that its sharp profile turned toward every nearby movement.</li>
+					<li>AttributeState->sharp-eyed and narrow-beaked, with a hooked point to its upper jaw.</li>
+					<li>AttributeCapability->place rapid, penetrating strikes with its falcon-like beak.</li>
+					<li>AttributeStandalone->A keen gaze follows the line of a narrow, sharply curved beak.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>falcon-like</li>
 				<li>keen-eyed</li>
@@ -857,6 +974,15 @@
 		</statOffsets>
 		<hediffToAdd>VQEMH_OwlHead</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its forward-facing eyes support accurate close-range attacks.</li>
+					<li>AttributeWitness->that its soft round face watched without seeming to move.</li>
+					<li>AttributeState->round-faced and softly feathered, with large eyes facing forward.</li>
+					<li>AttributeCapability->judge nearby movements precisely and strike with its hooked beak.</li>
+					<li>AttributeStandalone->Soft feathers form a facial disc around its large, watchful eyes.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>owl-like</li>
 				<li>round-faced</li>
@@ -920,6 +1046,15 @@
 		</statOffsets>
 		<hediffToAdd>VQEMH_ProwlerHead</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its large upright ears assist quick responses to nearby movement.</li>
+					<li>AttributeWitness->that its enormous ears turned constantly above feline jaws.</li>
+					<li>AttributeState->large-eared and feline, with a narrow muzzle beneath its listening ears.</li>
+					<li>AttributeCapability->respond quickly to approaching attacks and snap with its sharp jaws.</li>
+					<li>AttributeStandalone->Enormous upright ears give its cat-like face the alert outline of a fennec.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>large-eared</li>
 				<li>foxlike</li>
@@ -990,6 +1125,15 @@
 		<hediffToAdd>VQEMH_RamHead</hediffToAdd>
 		<abilityToAdd>VQEMH_Charge</abilityToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its reinforced forehead is adapted to crushing head impacts.</li>
+					<li>AttributeWitness->that its great curled horns rocked as it lowered its head.</li>
+					<li>AttributeState->heavy-browed and framed by a pair of huge curled horns.</li>
+					<li>AttributeCapability->charge into opponents and batter them with its reinforced forehead.</li>
+					<li>AttributeStandalone->Thick curling horns flank a skull built for head-on impacts.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>ram-headed</li>
 				<li>curl-horned</li>
@@ -1061,6 +1205,15 @@
 		<hediffToAdd>VQEMH_RhinoHead</hediffToAdd>
 		<abilityToAdd>VQEMH_Charge</abilityToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its thick snout supports a large central horn.</li>
+					<li>AttributeWitness->that its central horn led a heavy rush into the fight.</li>
+					<li>AttributeState->thick-skinned and broad, with a large horn centered over its snout.</li>
+					<li>AttributeCapability->drive its central horn into an opponent during a heavy charge.</li>
+					<li>AttributeStandalone->Folded hide covers the bulky head behind its projecting nasal horn.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>rhino-headed</li>
 				<li>horned</li>
@@ -1125,6 +1278,15 @@
 		</statOffsets>
 		<hediffToAdd>VQEMH_SabretoothHead</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its enlarged upper canines provide deep stabbing attacks.</li>
+					<li>AttributeWitness->that its two huge upper teeth remained visible above its lip.</li>
+					<li>AttributeState->feline and heavy-jawed, with two greatly enlarged upper fangs.</li>
+					<li>AttributeCapability->drive its long upper teeth deep into an opponent.</li>
+					<li>AttributeStandalone->Two exposed sabres of tooth descend from its powerful upper jaw.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>sabre-fanged</li>
 				<li>feline</li>
@@ -1185,6 +1347,15 @@
 		</statOffsets>
 		<hediffToAdd>VQEMH_SharkHead</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its broad jaws carry rows of serrated teeth.</li>
+					<li>AttributeWitness->that its blunt head opened into a wide serrated mouth.</li>
+					<li>AttributeState->blunt-snouted and wide-jawed, with rows of serrated teeth.</li>
+					<li>AttributeCapability->tear deep wounds with the jagged edges of its bite.</li>
+					<li>AttributeStandalone->Its broad mouth opens beneath a blunt snout and a pair of staring eyes.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>sharklike</li>
 				<li>serrated</li>
@@ -1260,6 +1431,15 @@
 		<hediffToAdd>VQEMH_ThrumboHead</hediffToAdd>
 		<abilityToAdd>VQEMH_Charge</abilityToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its great horn provides an exceptionally penetrating thrust.</li>
+					<li>AttributeWitness->that its pale head rose beneath a towering horn.</li>
+					<li>AttributeState->pale-furred and long-faced, with a towering, razor-edged horn.</li>
+					<li>AttributeCapability->charge with its horn lowered and deliver deeply penetrating thrusts.</li>
+					<li>AttributeStandalone->A great horn rises from its pale head above a powerful neck.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>thrumbo-like</li>
 				<li>pale-furred</li>
@@ -1325,6 +1505,15 @@
 		<soundAngry>Pawn_Cobra_Angry</soundAngry>
 		<hediffToAdd>VQEMH_ViperHead</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its folding fangs deliver toxin through deep punctures.</li>
+					<li>AttributeWitness->that its broad head darted forward on a narrow neck.</li>
+					<li>AttributeState->wedge-headed and narrow-necked, with long folding fangs.</li>
+					<li>AttributeCapability->strike quickly and inject toxin through its hinged fangs.</li>
+					<li>AttributeStandalone->Its broad, scaled head unfolds a pair of long fangs when the jaws open.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>viperous</li>
 				<li>wedge-headed</li>

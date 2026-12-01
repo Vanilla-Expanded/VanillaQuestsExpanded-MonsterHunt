@@ -9,20 +9,31 @@ namespace VEF.Monsters
 {
     public static class MonsterDescriptionUtility
     {
-        public const int FormatVersion = 3;
+        public const int FormatVersion = 4;
 
-        private static readonly string[] SectionKinds = { "Body", "Head", "Leather", "Tail", "EssentialAttachment", "Attachment", "Wings", "Misc" };
+        private const int TraitSummaryThreshold = 7;
+
+        private static readonly string[] SentenceForms =
+        {
+            "AttributeScientific", "AttributeWitness", "AttributeState",
+            "AttributeCapability", "AttributeStandalone"
+        };
 
         public static string GenerateDescription(CompMonsterWithAttributes comp)
         {
-            string voice = Rand.Element("scientific", "oral", "field");
             Pawn pawn = (Pawn)comp.parent;
             string name = pawn.Name?.ToStringShort ?? pawn.LabelNoCount;
-            List<MonsterAttributeDef> attributes = comp.attributes.Append(comp.Props.forcedBodyAttribute).Where(attribute => attribute != null)
-            .Distinct().OrderBy(attribute => attribute.uiOrder).ToList();
+            List<MonsterAttributeDef> attributes = (comp.attributes ?? new List<MonsterAttributeDef>())
+                .Append(comp.Props.forcedBodyAttribute)
+                .Where(attribute => attribute != null)
+                .Distinct()
+                .OrderBy(attribute => attribute.uiOrder)
+                .ToList();
 
-            List<MonsterAttributeDef> forcedDescriptions = attributes.Where(attribute => attribute != comp.Props.forcedBodyAttribute && !string.IsNullOrWhiteSpace(attribute.forceDescription)).ToList();
-
+            List<MonsterAttributeDef> forcedDescriptions = attributes
+                .Where(attribute => attribute != comp.Props.forcedBodyAttribute
+                    && !string.IsNullOrWhiteSpace(attribute.forceDescription))
+                .ToList();
             if (forcedDescriptions.Count > 0)
             {
                 if (!string.IsNullOrWhiteSpace(comp.Props.forcedBodyAttribute?.forceDescription))
@@ -32,72 +43,109 @@ namespace VEF.Monsters
                 return string.Join("\n\n", forcedDescriptions.Select(attribute => attribute.forceDescription.Trim()));
             }
 
-            Dictionary<string, List<string>> sections = SectionKinds.ToDictionary(kind => kind, kind => new List<string>());
-            Dictionary<string, List<string>> sectionTraits = SectionKinds.ToDictionary(kind => kind, kind => new List<string>());
-            List<string> additionalTraits = new List<string>();
+            RulePackDef observations = comp.Props.descriptionMaker_Observations
+                ?? InternalDefOf.VQEMH_MonsterDescription_Observations;
+            GrammarRequest description = CreateRequest(name);
+            description.Includes.Add(comp.Props.descriptionMaker ?? InternalDefOf.VQEMH_MonsterDescription);
+            description.Constants["HasAttributes"] = attributes.Count > 0 ? "true" : "false";
 
-            foreach (MonsterAttributeDef attribute in attributes)
+            string opening = string.Empty;
+            List<string> sentences = new List<string>();
+            List<MonsterAttributeDef> remaining = new List<MonsterAttributeDef>(attributes);
+            HashSet<string> usedForms = new HashSet<string>(StringComparer.Ordinal);
+
+            if (remaining.Count > 0)
             {
-                string kind = attribute.category.LabelCap;
-                List<string> traits = Words(attribute.symbolPacks?.traits);
-                string trait = traits.RandomElementWithFallback(attribute.label + " features");
-                string adjective = Words(attribute.symbolPacks?.adjectives).RandomElementWithFallback("unusual");
-                GrammarRequest observation = CreateRequest(voice, name);
-                observation.Includes.Add(comp.Props.descriptionMaker_Observations != null ? comp.Props.descriptionMaker_Observations : InternalDefOf.VQEMH_MonsterDescription_Observations);
-                observation.Constants["AttributeKind"] = kind;
-                observation.Constants["AttributeDef"] = attribute.defName;
-                observation.Rules.Add(new Rule_String("AttributeAdjective", adjective));
-                observation.Rules.Add(new Rule_String("AttributeTrait", trait));
-                sections[kind].Add(GrammarResolver.Resolve("r_observation", observation, capitalizeFirstSentence: false));
-                sectionTraits[kind].Add(trait);
-                if (kind != "Misc")
+                MonsterAttributeDef body = remaining.FirstOrDefault(attribute => attribute == comp.Props.forcedBodyAttribute)
+                    ?? remaining.FirstOrDefault(attribute => attribute.category == InternalDefOf.VQEMH_Body)
+                    ?? remaining[0];
+                remaining.Remove(body);
+
+                // An adjective is a complete mention of a second, different attribute.
+                MonsterAttributeDef adjectiveAttribute = null;
+                if (remaining.Count > 0 && Rand.Chance(0.75f))
                 {
-                    additionalTraits.AddRange(traits.Where(word => word != trait));
+                    adjectiveAttribute = remaining
+                        .Where(attribute => Words(attribute.symbolPacks?.adjectives).Count > 0)
+                        .RandomElementWithFallback();
                 }
+
+                GrammarRequest first = CreateAttributeRequest(body, name, observations);
+                first.Constants["HasAdjective"] = adjectiveAttribute != null ? "true" : "false";
+                if (adjectiveAttribute != null)
+                {
+                    first.Rules.Add(new Rule_String("AttributeAdjective",
+                        Words(adjectiveAttribute.symbolPacks.adjectives).RandomElement()));
+                    remaining.Remove(adjectiveAttribute);
+                }
+                first.Constants["SentenceForm"] = ChooseSentenceForm(first, usedForms,
+                    allowStandalone: adjectiveAttribute == null);
+                opening = GrammarResolver.Resolve("r_opening", first);
             }
 
-            GrammarRequest request = CreateRequest(voice, name);
-            request.Includes.Add(comp.Props.descriptionMaker != null ? comp.Props.descriptionMaker : InternalDefOf.VQEMH_MonsterDescription);
-            foreach (string kind in SectionKinds)
+            // Seven or more attributes reserve at least three for the final comma-separated list.
+            // Smaller sets get one sentence per remaining attribute instead of a summary.
+            int minimumSummaryTraits = attributes.Count >= TraitSummaryThreshold ? 3 : 0;
+            int sentenceLimit = minimumSummaryTraits > 0
+                ? Rand.RangeInclusive(3, 4)
+                : int.MaxValue;
+            while (remaining.Count > minimumSummaryTraits && sentences.Count + 1 < sentenceLimit)
             {
-                request.Rules.Add(new Rule_String(kind + "Details", JoinList(sections[kind])));
-                request.Rules.Add(new Rule_String(kind + "Traits", JoinList(sectionTraits[kind])));
-                request.Constants["Has" + kind] = sections[kind].Count > 0 ? "true" : "false";
+                MonsterAttributeDef attribute = remaining.RandomElement();
+                remaining.Remove(attribute);
+
+                GrammarRequest observation = CreateAttributeRequest(attribute, name, observations);
+                observation.Constants["SentenceForm"] = ChooseSentenceForm(observation, usedForms);
+                sentences.Add(GrammarResolver.Resolve("r_observation", observation));
             }
 
-            // Keep all selected traits, but group miscellaneous traits into at most two sentences.
-            List<string> misc = sections["Misc"].InRandomOrder().ToList();
-            int split = misc.Count > 3 ? (misc.Count + 1) / 2 : misc.Count;
-            request.Rules.Add(new Rule_String("MiscFirst", JoinList(misc.Take(split))));
-            request.Rules.Add(new Rule_String("MiscSecond", JoinList(misc.Skip(split))));
-            request.Constants["HasSecondMisc"] = misc.Count > split ? "true" : "false";
-
-            int sentenceCount = (sections["Body"].Count > 0 ? 1 : 0)
-                + (sections["Head"].Count > 0 ? 1 : 0)
-                + (sections["Leather"].Count > 0 || sections["Tail"].Count > 0 ? 1 : 0)
-                + (sections["Attachment"].Count > 0 ? 1 : 0)
-                + (sections["EssentialAttachment"].Count > 0 ? 1 : 0)
-                + (sections["Wings"].Count > 0 ? 1 : 0)
-                + (misc.Count > 0 ? 1 : 0)
-                + (misc.Count > split ? 1 : 0);
-            List<string> details = additionalTraits.Distinct(StringComparer.OrdinalIgnoreCase)
-                .InRandomOrder().Take(2).ToList();
-            request.Constants["HasDetails"] = sentenceCount < 4 && details.Count > 0 ? "true" : "false";
-            request.Rules.Add(new Rule_String("DetailTraits", JoinList(details)));
-
-            string description = GrammarResolver.Resolve("r_description", request);
-            return Regex.Replace(description, @"\s+", " ").Trim();
+            // Only untouched attributes reach this list, with one noun phrase per attribute.
+            description.Constants["HasRemainingTraits"] = remaining.Count > 0 ? "true" : "false";
+            description.Rules.Add(new Rule_String("OpeningSentence", opening));
+            description.Rules.Add(new Rule_String("AttributeSentences", string.Join(" ", sentences)));
+            description.Rules.Add(new Rule_String("RemainingTraits",
+                JoinList(remaining.Select(ChooseTrait))));
+            return Regex.Replace(GrammarResolver.Resolve("r_description", description), @"\s+", " ").Trim();
         }
 
-        private static GrammarRequest CreateRequest(string voice, string name)
+        private static GrammarRequest CreateRequest(string name)
         {
             GrammarRequest request = new GrammarRequest();
-            request.Constants["Voice"] = voice;
             request.Rules.Add(new Rule_String("MonsterName", name));
             return request;
         }
 
+        private static GrammarRequest CreateAttributeRequest(
+            MonsterAttributeDef attribute, string name, RulePackDef observations)
+        {
+            GrammarRequest request = CreateRequest(name);
+            request.Includes.Add(observations);
+            if (attribute.symbolPacks?.descriptionRules != null)
+            {
+                request.IncludesBare.Add(attribute.symbolPacks.descriptionRules);
+            }
+            request.Rules.Add(new Rule_String("AttributeTrait", ChooseTrait(attribute)));
+            return request;
+        }
 
+        private static string ChooseTrait(MonsterAttributeDef attribute)
+        {
+            return Words(attribute.symbolPacks?.traits)
+                .RandomElementWithFallback((attribute.label ?? attribute.defName) + " features")
+                .TrimEnd('.', '!', '?');
+        }
+
+        private static string ChooseSentenceForm(
+            GrammarRequest request, HashSet<string> usedForms, bool allowStandalone = true)
+        {
+            List<string> forms = SentenceForms.Where(form => request.HasRule(form)
+                && (allowStandalone || form != "AttributeStandalone")).ToList();
+            List<string> unusedForms = forms.Where(form => !usedForms.Contains(form)).ToList();
+            string chosen = (unusedForms.Count > 0 ? unusedForms : forms)
+                .RandomElementWithFallback("Trait");
+            usedForms.Add(chosen);
+            return chosen;
+        }
 
         private static List<string> Words(List<string> symbols)
         {

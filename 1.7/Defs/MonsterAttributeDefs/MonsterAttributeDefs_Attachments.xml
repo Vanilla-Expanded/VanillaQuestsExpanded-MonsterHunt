@@ -25,6 +25,15 @@
 		<texturePath>Things/BodyParts/Wings/BeastBack_Spikewhips</texturePath>
 		<outlinePath>Things/BodyParts/Wings/BeastBack_Spikewhips_Outline</outlinePath>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its flanks support a pair of flexible spiked limbs.</li>
+					<li>AttributeWitness->that its paired side limbs lashed out with long spikes.</li>
+					<li>AttributeState->armed with paired flexible limbs ending in long, sharp spikes.</li>
+					<li>AttributeCapability->lash out with its side limbs to deliver deeply penetrating stab wounds.</li>
+					<li>AttributeStandalone->Long spikes sway at the ends of the extra limbs extending from its flanks.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>spike-whipped</li>
 				<li>lash-limbed</li>
@@ -55,6 +64,15 @@
 		<texturePath>Things/BodyParts/Wings/BeastBack_Spikes</texturePath>
 		<outlinePath>Things/BodyParts/Wings/BeastBack_Spikes_Outline</outlinePath>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its flanks carry rows of sharp projecting spikes.</li>
+					<li>AttributeWitness->that its flank spikes stabbed at an opponent who struck it.</li>
+					<li>AttributeState->lined along its flanks with rows of sharp projecting spikes.</li>
+					<li>AttributeCapability->jab a melee attacker with its flank spikes whenever a blow connects.</li>
+					<li>AttributeStandalone->Each landed melee blow risks a stabbing counter-impact from its projecting spikes.</li>
+				</rulesStrings>
+			</descriptionRules>
     <adjectives>
         <li>spiked</li>
         <li>bristling</li>

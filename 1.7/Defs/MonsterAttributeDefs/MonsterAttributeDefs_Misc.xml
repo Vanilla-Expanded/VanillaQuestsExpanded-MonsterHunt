@@ -23,6 +23,15 @@
 		<hediffToAdd>VQEMH_Regeneration</hediffToAdd>
 		<extraDescriptions>Automatically tends all wounds every 16 seconds at 20 to 70% tend quality</extraDescriptions>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its blood can seal bleeding wounds at regular intervals.</li>
+					<li>AttributeWitness->that its bleeding slowed without anyone tending the wounds.</li>
+					<li>AttributeState->able to staunch its bleeding without outside treatment.</li>
+					<li>AttributeCapability->seal bleeding wounds at regular intervals without a healer's aid.</li>
+					<li>AttributeStandalone->Bleeding injuries begin to close as its natural tending response takes hold.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>self-regenerating</li>
 			</adjectives>
@@ -48,6 +57,15 @@
 		<extraDescriptions>Automatically tends all wounds every 6 seconds at 20 to 70% tend quality and completely heals 3 random tended wounds</extraDescriptions>
 		<hediffToAdd>VQEMH_StrongRegeneration</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its bleeding wounds seal at unusually short intervals.</li>
+					<li>AttributeWitness->that its bleeding stopped and some wounds closed entirely.</li>
+					<li>AttributeState->remarkably quick to stop bleeding and close tended wounds.</li>
+					<li>AttributeCapability->seal bleeding injuries rapidly and completely mend some of those wounds.</li>
+					<li>AttributeStandalone->Fresh blood gives way to closing wounds as its powerful regeneration takes effect.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>self-regenerating</li>
 			</adjectives>
@@ -76,6 +94,15 @@
 			<MeleeDodgeChance>10</MeleeDodgeChance>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its efficient strides provide a greatly increased running pace.</li>
+					<li>AttributeWitness->that it covered the ground with unusually efficient strides.</li>
+					<li>AttributeState->exceptionally swift and difficult to catch with a melee blow.</li>
+					<li>AttributeCapability->outrun ordinary beasts and recover quickly from staggering impacts.</li>
+					<li>AttributeStandalone->Its rapid footwork makes every opening in a fight difficult to exploit.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>fleet-footed</li>
 				<li>agile</li>
@@ -105,6 +132,15 @@
 			<VRE_HealthFromGenesScale>1.3</VRE_HealthFromGenesScale>
 		</statFactors>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its frame is larger than that of an otherwise similar beast.</li>
+					<li>AttributeWitness->that it looked oversized even beside a similar creature.</li>
+					<li>AttributeState->larger-framed than an otherwise similar creature.</li>
+					<li>AttributeCapability->loom over beasts that share its shape but lack its enlarged frame.</li>
+					<li>AttributeStandalone->Every part of its frame is enlarged beyond the proportions usual for its kind.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>hulking</li>
 			</adjectives>
@@ -135,6 +171,15 @@
 		</statFactors>
 		<hediffToAdd>VQEMH_Gargantuan</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its enlarged frame requires substantially more food.</li>
+					<li>AttributeWitness->that its towering frame moved with a heavy, slower gait.</li>
+					<li>AttributeState->enormous and slow-moving, with a matching appetite.</li>
+					<li>AttributeCapability->consume prodigious amounts of food to sustain its oversized body.</li>
+					<li>AttributeStandalone->Its immense frame trades speed for a presence that dwarfs its kin.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>gargantuan</li>
 			</adjectives>
@@ -161,6 +206,15 @@
 		</statFactors>
 		<hediffToAdd>VQEMH_Powerful</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its dense muscles increase the force of natural melee attacks.</li>
+					<li>AttributeWitness->that its natural weapons struck with unusual force.</li>
+					<li>AttributeState->unusually strong, with slower but harder-hitting natural attacks.</li>
+					<li>AttributeCapability->put greater force into each blow at the cost of a longer recovery.</li>
+					<li>AttributeStandalone->Dense muscle gives its natural weapons a weight beyond their apparent size.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>muscular</li>
 			</adjectives>
@@ -187,6 +241,15 @@
 		</statFactors>
 		<hediffToAdd>VQEMH_Frenzied</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its attacks follow one another with shortened recovery.</li>
+					<li>AttributeWitness->that it attacked in a rapid, reckless flurry.</li>
+					<li>AttributeState->reckless and relentless in the speed of its attacks.</li>
+					<li>AttributeCapability->deliver rapid flurries while leaving itself more vulnerable to return blows.</li>
+					<li>AttributeStandalone->It spends little time recovering between attacks and little effort protecting itself.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>frenzied</li>
 			</adjectives>
@@ -211,6 +274,15 @@
 			<StaggerDurationFactor>0</StaggerDurationFactor>
 		</statFactors>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its dense body reduces the harm caused by incoming attacks.</li>
+					<li>AttributeWitness->that it kept advancing after blows that should have halted it.</li>
+					<li>AttributeState->exceptionally resistant to injury, staggering and attempts to stun it.</li>
+					<li>AttributeCapability->push through punishing attacks without being stopped by a stun.</li>
+					<li>AttributeStandalone->Heavy impacts scarcely interrupt its advance, and even stunning blows fail to hold it.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>juggernaut</li>
 			</adjectives>
@@ -238,6 +310,15 @@
 			<VQEMH_PainFactor>0</VQEMH_PainFactor>
 		</statFactors>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its nervous response does not produce ordinary injury pain.</li>
+					<li>AttributeWitness->that it did not flinch despite a severe wound.</li>
+					<li>AttributeState->insensitive to the pain that would disable another creature.</li>
+					<li>AttributeCapability->keep fighting through wounds without collapsing from pain.</li>
+					<li>AttributeStandalone->Injuries still damage its body, but pain offers no means of bringing it down.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>pain-dulled</li>
 			</adjectives>
@@ -261,6 +342,15 @@
 			<PsychicSensitivity>0</PsychicSensitivity>
 		</statFactors>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its mind shows no measurable psychic sensitivity.</li>
+					<li>AttributeWitness->that it showed no response to an attempt at psychic influence.</li>
+					<li>AttributeState->without measurable sensitivity to psychic influence.</li>
+					<li>AttributeCapability->ignore psychic effects that depend on the sensitivity of its mind.</li>
+					<li>AttributeStandalone->Attempts to reach its mind encounter a complete absence of psychic response.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>psychically-deaf</li>
 			</adjectives>
@@ -285,6 +375,15 @@
 			<VQEMH_BleedFactor>0.25</VQEMH_BleedFactor>
 		</statFactors>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its unusually viscous blood escapes wounds more slowly.</li>
+					<li>AttributeWitness->that its blood seeped slowly from an open wound.</li>
+					<li>AttributeState->slow to lose blood even from open wounds.</li>
+					<li>AttributeCapability->retain blood far longer than an ordinary injured beast.</li>
+					<li>AttributeStandalone->Thick blood seeps reluctantly from its injuries.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>thick-blooded</li>
 			</adjectives>
@@ -311,6 +410,15 @@
 			<StaggerDurationFactor>0.5</StaggerDurationFactor>
 		</statFactors>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its reserves of rest do not continue to drain.</li>
+					<li>AttributeWitness->that it kept moving without signs of mounting fatigue.</li>
+					<li>AttributeState->free from the steady accumulation of a need for rest.</li>
+					<li>AttributeCapability->remain active without its reserves of rest continuing to drain.</li>
+					<li>AttributeStandalone->A pursuit can continue without the mounting fatigue that normally forces an animal to rest.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>tireless</li>
 			</adjectives>
@@ -332,6 +440,15 @@
 		</attributeTags>
 		<hediffToAdd>VQEMH_BloodFrenzy_Controller</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its aggression increases in the presence of nearby bleeding enemies.</li>
+					<li>AttributeWitness->that it rushed forward after an opponent began bleeding.</li>
+					<li>AttributeState->driven to greater speed and violence by nearby bleeding enemies.</li>
+					<li>AttributeCapability->surge into a faster, more damaging assault when nearby foes bleed.</li>
+					<li>AttributeStandalone->The presence of bleeding prey sends it into a frenzy that lingers after the trigger is gone.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>blood-frenzied</li>
 			</adjectives>
@@ -354,6 +471,15 @@
 		<hediffToAdd>VQEMH_PackHunter</hediffToAdd>
 		<summonsAdditionalMonsters>true</summonsAdditionalMonsters>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its packmates can share an identical form and attributes.</li>
+					<li>AttributeWitness->that it appeared beside two or three beasts that looked exactly like it.</li>
+					<li>AttributeState->accompanied by a small pack of beasts with the same form and traits.</li>
+					<li>AttributeCapability->overwhelm a lone opponent alongside its matching packmates.</li>
+					<li>AttributeStandalone->Several near-identical creatures arrive together, multiplying the danger of the encounter.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>pack-hunter</li>
 			</adjectives>
@@ -375,6 +501,15 @@
 		</attributeTags>
 		<hediffToAdd>VQEMH_BattleHardened_Controller</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its resistance to damage increases after repeated direct hits.</li>
+					<li>AttributeWitness->that it braced more firmly after each successive hit.</li>
+					<li>AttributeState->increasingly resistant to damage while successive hits keep landing.</li>
+					<li>AttributeCapability->build a temporary defence under repeated attacks and lose it when the blows stop.</li>
+					<li>AttributeStandalone->Every fresh hit hardens its defence for a time, making a prolonged exchange costly.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>battle-hardened</li>
 			</adjectives>
@@ -400,6 +535,15 @@
 		<bloodFilthOverride>Filth_Fuel</bloodFilthOverride>
 		<hediffToAdd>VQEMH_ExplosiveDeath</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its body stores volatile material that ignites on death.</li>
+					<li>AttributeWitness->that its body burst into flame when it died.</li>
+					<li>AttributeState->filled with volatile material that ignites when it dies.</li>
+					<li>AttributeCapability->engulf its surroundings in a fiery explosion upon death.</li>
+					<li>AttributeStandalone->Standing beside its dying body can be as dangerous as facing it alive.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>explosive</li>
 			</adjectives>
@@ -424,6 +568,15 @@
 		</exclusionTags>
 		<hediffToAdd>VQEMH_Venomous</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its natural melee attacks can carry a toxin.</li>
+					<li>AttributeWitness->that its natural weapons left wounds followed by poisoning.</li>
+					<li>AttributeState->capable of poisoning living enemies through its natural melee wounds.</li>
+					<li>AttributeCapability->deliver toxin with an injuring natural strike, reduced by the victim's resistance.</li>
+					<li>AttributeStandalone->Poison follows the wounds left by its natural weapons.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>venomous</li>
 			</adjectives>
@@ -445,6 +598,15 @@
 		</attributeTags>
 		<hediffToAdd>VQEMH_Fearsome</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its presence impairs nearby living enemies.</li>
+					<li>AttributeWitness->that its nearby opponents faltered as they tried to strike.</li>
+					<li>AttributeState->terrifying enough to hinder nearby living opponents in combat.</li>
+					<li>AttributeCapability->slow nearby living enemies and spoil the accuracy of their melee attacks.</li>
+					<li>AttributeStandalone->Living fighters falter in its presence, while mechanoids remain unmoved.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>fearsome</li>
 			</adjectives>
@@ -466,6 +628,15 @@
 		</attributeTags>
 		<hediffToAdd>VQEMH_Lifesteal</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its successful natural attacks can repair some of its own injuries.</li>
+					<li>AttributeWitness->that its wounds began to mend after it injured a living opponent.</li>
+					<li>AttributeState->able to repair its own injuries by harming living prey.</li>
+					<li>AttributeCapability->mend recoverable wounds when its natural melee attacks injure a living enemy.</li>
+					<li>AttributeStandalone->Fresh injuries close on its body as its natural weapons draw life from an opponent.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>lifestealer</li>
 			</adjectives>
@@ -487,6 +658,15 @@
 		</attributeTags>
 		<abilityToAdd>VQEMH_AcidSpit</abilityToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its glands produce a corrosive spray.</li>
+					<li>AttributeWitness->that it spat a broad spray that kept burning after it landed.</li>
+					<li>AttributeState->equipped with glands that produce a lingering corrosive spray.</li>
+					<li>AttributeCapability->spit acid across a cone and leave those hit suffering continued corrosion.</li>
+					<li>AttributeStandalone->Acid clings to the victims caught in its spreading spray.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>acid-spitting</li>
 			</adjectives>
@@ -508,6 +688,15 @@
 		</attributeTags>
 		<abilityToAdd>VQEMH_FlameSpit</abilityToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its neck stores a supply of flammable bile.</li>
+					<li>AttributeWitness->that it spat a stream of sticky flame.</li>
+					<li>AttributeState->equipped with neck sacs that store sticky, flammable bile.</li>
+					<li>AttributeCapability->spew a cone of burning liquid that ignites victims and leaves ground fires.</li>
+					<li>AttributeStandalone->Sticky flame spills from its mouth and pools across the ground ahead.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>flame-spitting</li>
 			</adjectives>
@@ -529,6 +718,15 @@
 		</attributeTags>
 		<abilityToAdd>VQEMH_Fireball</abilityToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its mouth can launch concentrated burning projectiles.</li>
+					<li>AttributeWitness->that it hurled a burning ball that burst among its opponents.</li>
+					<li>AttributeState->able to form and expel an explosive burning projectile.</li>
+					<li>AttributeCapability->launch a fireball that bursts into an incendiary blast on impact.</li>
+					<li>AttributeStandalone->A burning projectile leaves its mouth before erupting among its targets.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>fireball-spitting</li>
 			</adjectives>
@@ -557,6 +755,15 @@
 		</prerequisiteTags>
 		<abilityToAdd>VQEMH_LongJump</abilityToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its powerful muscles support medium-distance leaps.</li>
+					<li>AttributeWitness->that it crossed the gap in a single powerful leap.</li>
+					<li>AttributeState->equipped for powerful leaps across a medium distance.</li>
+					<li>AttributeCapability->spring over a gap and land beyond the reach of nearby enemies.</li>
+					<li>AttributeStandalone->A sudden leap carries its whole body across the intervening ground.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>leaping</li>
 				<li>long-jumping</li>

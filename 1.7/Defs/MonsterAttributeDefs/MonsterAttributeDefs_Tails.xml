@@ -31,6 +31,15 @@
 			<MoveSpeed>0.5</MoveSpeed>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its bushy tail assists balance during movement.</li>
+					<li>AttributeWitness->that its bushy tail twitched behind each stride.</li>
+					<li>AttributeState->bushy-tailed, with a furred counterbalance behind its body.</li>
+					<li>AttributeCapability->steady its movement with the sweep of its canine tail.</li>
+					<li>AttributeStandalone->A thick brush of fur follows each movement of its balancing tail.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>furry</li>
 				<li>bushy</li>
@@ -86,6 +95,15 @@
 			<MeleeCooldownFactor>0.95</MeleeCooldownFactor>
 		</statFactors>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its supple tail assists quick changes in direction.</li>
+					<li>AttributeWitness->that its long smooth tail flexed with every turn.</li>
+					<li>AttributeState->smooth-tailed, with a supple appendage tapering behind its rump.</li>
+					<li>AttributeCapability->use its flexible tail to steady quick turns and close-range movements.</li>
+					<li>AttributeStandalone->Its unbroken tail surface bends smoothly with every change of direction.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>smooth</li>
 				<li>sleek</li>
@@ -147,6 +165,15 @@
 		<abilityToAdd>VQEMH_TailWhipStrike</abilityToAdd>
 		<hediffToAdd>VQEMH_WhipTail</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its elongated tail supports a forceful lashing attack.</li>
+					<li>AttributeWitness->that its long tail snapped outward with a bruising crack.</li>
+					<li>AttributeState->long-tailed, with a muscular base narrowing into a flexible lash.</li>
+					<li>AttributeCapability->sweep a cone of nearby enemies with a forceful tail whip.</li>
+					<li>AttributeStandalone->The long tail coils behind it before snapping outward in a broad lash.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>whiplike</li>
 				<li>lashing</li>
@@ -200,6 +227,15 @@
 		<texturePath>Things/BodyParts/Tails/BeastTail_Short</texturePath>
 		<outlinePath>Things/BodyParts/Tails/BeastTail_Short_Outline</outlinePath>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its tail terminates in a compact stump.</li>
+					<li>AttributeWitness->that it had only a short stump behind its rump.</li>
+					<li>AttributeState->short-tailed, with little more than a stump behind its rump.</li>
+					<li>AttributeCapability->flick its compact tail without extending it far beyond its body.</li>
+					<li>AttributeStandalone->A small, blunt stump marks the end of its tail.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>stumpy</li>
 				<li>stub-tailed</li>
@@ -244,6 +280,15 @@
 		<outlinePath>Things/BodyParts/Tails/BeastTail_Stinger_Outline</outlinePath>
 		<hediffToAdd>VQEMH_Stinger</hediffToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its tail ends in a toxin-delivering needle.</li>
+					<li>AttributeWitness->that its tail flicked forward with a needle at the tip.</li>
+					<li>AttributeState->armed with a needle-like stinger at the end of its tail.</li>
+					<li>AttributeCapability->deliver more toxin through deeper tail wounds, unless the victim resists it.</li>
+					<li>AttributeStandalone->A venomous needle waits at the tip of its flexible tail.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>venom-tailed</li>
 				<li>needle-tipped</li>
@@ -292,6 +337,15 @@
 			<MoveSpeed>-0.15</MoveSpeed>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its broad tail base contains substantial striking muscle.</li>
+					<li>AttributeWitness->that its heavy tail struck with a broad, battering slap.</li>
+					<li>AttributeState->heavy-tailed, with broad muscle packed along the tail's base.</li>
+					<li>AttributeCapability->batter an opponent with the broad side of its muscular tail.</li>
+					<li>AttributeStandalone->Its thick tail drags a heavy counterweight behind the rest of its body.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>thick-tailed</li>
 				<li>broad-tailed</li>
@@ -335,6 +389,15 @@
 		<hediffToAdd>VQEMH_MaceTail</hediffToAdd>
 		<abilityToAdd>VQEMH_MaceSweep</abilityToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its flexible tail carries a heavy striking mace.</li>
+					<li>AttributeWitness->that its tail ended in an enormous club-like mass.</li>
+					<li>AttributeState->armed with a great tail mace on a flexible stem.</li>
+					<li>AttributeCapability->sweep its tail mace through nearby enemies with armour-piercing blunt force.</li>
+					<li>AttributeStandalone->A heavy club swings from the end of its thick, flexible tail.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>mace-tailed</li>
 				<li>heavy-swinging</li>
@@ -378,6 +441,15 @@
 		<hediffToAdd>VQEMH_SpikedTail</hediffToAdd>
 		<abilityToAdd>VQEMH_SpikeSweep</abilityToAdd>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its tail bears four large penetrating spikes.</li>
+					<li>AttributeWitness->that its four tail spikes flashed as it turned.</li>
+					<li>AttributeState->armed with four large spikes projecting from its tail.</li>
+					<li>AttributeCapability->drive its tail spikes through a cone of nearby enemies with high armour penetration.</li>
+					<li>AttributeStandalone->Four great points turn the end of its tail into a sweeping stabbing weapon.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>spike-tailed</li>
 				<li>barbed</li>
@@ -421,6 +493,15 @@
 		<texturePath>Things/BodyParts/Tails/BeastTail_ShortFur</texturePath>
 		<outlinePath>Things/BodyParts/Tails/BeastTail_ShortFur_Outline</outlinePath>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its tail forms a small tuft close to the rump.</li>
+					<li>AttributeWitness->that it had a little furry tuft behind its rump.</li>
+					<li>AttributeState->short-tailed, with a small furry tuft close to its rump.</li>
+					<li>AttributeCapability->twitch the little tuft of fur that forms its short tail.</li>
+					<li>AttributeStandalone->A compact tuft gives its short tail a soft, rounded outline.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>tuft-tailed</li>
 				<li>bobtailed</li>
@@ -470,6 +551,15 @@
 			<StaggerDurationFactor>0.85</StaggerDurationFactor>
 		</statFactors>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its long furred tail assists balance during rapid movement.</li>
+					<li>AttributeWitness->that its long tail streamed behind it as it ran.</li>
+					<li>AttributeState->long-tailed, with flowing fur extending well behind its body.</li>
+					<li>AttributeCapability->keep its balance at speed with its long, furred tail.</li>
+					<li>AttributeStandalone->Long strands of fur trail from the tail as it changes direction.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>plume-tailed</li>
 				<li>bushy-tailed</li>

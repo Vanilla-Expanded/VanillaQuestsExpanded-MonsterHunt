@@ -21,6 +21,15 @@
 		</colorOverrides>
 		<leatherOverride>Leather_Light</leatherOverride>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its outer hide forms a thin, lightweight layer.</li>
+					<li>AttributeWitness->that its skin looked thin beneath the light.</li>
+					<li>AttributeState->covered in thin, light hide that adds little protection.</li>
+					<li>AttributeCapability->bend and stretch its lightweight skin as its body moves.</li>
+					<li>AttributeStandalone->A thin outer hide lies close to the muscles beneath.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>lightleathered</li>
 			</adjectives>
@@ -47,6 +56,15 @@
 			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its hide provides moderate resistance to cuts and impacts.</li>
+					<li>AttributeWitness->that its hide flexed like thick, ordinary leather.</li>
+					<li>AttributeState->covered in ordinary, resilient leather with modest protective value.</li>
+					<li>AttributeCapability->withstand some cuts and impacts through its tough outer hide.</li>
+					<li>AttributeStandalone->Its plain leather bends readily while offering a modest barrier against injury.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>plainleathered</li>
 			</adjectives>
@@ -74,6 +92,15 @@
 			<ComfyTemperatureMax>5</ComfyTemperatureMax>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its skin supports a covering of insulating feathers.</li>
+					<li>AttributeWitness->that its feathers shifted over a delicate layer of skin.</li>
+					<li>AttributeState->covered in delicate skin beneath a layer of insulating feathers.</li>
+					<li>AttributeCapability->retain warmth beneath the feathers rooted in its thin skin.</li>
+					<li>AttributeStandalone->Feathers shift over a fine skin that offers little physical protection.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>birdskinned</li>
 			</adjectives>
@@ -102,6 +129,15 @@
 			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its thick skin provides substantial resistance to cuts.</li>
+					<li>AttributeWitness->that its skin hung in thick, leathery folds.</li>
+					<li>AttributeState->wrapped in thick, folded skin that resists sharp blows.</li>
+					<li>AttributeCapability->turn aside some cutting attacks with its heavy leathery hide.</li>
+					<li>AttributeStandalone->Deep wrinkles break up the surface of its thick, elephant-like skin.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>elephant-leathered</li>
 			</adjectives>
@@ -131,6 +167,15 @@
 			<ComfyTemperatureMax>4</ComfyTemperatureMax>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its supple hide carries a covering of short coarse fur.</li>
+					<li>AttributeWitness->that its short fur lay over a supple leathery hide.</li>
+					<li>AttributeState->covered in supple leather beneath short, coarse fur.</li>
+					<li>AttributeCapability->soften minor cuts and impacts with its fur-covered hide.</li>
+					<li>AttributeStandalone->Short rough hairs lie close against its flexible, dog-like skin.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>dog-leathered</li>
 			</adjectives>
@@ -160,6 +205,15 @@
 			<ComfyTemperatureMax>4</ComfyTemperatureMax>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its dense pelt provides strong insulation against cold.</li>
+					<li>AttributeWitness->that its dense fur bristled over a tough hide.</li>
+					<li>AttributeState->clad in dense wolf-like fur over a protective hide.</li>
+					<li>AttributeCapability->endure cold weather beneath its thick pelt.</li>
+					<li>AttributeStandalone->A dense coat traps warmth close to the tough skin below.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>dog-leathered</li>
 			</adjectives>
@@ -192,6 +246,15 @@
 			<ComfyTemperatureMax>12</ComfyTemperatureMax>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its sleek dark pelt provides resistance to sharp attacks.</li>
+					<li>AttributeWitness->that its dark pelt gleamed as it moved.</li>
+					<li>AttributeState->covered in a sleek, dark pelt with a tough hide beneath.</li>
+					<li>AttributeCapability->resist cutting attacks through its close-fitting feline pelt.</li>
+					<li>AttributeStandalone->A dark sheen follows the movement of its short, sleek fur.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>panthera-furred</li>
 			</adjectives>
@@ -221,6 +284,15 @@
 			<ComfyTemperatureMax>12</ComfyTemperatureMax>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its resilient hide helps regulate temperature in hot climates.</li>
+					<li>AttributeWitness->that its sandy hide flexed over the muscles beneath.</li>
+					<li>AttributeState->covered in resilient, sandy-coloured hide suited to hot climates.</li>
+					<li>AttributeCapability->tolerate high temperatures beneath its camel-like covering.</li>
+					<li>AttributeStandalone->Its sandy hide forms a tough outer layer adapted to hot surroundings.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>camelhided</li>
 			</adjectives>
@@ -253,6 +325,15 @@
 			<ComfyTemperatureMax>4</ComfyTemperatureMax>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its blue-grey pelt provides insulation against cold.</li>
+					<li>AttributeWitness->that its thick pelt showed a blue-grey tint.</li>
+					<li>AttributeState->clad in thick blue-grey fur that shelters it from cold.</li>
+					<li>AttributeCapability->retain body warmth beneath its dense blue-tinged pelt.</li>
+					<li>AttributeStandalone->Blue-grey hairs form a deep, insulating coat over its hide.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>bluefurred</li>
 			</adjectives>
@@ -282,6 +363,15 @@
 			<ComfyTemperatureMax>8</ComfyTemperatureMax>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its coarse fur covers a strong protective hide.</li>
+					<li>AttributeWitness->that its dense fur rose over tough, bear-like skin.</li>
+					<li>AttributeState->wrapped in coarse bear-like fur over strong, protective skin.</li>
+					<li>AttributeCapability->resist injury and temperature extremes beneath its heavy pelt.</li>
+					<li>AttributeStandalone->Coarse guard hairs rise from a dense coat over tough leather.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>bearskinned</li>
 			</adjectives>
@@ -309,6 +399,15 @@
 			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its outer hide resembles lightly protected human skin.</li>
+					<li>AttributeWitness->that its hide looked disturbingly like stretched human skin.</li>
+					<li>AttributeState->covered in unsettling hide that resembles stretched human skin.</li>
+					<li>AttributeCapability->flex its human-like outer skin over the muscles beneath.</li>
+					<li>AttributeStandalone->The texture of its hide is disturbingly familiar despite the creature beneath it.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>human-leathered</li>
 			</adjectives>
@@ -336,6 +435,15 @@
 			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its smooth skin carries sparse coarse bristles.</li>
+					<li>AttributeWitness->that its smooth hide was dotted with coarse bristles.</li>
+					<li>AttributeState->covered in smooth skin dotted with sparse, coarse bristles.</li>
+					<li>AttributeCapability->bend its bristled hide readily as it moves.</li>
+					<li>AttributeStandalone->Scattered stiff bristles interrupt the otherwise smooth surface of its skin.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>pigskinned</li>
 			</adjectives>
@@ -368,6 +476,15 @@
 			<ComfyTemperatureMax>4</ComfyTemperatureMax>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its rich fur covers a soft insulating undercoat.</li>
+					<li>AttributeWitness->that its rich fur showed a reddish cast.</li>
+					<li>AttributeState->wrapped in rich, reddish fur over a soft undercoat.</li>
+					<li>AttributeCapability->retain warmth within its soft, fox-like pelt.</li>
+					<li>AttributeStandalone->A fine undercoat lies beneath the richer outer hairs of its fur.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>foxfurred</li>
 			</adjectives>
@@ -398,6 +515,15 @@
 			<ArmorRating_Blunt>0.13</ArmorRating_Blunt>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its greenish reptile hide resists cuts and blunt impacts.</li>
+					<li>AttributeWitness->that its greenish hide flexed as it moved.</li>
+					<li>AttributeState->covered in greenish reptilian hide with a protective surface.</li>
+					<li>AttributeCapability->resist cuts and impacts with its lizard-like skin.</li>
+					<li>AttributeStandalone->Green reptile hide flexes over its body as it moves.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>lizardskinned</li>
 			</adjectives>
@@ -428,6 +554,15 @@
 			<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its thick reptile skin carries heavy protective scales.</li>
+					<li>AttributeWitness->that its dark green hide looked unusually thick.</li>
+					<li>AttributeState->clad in darkened lizardskin with unusually thick protective scales.</li>
+					<li>AttributeCapability->resist stronger blows with its thickened layer of reptile hide.</li>
+					<li>AttributeStandalone->Its dark, heavy scales still yield ordinary lizardskin when harvested.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>thick-lizardskinned</li>
 			</adjectives>
@@ -462,6 +597,15 @@
 			<MoveSpeed>0.5</MoveSpeed>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its smooth overlapping scales flex readily with movement.</li>
+					<li>AttributeWitness->that its yellow-green scales slid smoothly over one another.</li>
+					<li>AttributeState->covered in supple, yellow-green scales that favour swift movement.</li>
+					<li>AttributeCapability->move more quickly beneath its flexible snake-like hide.</li>
+					<li>AttributeStandalone->A yellow tint distinguishes its smooth scales, which yield ordinary lizardskin.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>snakeskinned</li>
 			</adjectives>
@@ -497,6 +641,15 @@
 			<ComfyTemperatureMax>2</ComfyTemperatureMax>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its long rugged fur provides strong insulation against cold.</li>
+					<li>AttributeWitness->that its long coat hung in a heavy, rugged mass.</li>
+					<li>AttributeState->buried beneath long, rugged fur and a strong protective hide.</li>
+					<li>AttributeCapability->withstand bitter cold beneath its heavy coat.</li>
+					<li>AttributeStandalone->Long, coarse fur hangs in a thick mass over its resilient skin.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>heavy-furred</li>
 			</adjectives>
@@ -526,6 +679,15 @@
 			<ComfyTemperatureMax>2</ComfyTemperatureMax>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its durable grey hide strongly resists sharp attacks.</li>
+					<li>AttributeWitness->that its grey hide folded over an exceptionally tough skin.</li>
+					<li>AttributeState->covered in exceptionally tough grey hide with heavy folds.</li>
+					<li>AttributeCapability->resist sharp attacks through its dense, rhinoceros-like skin.</li>
+					<li>AttributeStandalone->Thick grey folds protect a hide that is difficult to cut through.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>rhinoceros-leathered</li>
 			</adjectives>
@@ -561,6 +723,15 @@
 			<ComfyTemperatureMax>10</ComfyTemperatureMax>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its pale pelt provides exceptional resistance to sharp attacks.</li>
+					<li>AttributeWitness->that its pale fur remained intact beneath a violent blow.</li>
+					<li>AttributeState->clad in luxurious pale fur over an exceptionally protective hide.</li>
+					<li>AttributeCapability->resist sharp weapons and tolerate a wide range of temperatures beneath its pelt.</li>
+					<li>AttributeStandalone->Fine pale fur conceals leather of extraordinary toughness.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>thrumbofurred</li>
 			</adjectives>
@@ -589,6 +760,15 @@
 			<ComfyTemperatureMin>-8</ComfyTemperatureMin>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its scarred hide forms a highly cut-resistant outer covering.</li>
+					<li>AttributeWitness->that its hide looked covered in ugly healed scars.</li>
+					<li>AttributeState->covered in scarred, whorled hide with formidable resistance to cuts.</li>
+					<li>AttributeCapability->endure cutting attacks beneath its ugly, hardened skin.</li>
+					<li>AttributeStandalone->Healed-looking scars twist across the surface of its dense dreadleather hide.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>dread-leathered</li>
 			</adjectives>
@@ -617,6 +797,15 @@
 			<ComfyTemperatureMin>-8</ComfyTemperatureMin>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its coarse hide provides substantial resistance to sharp attacks.</li>
+					<li>AttributeWitness->that its coarse hide looked scarred and weathered.</li>
+					<li>AttributeState->covered in coarse, scarred beasthide with a faint smell of decay.</li>
+					<li>AttributeCapability->resist sharp blows beneath its rugged outer leather.</li>
+					<li>AttributeStandalone->A stale odour clings to its rough, weathered hide.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>beasthided</li>
 			</adjectives>
@@ -647,6 +836,15 @@
 			<ComfyTemperatureMax>2</ComfyTemperatureMax>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its dark beasthide forms dense protective layers.</li>
+					<li>AttributeWitness->that its dark hide looked layered and unusually dense.</li>
+					<li>AttributeState->wrapped in dense, dark layers of unusually thick beasthide.</li>
+					<li>AttributeCapability->absorb substantial punishment through its layered protective skin.</li>
+					<li>AttributeStandalone->Dark folds reveal the depth of its thickened beasthide.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>thick-beasthided</li>
 			</adjectives>
@@ -677,6 +875,15 @@
 			<ComfyTemperatureMax>4</ComfyTemperatureMax>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its naturally hardened hide forms protective plates.</li>
+					<li>AttributeWitness->that its hide moved in naturally hardened plates.</li>
+					<li>AttributeState->encased in naturally hardened plates of beasthide.</li>
+					<li>AttributeCapability->withstand heavy physical attacks behind its hardened hide plates.</li>
+					<li>AttributeStandalone->Broad plates of dense leather shift against one another across its body.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>armoured-beasthided</li>
 			</adjectives>
@@ -711,6 +918,15 @@
 			<ArmorRating_Heat>0.6</ArmorRating_Heat>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its hide carries overlapping scales of steel.</li>
+					<li>AttributeWitness->that its steel scales scraped against one another.</li>
+					<li>AttributeState->covered in overlapping plates of dull grey steel.</li>
+					<li>AttributeCapability->resist physical blows and heat with its metallic outer scales.</li>
+					<li>AttributeStandalone->Steel plates scrape together as the creature moves beneath them.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>steelscaled</li>
 			</adjectives>
@@ -745,6 +961,15 @@
 			<ArmorRating_Heat>1</ArmorRating_Heat>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its pale scales contain exceptionally durable plasteel.</li>
+					<li>AttributeWitness->that its pale metal scales remained firm beneath a heavy blow.</li>
+					<li>AttributeState->armoured in pale scales of exceptionally durable plasteel.</li>
+					<li>AttributeCapability->withstand severe physical punishment and heat behind its plasteel scales.</li>
+					<li>AttributeStandalone->Pale metal plates form an unusually strong shell around its body.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>plasteelscaled</li>
 			</adjectives>
@@ -779,6 +1004,15 @@
 			<ArmorRating_Heat>1</ArmorRating_Heat>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its granite scales provide heavy physical protection.</li>
+					<li>AttributeWitness->that its thick granite scales ground against one another.</li>
+					<li>AttributeState->encased in thick, interlocking scales of hard granite.</li>
+					<li>AttributeCapability->resist heavy blows and heat beneath its granite covering.</li>
+					<li>AttributeStandalone->The coarse grain of granite marks each of its heavy stone scales.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>granitescaled</li>
 			</adjectives>
@@ -813,6 +1047,15 @@
 			<ArmorRating_Heat>1</ArmorRating_Heat>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its pale marble scales carry visible veins.</li>
+					<li>AttributeWitness->that its pale scales showed fine stone veins.</li>
+					<li>AttributeState->covered in pale, veined plates of marble.</li>
+					<li>AttributeCapability->withstand heat and some physical blows behind its marble scales.</li>
+					<li>AttributeStandalone->Fine veins run through the smooth pale stone covering its hide.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>marblescaled</li>
 			</adjectives>
@@ -847,6 +1090,15 @@
 			<ArmorRating_Heat>1</ArmorRating_Heat>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its coarse sandstone scales form layered protective plates.</li>
+					<li>AttributeWitness->that its hide looked covered in coarse slabs of sandstone.</li>
+					<li>AttributeState->covered in layered scales of coarse, earthy sandstone.</li>
+					<li>AttributeCapability->resist heat and physical attacks with its sandstone plates.</li>
+					<li>AttributeStandalone->Earth-coloured grains give its overlapping stone scales a rough surface.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>sandstonescaled</li>
 			</adjectives>
@@ -881,6 +1133,15 @@
 			<ArmorRating_Heat>1</ArmorRating_Heat>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its dark slate scales form flat overlapping plates.</li>
+					<li>AttributeWitness->that its dark scales shifted like overlapping slate tiles.</li>
+					<li>AttributeState->armoured in flat, dark plates of overlapping slate.</li>
+					<li>AttributeCapability->resist heat and soften incoming blows with its slate scales.</li>
+					<li>AttributeStandalone->Thin-looking layers trace the edges of its dark stone armour.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>slatescaled</li>
 			</adjectives>
@@ -915,6 +1176,15 @@
 			<ArmorRating_Heat>0.6</ArmorRating_Heat>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its golden scales consist of comparatively soft metal.</li>
+					<li>AttributeWitness->that its scales shone with a warm metallic gleam.</li>
+					<li>AttributeState->covered in gleaming scales of comparatively soft gold.</li>
+					<li>AttributeCapability->soften some blows beneath its valuable golden scales.</li>
+					<li>AttributeStandalone->A warm metallic gleam moves across the gold plates covering its body.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>goldscaled</li>
 			</adjectives>
@@ -949,6 +1219,15 @@
 			<ArmorRating_Heat>0.6</ArmorRating_Heat>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its pale silver scales form a close overlapping layer.</li>
+					<li>AttributeWitness->that its silver scales flashed in the light.</li>
+					<li>AttributeState->clad in pale, overlapping scales of silver.</li>
+					<li>AttributeCapability->resist some physical blows with its close-set silver plates.</li>
+					<li>AttributeStandalone->Light flashes along the edges of its silvery outer scales.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>silverscaled</li>
 			</adjectives>
@@ -983,6 +1262,15 @@
 			<ArmorRating_Heat>1</ArmorRating_Heat>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its polished green scales consist of brittle jade.</li>
+					<li>AttributeWitness->that its green scales shone with a polished stone surface.</li>
+					<li>AttributeState->covered in polished green scales of brittle jade.</li>
+					<li>AttributeCapability->resist heat behind its jade scales, despite their limited toughness.</li>
+					<li>AttributeStandalone->A smooth green shine conceals the brittle stone of its protective scales.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>jadescaled</li>
 			</adjectives>
@@ -1017,6 +1305,15 @@
 			<ArmorRating_Heat>1</ArmorRating_Heat>
 		</statOffsets>
 		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its glossy black scales consist of volcanic glass.</li>
+					<li>AttributeWitness->that its scales shone like black glass.</li>
+					<li>AttributeState->clad in glossy black scales of brittle volcanic glass.</li>
+					<li>AttributeCapability->resist heat beneath its obsidian covering, though the glass remains brittle.</li>
+					<li>AttributeStandalone->Black glass gleams across its body in overlapping volcanic scales.</li>
+				</rulesStrings>
+			</descriptionRules>
 			<adjectives>
 				<li>obsidianscaled</li>
 			</adjectives>
