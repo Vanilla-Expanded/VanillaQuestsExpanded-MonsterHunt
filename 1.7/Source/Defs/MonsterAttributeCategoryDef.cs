@@ -9,6 +9,6 @@ namespace VEF.Monsters
 {
     public class MonsterAttributeCategoryDef : Def
     {
-        public float categoryAppearanceChance = 1f;
+       
     }
 }

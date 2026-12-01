@@ -29,6 +29,8 @@ namespace VEF.Monsters
 
         public int essentialAttachmentAmount = 1;
 
+        public float chanceForWings = 0.5f;
+
         public string attributeName = "VQEMH_MonsterAttributes";
 
         public string attributeDesc = "VQEMH_MonsterAttributes_Desc";

@@ -23,7 +23,6 @@
 	<VEF.Monsters.MonsterAttributeCategoryDef>
 		<defName>VQEMH_Wings</defName>
 		<label>wings</label>
-		<categoryAppearanceChance>0.5</categoryAppearanceChance>
 		<description>This represents wings or similar appendages.</description>
 	</VEF.Monsters.MonsterAttributeCategoryDef>
 	<VEF.Monsters.MonsterAttributeCategoryDef>

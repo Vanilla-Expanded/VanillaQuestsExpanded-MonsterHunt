@@ -212,7 +212,7 @@ namespace VEF.Monsters
             }
 
             //Select wing attribute, if possible
-            if (Rand.Chance(InternalDefOf.VQEMH_Wings.categoryAppearanceChance))
+            if (Rand.Chance(comp.Props.chanceForWings))
             {
                 List<MonsterAttributeDef> possibleWingsInBudget = GetPossibleAttributes(comp, collatedTags, powerLevelBudget, x => x.category == InternalDefOf.VQEMH_Wings);
                 if (possibleWingsInBudget.Count > 0)
