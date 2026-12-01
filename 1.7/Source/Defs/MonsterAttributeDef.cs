@@ -193,6 +193,11 @@ namespace VEF.Monsters
                 sb.AppendLineTagged("VQEMH_WeaponAdded".Translate().Colorize(ColoredText.TipSectionTitleColor) + ": " + weaponToAdd.LabelCap);
                 sb.AppendLine();
             }
+            if (!crossbreedsWith.NullOrEmpty())
+            {
+                sb.AppendLineTagged("VQEMH_CrossbreedsWith".Translate().Colorize(ColoredText.TipSectionTitleColor) + ": " + crossbreedsWith);
+                sb.AppendLine();
+            }
 
             bool effectsTitleWritten = false;
             if (!statFactors.NullOrEmpty())
