@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	
+	<BodyPartDef>
+		<defName>VQEMH_LeftCreatureLimb</defName>
+		<label>left limb</label>
+		<hitPoints>30</hitPoints>
+		<frostbiteVulnerability>1</frostbiteVulnerability>
+		<skinCovered>true</skinCovered>
+	</BodyPartDef>
+	<BodyPartDef>
+		<defName>VQEMH_RightCreatureLimb</defName>
+		<label>right limb</label>
+		<hitPoints>30</hitPoints>
+		<frostbiteVulnerability>1</frostbiteVulnerability>
+		<skinCovered>true</skinCovered>
+	</BodyPartDef>
+	<BodyPartDef>
+		<defName>VQEMH_LeftCreatureBlade</defName>
+		<label>left claws</label>
+		<hitPoints>15</hitPoints>
+		<skinCovered>false</skinCovered>
+		<bleedRate>0</bleedRate>
+		<solid>true</solid>
+	</BodyPartDef>
+	<BodyPartDef>
+		<defName>VQEMH_RightCreatureBlade</defName>
+		<label>right claws</label>
+		<hitPoints>15</hitPoints>
+		<skinCovered>false</skinCovered>
+		<solid>true</solid>
+		<bleedRate>0</bleedRate>
+	</BodyPartDef>
+	<BodyPartDef>
+		<defName>VQEMH_Thorax</defName>
+		<label>thorax</label>
+		<hitPoints>60</hitPoints>
+		<frostbiteVulnerability>0.8</frostbiteVulnerability>
+		<skinCovered>false</skinCovered>
+	</BodyPartDef>
+	
+</Defs>

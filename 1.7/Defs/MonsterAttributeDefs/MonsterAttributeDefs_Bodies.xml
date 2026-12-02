@@ -1032,4 +1032,512 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
+		<defName>VQEMH_WurmBody</defName>
+		<label>wurm body</label>
+		<description>A thick, reptilian body with a snake-like rear and two powerful front legs. It drags its heavy coils forward, gripping prey with its foreclaws.</description>
+		<iconPath>UI/Attributes/Body/Attribute_Body_Wurm</iconPath>
+		<powerLevel>1</powerLevel>
+		<commonality>5</commonality>
+		<attributeTags>
+			<li>Scaly</li>
+			<li>Legged</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_Wurm</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_Wurm_Outline</outlinePath>
+		<headAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 0.32)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.10)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(0.6, 0, 0.7)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.6, 0, 0.7)</offset>
+				</dataWest>
+			</li>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.66</headAttachmentScale>
+		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its serpentine rear is propelled by two strong forelegs.</li>
+					<li>AttributeWitness->that it hauled a thick, tapering body forward on two legs.</li>
+					<li>AttributeState->thick-bodied and scaly, with two forelegs ahead of a tapering rear.</li>
+					<li>AttributeCapability->haul its serpentine bulk forward and strike with its foreclaws.</li>
+					<li>AttributeStandalone->Two strong forelegs pull a long, unbroken body that has no separate tail.</li>
+				</rulesStrings>
+			</descriptionRules>
+			<adjectives>
+				<li>wurm-like</li>
+				<li>thick-bodied</li>
+				<li>low-slung</li>
+				<li>reptilian</li>
+				<li>crawling</li>
+				<li>muscular</li>
+				<li>scaled</li>
+			</adjectives>
+			<traits>
+				<li>thick serpentine torso</li>
+				<li>powerful forelegs</li>
+				<li>tapering rear</li>
+				<li>overlapping scales</li>
+			</traits>
+			<prefixSymbols>
+				<li>Wurm</li>
+				<li>Scale</li>
+				<li>Serpent</li>
+				<li>Coil</li>
+				<li>Slither</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>wurm</li>
+				<li>crawler</li>
+				<li>serpent</li>
+				<li>hauler</li>
+				<li>slither</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
+		<defName>VQEMH_ArachnidBody</defName>
+		<label>arachnid body</label>
+		<description>A huge, furry spider-like frame carried on eight muscular legs. Its low, broad body moves with unsettling speed, while hooked forelegs rake anything within reach.</description>
+		<iconPath>UI/Attributes/Body/Attribute_Body_Arachnid</iconPath>
+		<powerLevel>4</powerLevel>
+		<commonality>2</commonality>
+		<attributeTags>
+			<li>Furry</li>
+			<li>Legged</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_Arachnid</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_Arachnid_Outline</outlinePath>
+		<headAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 0.32)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.10)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(1, 0, -0.15)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-1, 0, -0.15)</offset>
+				</dataWest>
+			</li>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.66</headAttachmentScale>
+		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its eight legs support a broad, low body.</li>
+					<li>AttributeWitness->that it skittered forward on eight furred legs.</li>
+					<li>AttributeState->broad and low, with eight furry legs spread around its torso.</li>
+					<li>AttributeCapability->skitter rapidly into reach and slash with its hooked front limbs.</li>
+					<li>AttributeStandalone->Eight furred legs surround a squat body without a separate tail.</li>
+				</rulesStrings>
+			</descriptionRules>
+			<adjectives>
+				<li>arachnid</li>
+				<li>furry</li>
+				<li>many-legged</li>
+				<li>skittering</li>
+				<li>sprawling</li>
+				<li>predatory</li>
+				<li>swift</li>
+			</adjectives>
+			<traits>
+				<li>eight furred legs</li>
+				<li>broad abdomen</li>
+				<li>low sprawling body</li>
+				<li>hooked foreleg claws</li>
+			</traits>
+			<prefixSymbols>
+				<li>Arach</li>
+				<li>Spider</li>
+				<li>Skitter</li>
+				<li>Velvet</li>
+				<li>Scuttle</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>spider</li>
+				<li>weaver</li>
+				<li>skitterer</li>
+				<li>scuttler</li>
+				<li>lurker</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
+		<defName>VQEMH_PrimateBody</defName>
+		<label>primate body</label>
+		<description>A broad, furry primate frame with a hunched back, long muscular arms and enormous fists. It advances on its knuckles before hammering prey with crushing blows.</description>
+		<iconPath>UI/Attributes/Body/Attribute_Body_Primate</iconPath>
+		<powerLevel>2</powerLevel>
+		<commonality>3</commonality>
+		<attributeTags>
+			<li>Furry</li>
+			<li>Legged</li>
+			<li>TailSocket</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_Primate</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_Primate_Outline</outlinePath>
+		<headAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 0.32)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.10)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(0.90, 0, 0.15)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.90, 0, 0.15)</offset>
+				</dataWest>
+			</li>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.66</headAttachmentScale>
+		<tailAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, -0.6)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.4)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(-0.85, 0, -0.3)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(0.85, 0, -0.3)</offset>
+				</dataWest>
+			</li>
+		</tailAttachmentPoints>
+		<tailAttachmentScale>0.66</tailAttachmentScale>
+		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its long muscular arms terminate in large striking fists.</li>
+					<li>AttributeWitness->that it advanced on its knuckles before raising its fists.</li>
+					<li>AttributeState->broad-shouldered and furry, with long arms ending in enormous fists.</li>
+					<li>AttributeCapability->hammer nearby opponents with heavy, crushing punches.</li>
+					<li>AttributeStandalone->It carries much of its weight on the knuckles of its powerful forelimbs.</li>
+				</rulesStrings>
+			</descriptionRules>
+			<adjectives>
+				<li>primate</li>
+				<li>hulking</li>
+				<li>heavy-armed</li>
+				<li>knuckle-walking</li>
+				<li>broad-chested</li>
+				<li>muscular</li>
+				<li>shaggy</li>
+			</adjectives>
+			<traits>
+				<li>massive crushing fists</li>
+				<li>long muscular arms</li>
+				<li>hunched shoulders</li>
+				<li>powerful hind legs</li>
+			</traits>
+			<prefixSymbols>
+				<li>Ape</li>
+				<li>Knuckle</li>
+				<li>Fist</li>
+				<li>Brawn</li>
+				<li>Silver</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>ape</li>
+				<li>brute</li>
+				<li>crusher</li>
+				<li>knuckle</li>
+				<li>pounder</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
+		<defName>VQEMH_OstrichBody</defName>
+		<label>ostrich body</label>
+		<description>A lean, feathered frame with a long neck and powerful running legs. It trades heavy protection for quick pursuit and sharp, forceful kicks.</description>
+		<iconPath>UI/Attributes/Body/Attribute_Body_Ostrich</iconPath>
+		<powerLevel>1</powerLevel>
+		<commonality>5</commonality>
+		<attributeTags>
+			<li>Feathered</li>
+			<li>Legged</li>
+			<li>TailSocket</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_Ostrich</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_Ostrich_Outline</outlinePath>
+		<headAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 0.7)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.7)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(0.7, 0, 0.7)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.7, 0, 0.7)</offset>
+				</dataWest>
+			</li>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.66</headAttachmentScale>
+		<tailAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, -0.6)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.4)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(-0.85, 0, -0.3)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(0.85, 0, -0.3)</offset>
+				</dataWest>
+			</li>
+		</tailAttachmentPoints>
+		<tailAttachmentScale>0.66</tailAttachmentScale>
+		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its long neck rises above a rounded feathered torso.</li>
+					<li>AttributeWitness->that its long neck swayed above a lean feathered body.</li>
+					<li>AttributeState->long-necked and feathered, with a rounded torso above two running legs.</li>
+					<li>AttributeCapability->run swiftly on its long legs and deliver powerful kicks.</li>
+					<li>AttributeStandalone->A slender neck rises from its feathered body while strong feet strike the ground below.</li>
+				</rulesStrings>
+			</descriptionRules>
+			<adjectives>
+				<li>long-necked</li>
+				<li>feathered</li>
+				<li>striding</li>
+				<li>fleet-footed</li>
+				<li>long-legged</li>
+				<li>alert</li>
+				<li>lean</li>
+			</adjectives>
+			<traits>
+				<li>long flexible neck</li>
+				<li>powerful running legs</li>
+				<li>rounded feathered torso</li>
+				<li>heavy kicking feet</li>
+			</traits>
+			<prefixSymbols>
+				<li>Stride</li>
+				<li>Ostri</li>
+				<li>Runner</li>
+				<li>Plume</li>
+				<li>Longneck</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>strider</li>
+				<li>runner</li>
+				<li>ostrich</li>
+				<li>kicker</li>
+				<li>longneck</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
+		<defName>VQEMH_EquineBody</defName>
+		<label>equine body</label>
+		<description>A lean, horse-like frame with a deep chest and long, sturdy legs. Its hard hooves deliver punishing kicks, but it lacks the thick protection of heavier beast bodies.</description>
+		<iconPath>UI/Attributes/Body/Attribute_Body_Equine</iconPath>
+		<powerLevel>0</powerLevel>
+		<commonality>5</commonality>
+		<attributeTags>
+			<li>Furry</li>
+			<li>Legged</li>
+			<li>TailSocket</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_Equine</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_Equine_Outline</outlinePath>
+		<headAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 0.32)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.10)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(0.7, 0, 0.35)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.70, 0, 0.35)</offset>
+				</dataWest>
+			</li>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.66</headAttachmentScale>
+		<tailAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, -0.6)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.4)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(-0.85, 0, -0.3)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(0.85, 0, -0.3)</offset>
+				</dataWest>
+			</li>
+		</tailAttachmentPoints>
+		<tailAttachmentScale>0.66</tailAttachmentScale>
+		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its long running legs support a deep-chested torso.</li>
+					<li>AttributeWitness->that it moved with the stride of an oversized horse.</li>
+					<li>AttributeState->deep-chested and long-legged, with the proportions of an oversized horse.</li>
+					<li>AttributeCapability->cover ground quickly and deliver solid kicks with its hooves.</li>
+					<li>AttributeStandalone->Long running limbs and a lean torso give its furry body an equine shape.</li>
+				</rulesStrings>
+			</descriptionRules>
+			<adjectives>
+				<li>equine</li>
+				<li>long-legged</li>
+				<li>lean</li>
+				<li>sure-footed</li>
+				<li>galloping</li>
+				<li>sleek</li>
+				<li>muscular</li>
+			</adjectives>
+			<traits>
+				<li>deep chest</li>
+				<li>long running legs</li>
+				<li>hard hooves</li>
+				<li>flowing mane</li>
+			</traits>
+			<prefixSymbols>
+				<li>Steed</li>
+				<li>Mane</li>
+				<li>Hoof</li>
+				<li>Gallop</li>
+				<li>Courser</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>steed</li>
+				<li>charger</li>
+				<li>courser</li>
+				<li>trotter</li>
+				<li>galloper</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
+		<defName>VQEMH_BovineBody</defName>
+		<label>bovine body</label>
+		<description>A stocky, cow-like frame with a barrel-shaped torso and sturdy legs. It moves slowly, but its heavy build absorbs punishment and its hooves deliver weighty blows.</description>
+		<iconPath>UI/Attributes/Body/Attribute_Body_Bovine</iconPath>
+		<powerLevel>1</powerLevel>
+		<commonality>5</commonality>
+		<attributeTags>
+			<li>Furry</li>
+			<li>Legged</li>
+			<li>TailSocket</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_Bovine</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_Bovine_Outline</outlinePath>
+		<headAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 0.32)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.10)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(0.90, 0, 0.15)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.90, 0, 0.15)</offset>
+				</dataWest>
+			</li>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.66</headAttachmentScale>
+		<tailAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, -0.6)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.4)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(-0.85, 0, -0.3)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(0.85, 0, -0.3)</offset>
+				</dataWest>
+			</li>
+		</tailAttachmentPoints>
+		<tailAttachmentScale>0.66</tailAttachmentScale>
+		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its barrel-shaped torso places considerable weight over sturdy legs.</li>
+					<li>AttributeWitness->that it advanced with a broad back and a deep belly.</li>
+					<li>AttributeState->stocky and barrel-bodied, with sturdy legs beneath a broad back.</li>
+					<li>AttributeCapability->stamp at nearby opponents with its heavy cloven hooves.</li>
+					<li>AttributeStandalone->Its deep belly and broad torso lend a ponderous weight to every step.</li>
+				</rulesStrings>
+			</descriptionRules>
+			<adjectives>
+				<li>bovine</li>
+				<li>stocky</li>
+				<li>broad-backed</li>
+				<li>barrel-bodied</li>
+				<li>heavyset</li>
+				<li>sturdy</li>
+				<li>shaggy</li>
+			</adjectives>
+			<traits>
+				<li>barrel-shaped torso</li>
+				<li>broad shoulders</li>
+				<li>sturdy legs</li>
+				<li>heavy hooves</li>
+			</traits>
+			<prefixSymbols>
+				<li>Bull</li>
+				<li>Ox</li>
+				<li>Bison</li>
+				<li>Brawn</li>
+				<li>Thunder</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>bull</li>
+				<li>ox</li>
+				<li>bison</li>
+				<li>stomper</li>
+				<li>grazer</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
 </Defs>

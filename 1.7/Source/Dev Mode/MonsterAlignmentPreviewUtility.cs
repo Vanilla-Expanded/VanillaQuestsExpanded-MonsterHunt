@@ -38,24 +38,7 @@ namespace VEF.Monsters
             }
 
             List<Thing> things = bounds.Cells.SelectMany(cell => cell.GetThingList(map)).Distinct().ToList();
-            List<Thing> contents = new List<Thing>();
-            foreach (Thing thing in things)
-            {
-                if (thing is Pawn pawn && pawn.MonsterAttributes?.alignmentPreview != true)
-                {
-                    Reject("Alignment grid: choose an area without existing pawns. Only previous alignment previews can be replaced.");
-                    return;
-                }
-                if (thing is IThingHolder holder)
-                {
-                    ThingOwnerUtility.GetAllThingsRecursively(holder, contents);
-                    if (contents.OfType<Pawn>().Any(pawn => !pawn.Dead))
-                    {
-                        Reject("Alignment grid: the area contains a pawn inside a container. Choose another area.");
-                        return;
-                    }
-                }
-            }
+           
 
             List<(Pawn pawn, IntVec3 cell, Rot4 facing)> previews = new List<(Pawn, IntVec3, Rot4)>();
             try
@@ -125,11 +108,12 @@ namespace VEF.Monsters
             missingBodies = new List<string>();
             List<PawnKindDef> kinds = new List<PawnKindDef>();
             foreach (MonsterAttributeDef body in DefDatabase<MonsterAttributeDef>.AllDefsListForReading
-                .Where(attribute => attribute.category == InternalDefOf.VQEMH_Body)
+                .Where(attribute => attribute.category == InternalDefOf.VQEMH_Body && attribute.belongsToPartsPacks?.Contains("VQE_MonsterHunt_PartsPack") == true)
                 .OrderBy(attribute => attribute.uiOrder).ThenBy(attribute => attribute.defName))
             {
                 PawnKindDef kind = DefDatabase<PawnKindDef>.AllDefsListForReading
-                    .Where(candidate => candidate.race?.GetCompProperties<CompProperties_MonsterWithAttributes>()?.forcedBodyAttribute == body)
+                    .Where(candidate => candidate.race?.GetCompProperties<CompProperties_MonsterWithAttributes>()?.forcedBodyAttribute == body &&
+                    candidate.race?.GetCompProperties<CompProperties_MonsterWithAttributes>()?.partsPacks?.Contains("VQE_MonsterHunt_PartsPack") ==true)
                     .OrderByDescending(candidate => candidate.race.GetCompProperties<CompProperties_MonsterWithAttributes>().goManhunterOnSpawn)
                     .ThenBy(candidate => candidate.defName).FirstOrDefault();
                 if (kind == null) missingBodies.Add(body.defName);
