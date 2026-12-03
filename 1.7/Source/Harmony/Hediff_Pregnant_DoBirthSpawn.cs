@@ -1,6 +1,5 @@
 ﻿using HarmonyLib;
 using RimWorld;
-using RimWorld.Planet;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -82,11 +81,11 @@ namespace VEF.Monsters
                 collatedTags.AddRange(attribute.attributeTags);
             }
 
-            InheritAttributes(comp, motherAttributes, fatherAttributes, collatedTags, x => x.category == InternalDefOf.VQEMH_Head, comp.Props.headAmount);
-            InheritAttributes(comp, motherAttributes, fatherAttributes, collatedTags, x => x.category == InternalDefOf.VQEMH_Tail, comp.Props.tailAmount);
-            InheritAttributes(comp, motherAttributes, fatherAttributes, collatedTags, x => x.category == InternalDefOf.VQEMH_Attachment, comp.Props.attachmentAmount);
-            InheritAttributes(comp, motherAttributes, fatherAttributes, collatedTags, x => x.category == InternalDefOf.VQEMH_Wings, 1);
-            InheritAttributes(comp, motherAttributes, fatherAttributes, collatedTags, x => x.category == InternalDefOf.VQEMH_Leather, 1);
+            MonsterAttributeUtility.InheritAttributes(comp, motherAttributes, fatherAttributes, collatedTags, x => x.category == InternalDefOf.VQEMH_Head, comp.Props.headAmount);
+            MonsterAttributeUtility.InheritAttributes(comp, motherAttributes, fatherAttributes, collatedTags, x => x.category == InternalDefOf.VQEMH_Tail, comp.Props.tailAmount);
+            MonsterAttributeUtility.InheritAttributes(comp, motherAttributes, fatherAttributes, collatedTags, x => x.category == InternalDefOf.VQEMH_Attachment, comp.Props.attachmentAmount);
+            MonsterAttributeUtility.InheritAttributes(comp, motherAttributes, fatherAttributes, collatedTags, x => x.category == InternalDefOf.VQEMH_Wings, 1);
+            MonsterAttributeUtility.InheritAttributes(comp, motherAttributes, fatherAttributes, collatedTags, x => x.category == InternalDefOf.VQEMH_Leather, 1);
 
             // average number of Misc attributes possessed by the parents, otherwise the offspring tend to accumulate the maximum!
             int motherMiscCount = motherAttributes.Count(x => x.category == InternalDefOf.VQEMH_Misc);
@@ -99,28 +98,12 @@ namespace VEF.Monsters
 
             if (miscToInherit > 0)
             {
-                InheritAttributes(comp, motherAttributes, fatherAttributes, collatedTags, x => x.category == InternalDefOf.VQEMH_Misc, miscToInherit);
+                MonsterAttributeUtility.InheritAttributes(comp, motherAttributes, fatherAttributes, collatedTags, x => x.category == InternalDefOf.VQEMH_Misc, miscToInherit);
             }
 
             comp.attributesGenerated = true;
         }
 
-        private static void InheritAttributes(CompMonsterWithAttributes comp, List<MonsterAttributeDef> motherAttributes, List<MonsterAttributeDef> fatherAttributes, List<string> collatedTags, Func<MonsterAttributeDef, bool> predicate, int amount)
-        {
-            for (int i = 0; i < amount; i++)
-            {
-                List<MonsterAttributeDef> candidates = motherAttributes.Concat(fatherAttributes).Where(x => predicate(x) && !comp.attributes.Contains(x) && collatedTags.ContainsNone(x.exclusionTags)).Distinct().ToList();
-
-                if (candidates.Count == 0)
-                {
-                    break;
-                }
-
-                MonsterAttributeDef chosen = candidates.RandomElement();
-
-                MonsterAttributeUtility.AddAttribute(comp, chosen);
-                collatedTags.AddRange(chosen.attributeTags);
-            }
-        }
+       
     }
 }

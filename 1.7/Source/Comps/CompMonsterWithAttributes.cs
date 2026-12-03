@@ -26,6 +26,7 @@ namespace VEF.Monsters
         List<WorkGiverDef> dictionaryWorkGiverList;
         List<int> dictionaryWorkGiverAmountList;
         public List<WorkGiver> cachedUnlockedWorkGivers = new List<WorkGiver>();
+        public bool active = true;
 
         public string Description
         {
@@ -52,10 +53,8 @@ namespace VEF.Monsters
         {
             base.Initialize(props);
 
-            if (parent is Pawn pawn)
-            {
-                pawn.MonsterAttributes = this;
-            }
+            parent.MonsterAttributes = this;
+            
         }
 
         public override void PostSpawnSetup(bool respawningAfterLoad)
@@ -63,6 +62,7 @@ namespace VEF.Monsters
             base.PostSpawnSetup(respawningAfterLoad);
 
             Pawn pawn = parent as Pawn;
+            if (pawn is null) return;
   
             if (alignmentPreview && pawn != null)
             {

@@ -13,7 +13,6 @@ namespace VEF.Monsters
     public static class MonsterAttributeUtility
     {
 
-
         public static int GetTotalPowerLevel(CompMonsterWithAttributes comp)
         {
             int totalPowerLevel = 0;
@@ -324,6 +323,24 @@ namespace VEF.Monsters
                 }
             }
             pawn.Rotation = Rot4.South;
+        }
+
+        public static void InheritAttributes(CompMonsterWithAttributes comp, List<MonsterAttributeDef> motherAttributes, List<MonsterAttributeDef> fatherAttributes, List<string> collatedTags, Func<MonsterAttributeDef, bool> predicate, int amount)
+        {
+            for (int i = 0; i < amount; i++)
+            {
+                List<MonsterAttributeDef> candidates = motherAttributes.Concat(fatherAttributes).Where(x => predicate(x) && !comp.attributes.Contains(x) && collatedTags.ContainsNone(x.exclusionTags)).Distinct().ToList();
+
+                if (candidates.Count == 0)
+                {
+                    break;
+                }
+
+                MonsterAttributeDef chosen = candidates.RandomElement();
+
+                AddAttribute(comp, chosen);
+                collatedTags.AddRange(chosen.attributeTags);
+            }
         }
 
         public static bool ContainsNone<T>(this IEnumerable<T> source, IEnumerable<T> other)

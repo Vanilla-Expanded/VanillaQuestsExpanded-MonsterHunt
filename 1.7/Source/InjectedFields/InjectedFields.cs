@@ -6,7 +6,7 @@ namespace VEF.Monsters
 {
     public static class InjectedFields
     {
-        extension(Pawn p)
+        extension(Thing thing)
         {
             [InjectedField]
             public CompMonsterWithAttributes MonsterAttributes
