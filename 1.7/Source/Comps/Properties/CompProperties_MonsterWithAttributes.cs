@@ -43,10 +43,29 @@ namespace VEF.Monsters
 
         public string budgetPointsDescriptionLong = "VQEMH_PowerLevelDesc_Complete";
 
+        public ThingDef customCastBubble;
+
         public RulePackDef nameMaker;
         public RulePackDef descriptionMaker;
         public RulePackDef descriptionMaker_Observations;
         public bool useProceduralDescription = true;
+
+        public string powerLevelTexturePath = "UI/Attributes/Stat_PowerLevel";
+
+        [Unsaved(false)]
+        public CachedTexture powerLevelTexture;
+
+        public string attributeBGTexturePath = "UI/Attributes/AttributeBackground";
+
+        [Unsaved(false)]
+        public CachedTexture attributeBGTexture;
+
+        public override void ResolveReferences(ThingDef parentDef)
+        {
+            base.ResolveReferences(parentDef);
+            powerLevelTexture = new CachedTexture(powerLevelTexturePath);
+            attributeBGTexture = new CachedTexture(attributeBGTexturePath);
+        }       
 
         public CompProperties_MonsterWithAttributes()
         {

@@ -22,6 +22,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -174,6 +175,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -327,6 +329,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -473,6 +476,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -628,6 +632,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -767,6 +772,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -921,6 +927,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1070,6 +1077,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1205,6 +1213,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1344,6 +1353,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1483,6 +1493,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1622,6 +1633,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1761,6 +1773,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1898,6 +1911,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -2035,6 +2049,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -2158,7 +2173,6 @@
 			<ComfyTemperatureMax>45</ComfyTemperatureMax>
 			<FilthRate>6</FilthRate>
 			<Wildness>1</Wildness>
-			
 		</statBases>
 		<uiIconScale>1.75</uiIconScale>
 		<inspectorTabs>
@@ -2170,6 +2184,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -2231,9 +2246,9 @@
 					<def>AnimalAdult</def>
 					<minAge>1.332</minAge>
 					<soundWounded>Pawn_Horse_Wounded</soundWounded>
-          <soundDeath>Pawn_Horse_Death</soundDeath>
-          <soundCall>Pawn_Horse_Call</soundCall>
-          <soundAngry>Pawn_Horse_Angry</soundAngry>
+					<soundDeath>Pawn_Horse_Death</soundDeath>
+					<soundCall>Pawn_Horse_Call</soundCall>
+					<soundAngry>Pawn_Horse_Angry</soundAngry>
 				</li>
 			</lifeStageAges>
 			<soundMeleeHitPawn>Pawn_Melee_BigBash_HitPawn</soundMeleeHitPawn>
@@ -2307,6 +2322,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -2368,9 +2384,9 @@
 					<def>AnimalAdult</def>
 					<minAge>1.332</minAge>
 					<soundWounded>Pawn_Muffalo_Wounded</soundWounded>
-          <soundDeath>Pawn_Muffalo_Death</soundDeath>
-          <soundCall>Pawn_Muffalo_Call</soundCall>
-          <soundAngry>Pawn_Muffalo_Angry</soundAngry>
+					<soundDeath>Pawn_Muffalo_Death</soundDeath>
+					<soundCall>Pawn_Muffalo_Call</soundCall>
+					<soundAngry>Pawn_Muffalo_Angry</soundAngry>
 				</li>
 			</lifeStageAges>
 			<soundMeleeHitPawn>Pawn_Melee_BigBash_HitPawn</soundMeleeHitPawn>

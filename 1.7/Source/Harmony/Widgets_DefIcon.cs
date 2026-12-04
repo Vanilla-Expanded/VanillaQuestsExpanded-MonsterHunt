@@ -18,8 +18,6 @@ namespace VEF.Monsters
             if (attributeDef != null)
             {
                 GUI.color = color ?? attributeDef.IconColor;
-                CachedTexture cachedTexture = ITab_MonsterAttributes.BackGround;
-                GUI.DrawTexture(rect, cachedTexture.Texture);
                 Widgets.DrawTextureFitted(rect, attributeDef.Icon, scale, material, alpha);
                 GUI.color = Color.white;
             }

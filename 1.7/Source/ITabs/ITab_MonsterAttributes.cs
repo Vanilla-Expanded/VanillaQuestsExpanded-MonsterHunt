@@ -1,4 +1,5 @@
 ﻿using RimWorld;
+using RimWorld.Planet;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -17,21 +18,14 @@ namespace VEF.Monsters
 
         public override bool IsVisible => CanShowMonsterTab();
         
-        private static readonly CachedTexture PowerLevel = new CachedTexture("UI/Attributes/Stat_PowerLevel");
-        public static readonly CachedTexture BackGround = new CachedTexture("UI/Attributes/AttributeBackground");
-
         protected Thing SelPawnForAttributes => ThingForAttributes(SelThing);
-
-
 
         public ITab_MonsterAttributes()
         {
             size = new Vector2(Mathf.Min(650, UI.screenWidth), 550f);
             labelKey = "VQEMH_TabMonster";
         }
-
-        
-
+  
         protected override void FillTab()
         {
             DrawAttributesInfo(new Rect(0f, 20f, size.x, size.y - 20f), Find.Selector.SingleSelectedThing, 550f, ref size, ref scrollPosition);
@@ -119,7 +113,7 @@ namespace VEF.Monsters
             TooltipHandler.TipRegion(position, taggedString);
             GUI.BeginGroup(rect);
 
-            GUI.DrawTexture(new Rect(16, 16f, 16, 16), PowerLevel.Texture);
+            GUI.DrawTexture(new Rect(16, 16f, 16, 16), comp.Props.powerLevelTexture.Texture);
             Text.Anchor = TextAnchor.MiddleCenter;
             Widgets.Label(new Rect(32, 8f, 100, 32), comp.Props.budgetPointsName.Translate().CapitalizeFirst());
 
@@ -145,7 +139,7 @@ namespace VEF.Monsters
 
             DrawSection(rect, reorderedAttributes.Count, ref curY, ref attributeHeight, delegate (int i, Rect r)
             {
-                DrawAttribute(reorderedAttributes[i], r);
+                DrawAttribute(comp,reorderedAttributes[i], r);
             }, containingRect,comp);
             curY += 12f;
 
@@ -187,9 +181,9 @@ namespace VEF.Monsters
                 sectionHeight = curY - num;
             }
         }
-        public static void DrawAttribute(MonsterAttributeDef attribute, Rect attributeRect, bool doBackground = true, bool clickable = true)
+        public static void DrawAttribute(CompMonsterWithAttributes comp,MonsterAttributeDef attribute, Rect attributeRect, bool doBackground = true, bool clickable = true)
         {
-            DrawAttributeBasics(attribute, attributeRect, doBackground, clickable);
+            DrawAttributeBasics(comp,attribute, attributeRect, doBackground, clickable);
             if (Mouse.IsOver(attributeRect))
             {
                 string text = attribute.LabelCap.Colorize(Color.red) + "\n\n" + attribute.DescriptionFull;
@@ -202,7 +196,7 @@ namespace VEF.Monsters
             }
         }
 
-        private static void DrawAttributeBasics(MonsterAttributeDef attribute, Rect attributeRect, bool doBackground, bool clickable)
+        private static void DrawAttributeBasics(CompMonsterWithAttributes comp,MonsterAttributeDef attribute, Rect attributeRect, bool doBackground, bool clickable)
         {
             GUI.BeginGroup(attributeRect);
             Rect rect = attributeRect.AtZero();
@@ -217,7 +211,7 @@ namespace VEF.Monsters
             Rect rect2 = new Rect(attributeRect.width / 2f - num / 2f, 0f, num, num);
             Color iconColor = attribute.IconColor;       
 
-            GUI.DrawTexture(rect2, BackGround.Texture);
+            GUI.DrawTexture(rect2, comp.Props.attributeBGTexture.Texture);
             GUI.color = attribute.IconColor;
             Widgets.DrawTextureFitted(rect2, attribute.Icon, 0.9f);
             GUI.color = Color.white;
