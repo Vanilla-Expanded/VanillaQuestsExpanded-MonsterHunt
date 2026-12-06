@@ -58,8 +58,7 @@
   </ThingDef>
   <ThingDef ParentName="VQEMH_MonsterTelegraphBase">
     <defName>VQEMH_Mote_AimCircle</defName>
-    <!-- Preserve the supplied filename ("BestAttack"). -->
-    <graphicData><texPath>Effects/BestAttack_Circle_Aim</texPath></graphicData>
+    <graphicData><texPath>Effects/BeastAttack_Circle_Aim</texPath></graphicData>
     <modExtensions>
       <li Class="VEF.Monsters.MonsterTelegraphAnimationExtension">
         <frames>7</frames>
