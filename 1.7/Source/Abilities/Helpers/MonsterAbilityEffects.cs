@@ -26,7 +26,7 @@ namespace VEF.Monsters
             float angle = direction.AngleFlat();
             float range = comp.ConeRange;
 
-            var swish = (Mote_MonsterTailSwish)ThingMaker.MakeThing(InternalDefOf.VQEMH_Mote_TailSwish);
+            var swish = comp.Props.tailSwishMote !=null ? (Mote_MonsterTailSwish)ThingMaker.MakeThing(comp.Props.tailSwishMote) :(Mote_MonsterTailSwish)ThingMaker.MakeThing(InternalDefOf.VQEMH_Mote_TailSwish);
             swish.exactPosition = origin;
             swish.exactRotation = angle;
             swish.Scale = range * comp.Props.coneVisualScale / 0.43f;
@@ -35,7 +35,7 @@ namespace VEF.Monsters
             var cone = comp.parent.CompOfType<CompAbilityConicalSpew>();
             var coneProps = (CompProperties_AbilityConicalSpew)cone.props;
             float spread = Mathf.Atan2(coneProps.lineWidthEnd * 0.5f, range) * Mathf.Rad2Deg;
-            var distortion = (Mote_MonsterTailDistortion)ThingMaker.MakeThing(InternalDefOf.VQEMH_Mote_TailDistortion);
+            var distortion = comp.Props.tailDistortionMote != null ? (Mote_MonsterTailDistortion)ThingMaker.MakeThing(comp.Props.tailDistortionMote) :(Mote_MonsterTailDistortion)ThingMaker.MakeThing(InternalDefOf.VQEMH_Mote_TailDistortion);
             distortion.exactPosition = origin;
             distortion.exactRotation = angle;
             distortion.maxRadius = range * comp.Props.coneVisualScale;

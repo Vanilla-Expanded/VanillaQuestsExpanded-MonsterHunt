@@ -22,7 +22,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
+				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -175,7 +175,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
+				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -329,7 +329,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
+				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -476,7 +476,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
+				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -632,7 +632,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
+				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -772,7 +772,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
+				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -927,7 +927,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
+				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1077,7 +1077,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
+				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1213,7 +1213,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
+				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1353,7 +1353,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
+				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1493,7 +1493,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
+				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1633,7 +1633,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
+				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1773,7 +1773,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
+				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1911,7 +1911,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
+				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -2049,7 +2049,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
+				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -2184,7 +2184,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
+				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -2322,7 +2322,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				<customCastBubble>VQEMH_Mote_CastBubble</customCastBubble>
+				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>

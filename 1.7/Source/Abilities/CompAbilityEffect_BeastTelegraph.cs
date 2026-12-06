@@ -20,6 +20,8 @@ namespace VEF.Monsters
         public float warmupLineMaxLength = -1f;
         public bool lockTargetTile = true;
         public bool tailSwish;
+        public ThingDef tailSwishMote;
+        public ThingDef tailDistortionMote;
         public bool groundCracks;
         public FleckDef finalAbilityFleck;
         public int finalFleckRadius = 3;
@@ -88,7 +90,8 @@ namespace VEF.Monsters
         {
             if (castBubble == null || castBubble.Destroyed)
             {
-                castBubble = (Mote_MonsterCastBubble)ThingMaker.MakeThing(parent.pawn.MonsterAttributes?.Props.customCastBubble);
+                castBubble = parent.pawn.MonsterAttributes.Props.customCastBubble !=null ?(Mote_MonsterCastBubble)ThingMaker.MakeThing(parent.pawn.MonsterAttributes?.Props.customCastBubble):
+                    (Mote_MonsterCastBubble)ThingMaker.MakeThing(InternalDefOf.VQEMH_Mote_CastBubble);
                 castBubble.owner = this;
                 castBubble.SetupMoteBubble(parent.def.uiIcon, null);      
                 castBubble.Attach(parent.pawn, new Vector3(0f, 0f, Mathf.Clamp(Mathf.Sqrt(parent.pawn.BodySize) * 0.2f, 0.15f, 0.65f)));

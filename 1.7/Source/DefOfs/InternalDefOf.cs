@@ -28,6 +28,7 @@ namespace VEF.Monsters
         public static ThingDef VQEMH_Leather_ArmouredBeasthide;
         public static ThingDef VQEMH_Mote_TailSwish;
         public static ThingDef VQEMH_Mote_TailDistortion;
+        public static ThingDef VQEMH_Mote_CastBubble;
 
         public static PawnRenderNodeTagDef Body;
 
