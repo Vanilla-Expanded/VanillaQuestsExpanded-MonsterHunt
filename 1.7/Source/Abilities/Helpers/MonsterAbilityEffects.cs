@@ -42,13 +42,16 @@ namespace VEF.Monsters
             distortion.arcAngle = spread * 2f;
             GenSpawn.Spawn(distortion, pawn.Position, pawn.Map);
             const int dirtCount = 28;
-            for (int i = 0; i < dirtCount; i++)
-            {
-                float dirtAngle = angle + Mathf.Lerp(-spread, spread, (i + Rand.Value) / dirtCount);
-                var dir = Quaternion.AngleAxis(dirtAngle, Vector3.up) * Vector3.forward;
-                var pos = origin + dir * Rand.Range(0.8f, Mathf.Max(0.8f, range * 0.35f));
-                DirtShot(pawn.Map, pos, dirtAngle, Rand.Range(1.8f, 2.8f), tailImpact: true);
+            if (comp.Props.dirtShot) {
+                for (int i = 0; i < dirtCount; i++)
+                {
+                    float dirtAngle = angle + Mathf.Lerp(-spread, spread, (i + Rand.Value) / dirtCount);
+                    var dir = Quaternion.AngleAxis(dirtAngle, Vector3.up) * Vector3.forward;
+                    var pos = origin + dir * Rand.Range(0.8f, Mathf.Max(0.8f, range * 0.35f));
+                    DirtShot(pawn.Map, pos, dirtAngle, Rand.Range(1.8f, 2.8f), tailImpact: true);
+                }
             }
+            
 
             if (!comp.Props.groundCracks)
                 return;
@@ -59,7 +62,7 @@ namespace VEF.Monsters
                 int pick = Rand.Range(i, cells.Count);
                 (cells[i], cells[pick]) = (cells[pick], cells[i]);
                 if (!cells[i].Filled(pawn.Map))
-                    Decal(pawn.Map, InternalDefOf.VQEMH_GroundCrack,cells[i].ToVector3Shifted() + Gen.RandomHorizontalVector(0.2f), Rand.Range(0.8f, 1.5f), Rand.Range(0f, 360f));
+                    Decal(pawn.Map, comp.Props.groundCracksFleck!=null ? comp.Props.groundCracksFleck : InternalDefOf.VQEMH_GroundCrack,cells[i].ToVector3Shifted() + Gen.RandomHorizontalVector(0.2f), Rand.Range(0.8f, 1.5f), Rand.Range(0f, 360f));
             }
         }
 

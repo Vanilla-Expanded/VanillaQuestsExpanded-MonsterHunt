@@ -22,7 +22,9 @@ namespace VEF.Monsters
         public bool tailSwish;
         public ThingDef tailSwishMote;
         public ThingDef tailDistortionMote;
+        public bool dirtShot = true;
         public bool groundCracks;
+        public FleckDef groundCracksFleck;
         public FleckDef finalAbilityFleck;
         public int finalFleckRadius = 3;
 
