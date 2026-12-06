@@ -22,7 +22,6 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -72,6 +71,7 @@
 		</tools>
 		<race>
 			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
 			<body>QuadrupedAnimalWithPaws</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>3</baseBodySize>
@@ -175,7 +175,6 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -225,6 +224,7 @@
 		</tools>
 		<race>
 			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
 			<body>QuadrupedAnimalWithPaws</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>4</baseBodySize>
@@ -329,7 +329,6 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -365,6 +364,7 @@
 		</tools>
 		<race>
 			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
 			<body>QuadrupedAnimalWithHooves</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>6</baseBodySize>
@@ -476,7 +476,6 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -528,6 +527,7 @@
 		</tools>
 		<race>
 			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
 			<body>Bird</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>3</baseBodySize>
@@ -632,7 +632,6 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -668,6 +667,7 @@
 		</tools>
 		<race>
 			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
 			<body>QuadrupedAnimalWithPawsAndTail</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>6</baseBodySize>
@@ -772,7 +772,6 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -824,6 +823,7 @@
 		</tools>
 		<race>
 			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
 			<body>QuadrupedAnimalWithPawsAndTail</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>3.5</baseBodySize>
@@ -927,7 +927,6 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -973,6 +972,7 @@
 		</tools>
 		<race>
 			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
 			<body>QuadrupedAnimalWithClawsTailAndJowl</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>4.5</baseBodySize>
@@ -1077,7 +1077,6 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1109,6 +1108,7 @@
 		</tools>
 		<race>
 			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
 			<body>Snake</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>5</baseBodySize>
@@ -1213,7 +1213,6 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1249,6 +1248,7 @@
 		</tools>
 		<race>
 			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
 			<body>QuadrupedAnimalWithPawsAndTail</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>4.6</baseBodySize>
@@ -1353,7 +1353,6 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1389,6 +1388,7 @@
 		</tools>
 		<race>
 			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
 			<body>QuadrupedAnimalWithHooves</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>4.2</baseBodySize>
@@ -1493,7 +1493,6 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1529,6 +1528,7 @@
 		</tools>
 		<race>
 			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
 			<body>QuadrupedAnimalWithPawsAndTail</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>3.6</baseBodySize>
@@ -1633,7 +1633,6 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1669,6 +1668,7 @@
 		</tools>
 		<race>
 			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
 			<body>VQEMH_SnakeWithTwoLimbs</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>3.2</baseBodySize>
@@ -1773,7 +1773,6 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1807,6 +1806,7 @@
 		</tools>
 		<race>
 			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
 			<body>VQEMH_Arachnid</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>4</baseBodySize>
@@ -1911,7 +1911,6 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1945,6 +1944,7 @@
 		</tools>
 		<race>
 			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
 			<body>Monkey</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>3.8</baseBodySize>
@@ -2049,7 +2049,6 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -2083,6 +2082,7 @@
 		</tools>
 		<race>
 			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
 			<body>Bird</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>2.6</baseBodySize>
@@ -2184,7 +2184,6 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -2218,6 +2217,7 @@
 		</tools>
 		<race>
 			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
 			<body>QuadrupedAnimalWithHooves</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>3</baseBodySize>
@@ -2322,7 +2322,6 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
-				
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -2356,6 +2355,7 @@
 		</tools>
 		<race>
 			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
 			<body>QuadrupedAnimalWithHooves</body>
 			<herdMigrationAllowed>false</herdMigrationAllowed>
 			<baseBodySize>3.5</baseBodySize>
