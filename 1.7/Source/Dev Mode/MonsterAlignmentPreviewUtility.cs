@@ -78,7 +78,7 @@ namespace VEF.Monsters
                             MonsterAttributeUtility.AddAttribute(comp, attribute);
                         comp.cachedLeatherColor = new Color(0.8f, 0.8f, 0.8f);
                         pawn.ScalingData();
-                        //PawnDataCache.GetPawnDataCache(pawn, true);
+                       
                     }
                 }
             }

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <VEF.OptionalFeatures.ModDef>
+        <defName>VQEMH_OptionalFeatures_MonsterHunt</defName>
+        <label>Vanilla Quests Expanded - Monster Hunt</label>
+        <description>VE Framework optional features for Vanilla Quests Expanded - Monster Hunt</description>
+        <Activate>
+            <li>MonsterAttributesMechanics</li>
+        </Activate>
+    </VEF.OptionalFeatures.ModDef>
+</Defs>
