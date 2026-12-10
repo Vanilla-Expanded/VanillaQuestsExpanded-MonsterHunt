@@ -3,10 +3,10 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
-using VEF.AnimalGenes;
+using VEF.Monsters;
 using Verse;
 
-namespace VEF.Monsters
+namespace VQEMonsterHunt
 {
     public static class DevModeCommands
     {
@@ -74,12 +74,12 @@ namespace VEF.Monsters
         public static List<DebugActionNode> SpawnAlignmentGrid()
         {
             return DefDatabase<MonsterAttributeDef>.AllDefsListForReading
-                .Where(attribute => attribute.category == InternalDefOf.VQEMH_Head && !attribute.texturePath.NullOrEmpty() && attribute.belongsToPartsPacks?.Contains("VQE_MonsterHunt_PartsPack") == true)
+                .Where(attribute => attribute.category == VEF.Monsters.InternalDefOf.VQEMH_Head && !attribute.texturePath.NullOrEmpty() && attribute.belongsToPartsPacks?.Contains("VQE_MonsterHunt_PartsPack") == true)
                 .OrderBy(attribute => attribute.label)
                 .Select(head => new DebugActionNode("Head: " + head.LabelCap)
                 {
                     childGetter = () => DefDatabase<MonsterAttributeDef>.AllDefsListForReading
-                        .Where(attribute => attribute.category == InternalDefOf.VQEMH_Tail && !attribute.texturePath.NullOrEmpty() && attribute.belongsToPartsPacks?.Contains("VQE_MonsterHunt_PartsPack") == true)
+                        .Where(attribute => attribute.category == VEF.Monsters.InternalDefOf.VQEMH_Tail && !attribute.texturePath.NullOrEmpty() && attribute.belongsToPartsPacks?.Contains("VQE_MonsterHunt_PartsPack") == true)
                         .OrderBy(attribute => attribute.label)
                         .Select(tail => new DebugActionNode("Tail: " + tail.LabelCap, DebugActionType.ToolMap)
                         {

@@ -1,7 +1,8 @@
 using UnityEngine;
 using Verse;
+using VEF.Monsters;
 
-namespace VEF.Monsters
+namespace VQEMonsterHunt
 {
     public class MapComponent_MonsterAlignmentPreview : MapComponent
     {

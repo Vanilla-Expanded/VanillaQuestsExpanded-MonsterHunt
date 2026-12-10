@@ -2,7 +2,7 @@
 <Defs>
 	<ThoughtDef>
 		<defName>VQEMH_BeasthideApparel_Thought</defName>
-		<workerClass>VEF.Monsters.ThoughtWorker_BeasthideApparel</workerClass>
+		<workerClass>VQEMonsterHunt.ThoughtWorker_BeasthideApparel</workerClass>
 		<validWhileDespawned>true</validWhileDespawned>
 		<stages>
 			<li>

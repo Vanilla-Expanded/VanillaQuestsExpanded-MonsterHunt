@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ThingDef ParentName="ArtBuildingBase">
+		<defName>VQEMH_MonsterSculpture</defName>
+		<label>monster sculpture</label>
+		<description>A torso-sized piece of material sculpted into an artistic form.</description>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<texPath>Things/Building/Trophy/TrophyPodium_east</texPath>
+			<drawSize>(4,4)</drawSize>
+		</graphicData>
+		<thingClass>VQEMonsterHunt.Building_MonsterSculpture</thingClass>
+		<fillPercent>0.35</fillPercent>
+		<size>(2,2)</size>
+		<inspectorTabs>
+			<li>VEF.Monsters.ITab_MonsterAttributes</li>
+		</inspectorTabs>
+		<comps>
+			<li Class="CompProperties_Art">
+				<canBeEnjoyedAsArt>true</canBeEnjoyedAsArt>
+			</li>
+			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
+				<useProceduralDescription>false</useProceduralDescription>
+			</li>
+		</comps>
+		<placeWorkers>
+			<li>PlaceWorker_MeditationOffsetBuildingsNear</li>
+		</placeWorkers>
+		<rotatable>true</rotatable>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<thingCategories>
+			<li>BuildingsArt</li>
+		</thingCategories>
+		<statBases>
+			<MaxHitPoints>90</MaxHitPoints>
+			<Mass>3</Mass>
+			<Beauty>20</Beauty>
+			<WorkToMake>18000</WorkToMake>
+			<StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+		</statBases>
+	</ThingDef>
+</Defs>

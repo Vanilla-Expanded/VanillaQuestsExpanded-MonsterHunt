@@ -3,7 +3,7 @@ using RimWorld;
 using System.Collections.Generic;
 using Verse;
 
-namespace VEF.Monsters
+namespace VQEMonsterHunt
 {
     public class ThoughtWorker_BeasthideApparel : ThoughtWorker
     {

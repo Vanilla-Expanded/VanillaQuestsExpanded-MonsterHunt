@@ -4,9 +4,10 @@ using System.Linq;
 using RimWorld;
 using UnityEngine;
 using VEF.AestheticScaling;
+using VEF.Monsters;
 using Verse;
 
-namespace VEF.Monsters
+namespace VQEMonsterHunt
 {
     public static class MonsterAlignmentPreviewUtility
     {
@@ -108,7 +109,7 @@ namespace VEF.Monsters
             missingBodies = new List<string>();
             List<PawnKindDef> kinds = new List<PawnKindDef>();
             foreach (MonsterAttributeDef body in DefDatabase<MonsterAttributeDef>.AllDefsListForReading
-                .Where(attribute => attribute.category == InternalDefOf.VQEMH_Body && attribute.belongsToPartsPacks?.Contains("VQE_MonsterHunt_PartsPack") == true)
+                .Where(attribute => attribute.category == VEF.Monsters.InternalDefOf.VQEMH_Body && attribute.belongsToPartsPacks?.Contains("VQE_MonsterHunt_PartsPack") == true)
                 .OrderBy(attribute => attribute.uiOrder).ThenBy(attribute => attribute.defName))
             {
                 PawnKindDef kind = DefDatabase<PawnKindDef>.AllDefsListForReading
