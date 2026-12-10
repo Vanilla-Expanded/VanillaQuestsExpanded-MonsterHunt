@@ -39,6 +39,9 @@ namespace VQEMonsterHunt
                     building_as_MonsterSculpture.partsScale = pawn.kindDef.lifeStages.Last().bodyGraphicData.Graphic.drawSize.x;
                     building_as_MonsterSculpture.cachedBodyAttribute = originComp.attributes.Where(x=>x.category==VEF.Monsters.InternalDefOf.VQEMH_Body).FirstOrDefault();
                     building_as_MonsterSculpture.cachedHeadAttributes = originComp.attributes.Where(x => x.category == VEF.Monsters.InternalDefOf.VQEMH_Head).ToList();
+                    building_as_MonsterSculpture.cachedTailAttributes = originComp.attributes.Where(x => x.category == VEF.Monsters.InternalDefOf.VQEMH_Tail).ToList();
+                    building_as_MonsterSculpture.cachedAttachmentAttributes = originComp.attributes.Where(x => x.category == VEF.Monsters.InternalDefOf.VQEMH_Attachment).ToList();
+                    building_as_MonsterSculpture.cachedWingsAttributes = originComp.attributes.Where(x => x.category == VEF.Monsters.InternalDefOf.VQEMH_Wings).ToList();
 
                     building_as_MonsterSculpture.cachedColor = originComp.attributes.Where(x => x.category == VEF.Monsters.InternalDefOf.VQEMH_Leather).FirstOrDefault().colorOverrides.RandomElement().ToColor; ;
 

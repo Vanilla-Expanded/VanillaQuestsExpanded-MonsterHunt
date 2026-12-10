@@ -15,13 +15,10 @@ namespace VQEMonsterHunt
         public Graphic_Multi outlineGraphic;
         public Graphic_Multi mainGraphic;
         public List<DrawData> drawOffsets;
-
     }
-
 
     public class Building_MonsterSculpture : Building_Art
     {
-
         public string cachedName;
         public int cachedPowerlevel;
         public float partsScale;
@@ -29,11 +26,16 @@ namespace VQEMonsterHunt
 
         public MonsterAttributeDef cachedBodyAttribute;
         public List<MonsterAttributeDef> cachedHeadAttributes= new List<MonsterAttributeDef>();
-
+        public List<MonsterAttributeDef> cachedTailAttributes = new List<MonsterAttributeDef>();
+        public List<MonsterAttributeDef> cachedAttachmentAttributes = new List<MonsterAttributeDef>();
+        public List<MonsterAttributeDef> cachedWingsAttributes = new List<MonsterAttributeDef>();
 
         public Graphic_Multi cachedBodyOutlineGraphic;
         public Graphic_Multi cachedBodyMainGraphic;
         private List<MonsterPartGraphic> cachedHeadGraphics;
+        private List<MonsterPartGraphic> cachedTailGraphics;
+        private List<MonsterPartGraphic> cachedAttachmentGraphics;
+        private List<MonsterPartGraphic> cachedWingsGraphics;
 
         public Graphic_Multi GetBodyOutlineGraphic{  
             get { 
@@ -59,32 +61,34 @@ namespace VQEMonsterHunt
             }
         }
 
-        public List<MonsterPartGraphic> HeadGraphics
+        private List<MonsterPartGraphic> GeneratePartGraphics(List<MonsterAttributeDef> attributes, float attachmentScale, List<DrawData> attachmentPoints)
         {
-            get
+            List<MonsterPartGraphic> graphics = new List<MonsterPartGraphic>();
+
+            Vector2 scale = Vector2.one * partsScale * attachmentScale;
+
+            foreach (MonsterAttributeDef attribute in attributes)
             {
-                if (cachedHeadGraphics == null)
+                graphics.Add(new MonsterPartGraphic
                 {
-                    cachedHeadGraphics = new List<MonsterPartGraphic>();
+                    outlineGraphic = (Graphic_Multi)GraphicDatabase.Get<Graphic_Multi>(attribute.outlinePath,ShaderTypeDefOf.Cutout.Shader,scale,Color.black),
 
-                    foreach (MonsterAttributeDef attribute in cachedHeadAttributes)
-                    {
-                        Vector2 scale = Vector2.one * partsScale * cachedBodyAttribute.headAttachmentScale;
+                    mainGraphic = (Graphic_Multi)GraphicDatabase.Get<Graphic_Multi>(attribute.texturePath,attribute.shaderOverride?.Shader ?? ShaderTypeDefOf.Cutout.Shader,scale,cachedColor),
 
-                        cachedHeadGraphics.Add(new MonsterPartGraphic
-                        {
-                            outlineGraphic = (Graphic_Multi)GraphicDatabase.Get<Graphic_Multi>(attribute.outlinePath,ShaderTypeDefOf.Cutout.Shader,scale,Color.black),
-
-                            mainGraphic = (Graphic_Multi)GraphicDatabase.Get<Graphic_Multi>(attribute.texturePath,attribute.shaderOverride?.Shader ?? ShaderTypeDefOf.Cutout.Shader,scale,cachedColor),
-
-                            drawOffsets = cachedBodyAttribute.headAttachmentPoints
-                        });
-                    }
-                }
-
-                return cachedHeadGraphics;
+                    drawOffsets = attachmentPoints
+                });
             }
+
+            return graphics;
         }
+
+        public List<MonsterPartGraphic> HeadGraphics => cachedHeadGraphics ??= GeneratePartGraphics(cachedHeadAttributes,cachedBodyAttribute.headAttachmentScale,cachedBodyAttribute.headAttachmentPoints);
+
+        public List<MonsterPartGraphic> TailGraphics => cachedTailGraphics ??= GeneratePartGraphics(cachedTailAttributes,cachedBodyAttribute.tailAttachmentScale,cachedBodyAttribute.tailAttachmentPoints);
+
+        public List<MonsterPartGraphic> AttachmentsGraphics => cachedAttachmentGraphics ??= GeneratePartGraphics(cachedAttachmentAttributes, cachedBodyAttribute.genericAttachmentScale, cachedBodyAttribute.genericAttachmentPoints);
+
+        public List<MonsterPartGraphic> WingGraphics => cachedWingsGraphics ??= GeneratePartGraphics(cachedWingsAttributes,cachedBodyAttribute.wingAttachmentScale,cachedBodyAttribute.wingAttachmentPoints);
 
         public override void ExposeData()
         {
@@ -94,6 +98,10 @@ namespace VQEMonsterHunt
             Scribe_Values.Look(ref partsScale, "partsScale");
             Scribe_Defs.Look(ref cachedBodyAttribute, "cachedBodyAttribute");
             Scribe_Collections.Look(ref cachedHeadAttributes, "cachedHeadAttributes", LookMode.Def);
+            Scribe_Collections.Look(ref cachedTailAttributes, "cachedTailAttributes", LookMode.Def);
+            Scribe_Collections.Look(ref cachedAttachmentAttributes, "cachedAttachmentAttributes", LookMode.Def);
+            Scribe_Collections.Look(ref cachedWingsAttributes, "cachedWingsAttributes", LookMode.Def);
+
 
             Scribe_Values.Look(ref cachedColor, "cachedColor");
         }
@@ -145,6 +153,10 @@ namespace VQEMonsterHunt
             vector.y += Altitudes.AltInc;
            
             DrawPartGraphics(HeadGraphics, vector);
+            DrawPartGraphics(TailGraphics, vector);
+            DrawPartGraphics(AttachmentsGraphics, vector);
+            DrawPartGraphics(WingGraphics, vector);
+
         }
 
 
