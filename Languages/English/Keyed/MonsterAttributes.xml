@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 	<VQEMH_Trophy>{0}'s trophy</VQEMH_Trophy>
-	
+	<VQEMH_BeautyByPowerLevel>Slain monster power level: {0}</VQEMH_BeautyByPowerLevel>
 	
 </LanguageData>

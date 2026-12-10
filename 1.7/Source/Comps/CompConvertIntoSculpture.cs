@@ -1,6 +1,7 @@
 ﻿using RimWorld;
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using VEF.AestheticScaling;
 using VEF.Monsters;
 using Verse;
@@ -33,9 +34,14 @@ namespace VQEMonsterHunt
 
                     Thing building = ThingMaker.MakeThing(InternalDefOf.VQEMH_MonsterSculpture, null);
                     Building_MonsterSculpture building_as_MonsterSculpture = building as Building_MonsterSculpture;
-                    building_as_MonsterSculpture?.cachedName = pawn.Name.ToString();
-                    building_as_MonsterSculpture?.cachedPowerlevel = MonsterAttributeUtility.GetTotalPowerLevel(originComp);
-                    building_as_MonsterSculpture?.partsScale = pawn.ScalingData().bodyRenderSize * pawn.ageTracker.CurKindLifeStage.bodyGraphicData.Graphic.drawSize.magnitude;
+                    building_as_MonsterSculpture.cachedName = pawn.Name.ToString();
+                    building_as_MonsterSculpture.cachedPowerlevel = MonsterAttributeUtility.GetTotalPowerLevel(originComp);
+                    building_as_MonsterSculpture.partsScale = pawn.kindDef.lifeStages.Last().bodyGraphicData.Graphic.drawSize.x;
+                    building_as_MonsterSculpture.cachedBodyAttribute = originComp.attributes.Where(x=>x.category==VEF.Monsters.InternalDefOf.VQEMH_Body).FirstOrDefault();
+                    building_as_MonsterSculpture.cachedHeadAttributes = originComp.attributes.Where(x => x.category == VEF.Monsters.InternalDefOf.VQEMH_Head).ToList();
+
+                    building_as_MonsterSculpture.cachedColor = originComp.attributes.Where(x => x.category == VEF.Monsters.InternalDefOf.VQEMH_Leather).FirstOrDefault().colorOverrides.RandomElement().ToColor; ;
+
 
                     CompMonsterWithAttributes buildingComp = building.MonsterAttributes;
                     buildingComp.buildingDescription= originDescription;

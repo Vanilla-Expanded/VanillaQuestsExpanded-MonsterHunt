@@ -6,9 +6,10 @@
 		<description>A torso-sized piece of material sculpted into an artistic form.</description>
 		<graphicData>
 			<graphicClass>Graphic_Multi</graphicClass>
-			<texPath>Things/Building/Trophy/TrophyPodium_east</texPath>
+			<texPath>Things/Building/Trophy/TrophyPodium</texPath>
 			<drawSize>(4,4)</drawSize>
 		</graphicData>
+		<drawerType>MapMeshAndRealTime</drawerType>
 		<thingClass>VQEMonsterHunt.Building_MonsterSculpture</thingClass>
 		<fillPercent>0.35</fillPercent>
 		<size>(2,2)</size>
