@@ -97,6 +97,7 @@
 		<iconPath>UI/Attributes/Wings/Attribute_Wings_Scalewings</iconPath>
 		<powerLevel>3</powerLevel>
 		<commonality>1</commonality>
+		<shaderOverride>CutoutComplex</shaderOverride>
 		<attributeTags>
 			<li>Wings</li>
 			<li>SideAppendage</li>
