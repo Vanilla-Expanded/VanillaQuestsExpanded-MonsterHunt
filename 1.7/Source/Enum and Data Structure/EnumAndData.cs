@@ -25,6 +25,7 @@ namespace VQEMonsterHunt
     public class SculptureDrawEntry
     {
         public Graphic_Multi graphic;
+        public Material overlayMaterial;
         public Vector3 offset;
         public int layer;
         public int order;

@@ -2,8 +2,8 @@
 <Defs>
 	<ThingDef ParentName="ArtBuildingBase">
 		<defName>VQEMH_MonsterSculpture</defName>
-		<label>monster sculpture</label>
-		<description>A torso-sized piece of material sculpted into an artistic form.</description>
+		<label>monster trophy</label>
+		<description>A taxidermy trophy of a slain monster.</description>
 		<graphicData>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<texPath>Things/Building/Trophy/TrophyPodium</texPath>
@@ -18,7 +18,7 @@
 		<uiIconPath>Things/Building/Trophy/TrophyPodium_MenuIcon</uiIconPath>
 		<drawerType>MapMeshAndRealTime</drawerType>
 		<thingClass>VQEMonsterHunt.Building_MonsterSculpture</thingClass>
-		<fillPercent>0.35</fillPercent>
+		<fillPercent>0.5</fillPercent>
 		<size>(2,2)</size>
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
@@ -40,10 +40,11 @@
 			<li>BuildingsArt</li>
 		</thingCategories>
 		<statBases>
-			<MaxHitPoints>90</MaxHitPoints>
-			<Mass>3</Mass>
+			<MaxHitPoints>250</MaxHitPoints>
+			<Mass>20</Mass>
 			<Beauty>20</Beauty>
-			<WorkToMake>18000</WorkToMake>
+			<Flammability>1.0</Flammability>
+			<WorkToMake>1200</WorkToMake>
 			<StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
 		</statBases>
 		<modExtensions>

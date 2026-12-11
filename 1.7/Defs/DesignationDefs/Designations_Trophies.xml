@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <DesignationDef>
+    <defName>VQEMH_MakeTrophy</defName>
+    <texturePath>Designations/Slaughter</texturePath>
+    <targetType>Thing</targetType>
+  </DesignationDef>
+</Defs>

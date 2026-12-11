@@ -9,8 +9,14 @@ namespace VQEMonsterHunt
    
     public class Building_MonsterSculpture : Building_Art
     {
+        private const float TrophyDesaturation = 0.45f;
+        private const float TrophyBrightness = 0.85f;
+        private const float TrophyOverlayOpacity = 0.35f;
+        private static Texture2D trophyOverlay;
+
         //I have tried to cache as many things as possible here to avoid tps impact. I may have overdone it
         public string cachedName;
+        public string cachedMonsterDescription;
         public int cachedPowerlevel;
         public float partsScale;
         public Color cachedColor;
@@ -39,7 +45,7 @@ namespace VQEMonsterHunt
                 if (Spawned)
                     return base.Graphic;
 
-                return cachedMinifiedGraphic ??= GraphicDatabase.Get<Graphic_Single>("Things/Building/Trophy/TrophyPodium_MenuIcon", ShaderDatabase.Cutout, new Vector2(4,4), Color.white);
+                return cachedMinifiedGraphic ??= GraphicDatabase.Get<Graphic_Single>("Things/Building/Trophy/TrophyMinified_south", ShaderDatabase.Cutout, new Vector2(4,4), Color.white);
             }
         }
 
@@ -48,7 +54,6 @@ namespace VQEMonsterHunt
                 if(cachedBodyOutlineGraphic is null)
                 {
                     Vector2 scale = new Vector2(partsScale, partsScale);
-                    Log.Message(scale);
                     cachedBodyOutlineGraphic= (Graphic_Multi)GraphicDatabase.Get<Graphic_Multi>(cachedBodyAttribute.outlinePath, ShaderTypeDefOf.Cutout.Shader, scale, Color.black);
                 }
                 return cachedBodyOutlineGraphic;         
@@ -61,7 +66,7 @@ namespace VQEMonsterHunt
                 if (cachedBodyMainGraphic is null)
                 {
                     Vector2 scale = new Vector2(partsScale, partsScale);
-                    cachedBodyMainGraphic = (Graphic_Multi)GraphicDatabase.Get<Graphic_Multi>(cachedBodyAttribute.texturePath, cachedBodyAttribute.shaderOverride?.Shader ?? ShaderTypeDefOf.Cutout.Shader, scale, cachedColor);
+                    cachedBodyMainGraphic = (Graphic_Multi)GraphicDatabase.Get<Graphic_Multi>(cachedBodyAttribute.texturePath, cachedBodyAttribute.shaderOverride?.Shader ?? ShaderTypeDefOf.Cutout.Shader, scale, TrophyColorFor(cachedBodyAttribute));
                 }
                 return cachedBodyMainGraphic;
             }
@@ -71,6 +76,9 @@ namespace VQEMonsterHunt
         {
             List<MonsterPartGraphic> graphics = new List<MonsterPartGraphic>();
 
+            if (attributes.NullOrEmpty())
+                return graphics;
+
             Vector2 scale = Vector2.one * partsScale * attachmentScale;
 
             foreach (MonsterAttributeDef attribute in attributes)
@@ -78,12 +86,39 @@ namespace VQEMonsterHunt
                 graphics.Add(new MonsterPartGraphic
                 {
                     outlineGraphic = (Graphic_Multi)GraphicDatabase.Get<Graphic_Multi>(attribute.outlinePath,ShaderTypeDefOf.Cutout.Shader,scale,Color.black),
-                    mainGraphic = (Graphic_Multi)GraphicDatabase.Get<Graphic_Multi>(attribute.texturePath,attribute.shaderOverride?.Shader ?? ShaderTypeDefOf.Cutout.Shader,scale,cachedColor),
+                    mainGraphic = (Graphic_Multi)GraphicDatabase.Get<Graphic_Multi>(attribute.texturePath,attribute.shaderOverride?.Shader ?? ShaderTypeDefOf.Cutout.Shader,scale,TrophyColorFor(attribute)),
                     drawOffsets = attachmentPoints
                 });
             }
 
             return graphics;
+        }
+
+        private Color TrophyColorFor(MonsterAttributeDef attribute)
+        {
+            Color original = attribute.neverTint ? Color.white : cachedColor;
+            float grey = original.grayscale;
+            Color faded = Color.Lerp(original, new Color(grey, grey, grey, original.a), TrophyDesaturation);
+            return new Color(faded.r * TrophyBrightness, faded.g * TrophyBrightness,
+                faded.b * TrophyBrightness, original.a);
+        }
+
+        private static Material TrophyOverlayFor(Graphic_Multi graphic, Rot4 rotation)
+        {
+            Material surface = graphic.MatAt(rotation);
+            if (surface.mainTexture is not Texture2D silhouette)
+                return null;
+
+            trophyOverlay ??= ContentFinder<Texture2D>.Get("Effects/TrophyOverlay");
+            Color tint = surface.color;
+            tint.a *= TrophyOverlayOpacity;
+
+            // This shader multiplies the overlay by the part's RGB and alpha. Its grey
+            // background becomes a faint glaze; empty space stays fully transparent.
+            return MaterialPool.MatFrom(new MaterialRequest(trophyOverlay, ShaderDatabase.CutoutSkinOverlay, tint)
+            {
+                maskTex = silhouette
+            });
         }
 
         public List<MonsterPartGraphic> HeadGraphics => cachedHeadGraphics ??= GeneratePartGraphics(cachedHeadAttributes,cachedBodyAttribute.headAttachmentScale,cachedBodyAttribute.headAttachmentPoints);
@@ -95,6 +130,7 @@ namespace VQEMonsterHunt
         {
             base.ExposeData();
             Scribe_Values.Look(ref cachedName, "cachedName");
+            Scribe_Values.Look(ref cachedMonsterDescription, "cachedMonsterDescription");
             Scribe_Values.Look(ref cachedPowerlevel, "cachedPowerlevel");
             Scribe_Values.Look(ref partsScale, "partsScale");
             Scribe_Defs.Look(ref cachedBodyAttribute, "cachedBodyAttribute");
@@ -106,11 +142,17 @@ namespace VQEMonsterHunt
             Scribe_Values.Look(ref cachedColor, "cachedColor");
 
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
+            {
+                CompMonsterWithAttributes comp = GetComp<CompMonsterWithAttributes>();
+                if (comp != null)
+                    comp.buildingDescription = cachedMonsterDescription;
                 ResetAllSculptureCaches();
+            }
         }
 
         public void ResetAllSculptureCaches()
         {
+            cachedMinifiedGraphic = null;
             cachedBodyOutlineGraphic = null;
             cachedBodyMainGraphic = null;
 
@@ -130,6 +172,10 @@ namespace VQEMonsterHunt
                 return !cachedName.NullOrEmpty() ? "VQEMH_Trophy".Translate(cachedName) : base.LabelNoCount;
             }
         }
+
+        public override string DescriptionFlavor => cachedName.NullOrEmpty()
+            ? base.DescriptionFlavor
+            : "VQEMH_TrophyDescription".Translate(cachedName);
 
         private int GetLayer(SculpturePart part, bool outline, Rot4 rotation)
         {
@@ -180,7 +226,7 @@ namespace VQEMonsterHunt
             return result != 0 ? result : a.order.CompareTo(b.order);
         }
 
-        private void AddDrawEntry(List<SculptureDrawEntry> entries, Graphic_Multi graphic, Vector3 offset, int layer, ref int order)
+        private void AddDrawEntry(List<SculptureDrawEntry> entries, Graphic_Multi graphic, Vector3 offset, int layer, ref int order, Material overlayMaterial = null)
         {
             if (graphic == null)
                 return;
@@ -188,6 +234,7 @@ namespace VQEMonsterHunt
             entries.Add(new SculptureDrawEntry
             {
                 graphic = graphic,
+                overlayMaterial = overlayMaterial,
                 offset = offset,
                 layer = layer,
                 order = order++
@@ -207,7 +254,8 @@ namespace VQEMonsterHunt
                     ? graphic.drawOffsets[i].OffsetForRot(rotation) : Vector3.zero;
 
                 AddDrawEntry(entries, graphic.outlineGraphic, offset, GetLayer(part, true, rotation), ref order);
-                AddDrawEntry(entries, graphic.mainGraphic, offset, GetLayer(part, false, rotation), ref order);
+                AddDrawEntry(entries, graphic.mainGraphic, offset, GetLayer(part, false, rotation), ref order,
+                    TrophyOverlayFor(graphic.mainGraphic, rotation));
             }
         }
 
@@ -217,7 +265,8 @@ namespace VQEMonsterHunt
             int order = 0;
 
             AddDrawEntry(entries, GetBodyOutlineGraphic, Vector3.zero, GetLayer(SculpturePart.Body, true, rotation), ref order);
-            AddDrawEntry(entries, GetBodyMainGraphic, Vector3.zero, GetLayer(SculpturePart.Body, false, rotation), ref order);
+            AddDrawEntry(entries, GetBodyMainGraphic, Vector3.zero, GetLayer(SculpturePart.Body, false, rotation), ref order,
+                TrophyOverlayFor(GetBodyMainGraphic, rotation));
 
             AddPartDrawEntries(entries, HeadGraphics, SculpturePart.Head, rotation, ref order);
             AddPartDrawEntries(entries, TailGraphics, SculpturePart.Tail, rotation, ref order);
@@ -240,7 +289,10 @@ namespace VQEMonsterHunt
         {
             base.DrawAt(drawLoc, flip);
 
-            Vector3 drawPos = DrawPos + Altitudes.AltIncVect + new Vector3(0f, 0f, 0.5f);
+            if (!Spawned || cachedBodyAttribute == null)
+                return;
+
+            Vector3 drawPos = drawLoc + Altitudes.AltIncVect + new Vector3(0f, 0f, 0.5f);
             List<SculptureDrawEntry> entries = GetDrawEntries();
 
             for (int i = 0; i < entries.Count; i++)
@@ -250,6 +302,19 @@ namespace VQEMonsterHunt
                 position.y += (i + 1) * Altitudes.AltInc;
 
                 entry.graphic.DrawFromDef(position, Rotation, null, 0);
+
+                if (entry.overlayMaterial != null)
+                {
+                    // Draw each glaze just above its own surface, before any higher part.
+                    // Reusing the graphic's mesh also preserves mirrored east/west views.
+                    Quaternion rotation = entry.graphic.QuatFromRot(Rotation);
+                    if (entry.graphic.data != null && entry.graphic.data.addTopAltitudeBias)
+                        rotation *= Quaternion.Euler(Vector3.left * 2f);
+                    Vector3 overlayPos = position + entry.graphic.DrawOffset(Rotation)
+                        + Altitudes.AltIncVect * 0.5f;
+                    GenDraw.DrawMeshNowOrLater(entry.graphic.MeshAt(Rotation), overlayPos,
+                        rotation, entry.overlayMaterial, false);
+                }
             }
         }
     }
