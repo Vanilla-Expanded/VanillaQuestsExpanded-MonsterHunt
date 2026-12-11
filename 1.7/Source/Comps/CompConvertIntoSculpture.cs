@@ -36,7 +36,7 @@ namespace VQEMonsterHunt
                     Building_MonsterSculpture building_as_MonsterSculpture = building as Building_MonsterSculpture;
                     building_as_MonsterSculpture.cachedName = pawn.Name.ToString();
                     building_as_MonsterSculpture.cachedPowerlevel = MonsterAttributeUtility.GetTotalPowerLevel(originComp);
-                    building_as_MonsterSculpture.partsScale = pawn.kindDef.lifeStages.Last().bodyGraphicData.Graphic.drawSize.x;
+                    building_as_MonsterSculpture.partsScale = pawn.kindDef.lifeStages.Last().bodyGraphicData.Graphic.drawSize.x * pawn.ScalingData().bodyRenderSize;
                     building_as_MonsterSculpture.cachedBodyAttribute = originComp.attributes.Where(x=>x.category==VEF.Monsters.InternalDefOf.VQEMH_Body).FirstOrDefault();
                     building_as_MonsterSculpture.cachedHeadAttributes = originComp.attributes.Where(x => x.category == VEF.Monsters.InternalDefOf.VQEMH_Head).ToList();
                     building_as_MonsterSculpture.cachedTailAttributes = originComp.attributes.Where(x => x.category == VEF.Monsters.InternalDefOf.VQEMH_Tail).ToList();

@@ -116,7 +116,6 @@ namespace VQEMonsterHunt
 
         private void DrawPartGraphics(List<MonsterPartGraphic> graphics, Vector3 drawPos)
         {
-            
             if (graphics.NullOrEmpty())
                 return;
 
@@ -124,10 +123,11 @@ namespace VQEMonsterHunt
             {
                 MonsterPartGraphic graphic = graphics[i];
 
-                if (graphic.drawOffsets.NullOrEmpty() || i >= graphic.drawOffsets.Count)
-                    continue;
+                Vector3 offset = graphic.drawOffsets != null && i < graphic.drawOffsets.Count
+                    ? graphic.drawOffsets[i].OffsetForRot(Rotation)
+                    : Vector3.zero;
 
-                Vector3 partPos = drawPos + graphic.drawOffsets[i].OffsetForRot(Rotation);
+                Vector3 partPos = drawPos + offset;
 
                 graphic.outlineGraphic.DrawFromDef(partPos, Rotation, null, 0);
 
@@ -142,7 +142,7 @@ namespace VQEMonsterHunt
             base.DrawAt(drawLoc, flip);
 
 
-            Vector3 vector = DrawPos + Altitudes.AltIncVect + Vector3.forward;
+            Vector3 vector = DrawPos + Altitudes.AltIncVect + new Vector3(0f, 0f, 0.5f);
             Vector3 vectorOffset = Vector3.zero;
 
 
