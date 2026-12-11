@@ -23,6 +23,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -177,6 +178,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -332,6 +334,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -480,6 +483,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -637,6 +641,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -778,6 +783,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -934,6 +940,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1085,6 +1092,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1222,6 +1230,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1363,6 +1372,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1504,6 +1514,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1645,6 +1656,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1786,6 +1798,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -1925,6 +1938,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -2064,6 +2078,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -2200,6 +2215,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>
@@ -2339,6 +2355,7 @@
 				<partsPacks>
 					<li>VQE_MonsterHunt_PartsPack</li>
 				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
 			</li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 				<message>VQEMH_MonsterNotTameable</message>

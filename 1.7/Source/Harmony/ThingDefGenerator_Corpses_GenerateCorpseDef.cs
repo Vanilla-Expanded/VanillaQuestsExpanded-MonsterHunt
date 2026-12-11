@@ -15,7 +15,7 @@ namespace VQEMonsterHunt
         [HarmonyPostfix]
         public static void HandleCorpses(ThingDef pawnDef, ThingDef __result)
         {
-            if (pawnDef.HasComp<CompMonsterWithAttributes>() && pawnDef.modContentPack?.PackageId == "vanillaquestsexpanded.monsterhunt")
+            if (pawnDef.GetCompProperties<CompProperties_MonsterWithAttributes>() is CompProperties_MonsterWithAttributes comp && comp.canTurnIntoTrophy)
             {
                 __result.comps.Add(new CompProperties_ConvertIntoSculpture());
 
