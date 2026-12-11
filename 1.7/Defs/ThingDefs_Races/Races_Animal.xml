@@ -16,6 +16,7 @@
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_CanineBody</forcedBodyAttribute>
@@ -169,6 +170,7 @@
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_UrsineBody</forcedBodyAttribute>
@@ -323,6 +325,7 @@
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_ColossalBody</forcedBodyAttribute>
@@ -470,6 +473,7 @@
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_AvianBody</forcedBodyAttribute>
@@ -626,6 +630,7 @@
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_MegaBody</forcedBodyAttribute>
@@ -766,6 +771,7 @@
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_FelineBody</forcedBodyAttribute>
@@ -921,6 +927,7 @@
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_ReptilianBody</forcedBodyAttribute>
@@ -1071,6 +1078,7 @@
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_SerpentineBody</forcedBodyAttribute>
@@ -1207,6 +1215,7 @@
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_BulkyBody</forcedBodyAttribute>
@@ -1347,6 +1356,7 @@
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_UprightBody</forcedBodyAttribute>
@@ -1487,6 +1497,7 @@
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_FurryBody</forcedBodyAttribute>
@@ -1627,6 +1638,7 @@
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_WurmBody</forcedBodyAttribute>
@@ -1767,6 +1779,7 @@
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_ArachnidBody</forcedBodyAttribute>
@@ -1905,6 +1918,7 @@
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_PrimateBody</forcedBodyAttribute>
@@ -2043,6 +2057,7 @@
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_OstrichBody</forcedBodyAttribute>
@@ -2178,6 +2193,7 @@
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_EquineBody</forcedBodyAttribute>
@@ -2316,6 +2332,7 @@
 		<inspectorTabs>
 			<li>VEF.Monsters.ITab_MonsterAttributes</li>
 		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
 		<comps>
 			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
 				<forcedBodyAttribute>VQEMH_BovineBody</forcedBodyAttribute>

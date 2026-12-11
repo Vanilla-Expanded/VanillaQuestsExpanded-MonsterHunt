@@ -1,29 +1,20 @@
 ﻿using RimWorld;
-using System;
 using System.Collections.Generic;
-using System.Text;
 using UnityEngine;
-using UnityEngine.UI;
 using VEF.Monsters;
 using Verse;
-using Verse.Noise;
 
 namespace VQEMonsterHunt
 {
-    public class MonsterPartGraphic
-    {
-        public Graphic_Multi outlineGraphic;
-        public Graphic_Multi mainGraphic;
-        public List<DrawData> drawOffsets;
-    }
-
+   
     public class Building_MonsterSculpture : Building_Art
     {
+        //I have tried to cache as many things as possible here to avoid tps impact. I may have overdone it
         public string cachedName;
         public int cachedPowerlevel;
         public float partsScale;
         public Color cachedColor;
-
+        
         public MonsterAttributeDef cachedBodyAttribute;
         public List<MonsterAttributeDef> cachedHeadAttributes= new List<MonsterAttributeDef>();
         public List<MonsterAttributeDef> cachedTailAttributes = new List<MonsterAttributeDef>();
@@ -36,6 +27,21 @@ namespace VQEMonsterHunt
         private List<MonsterPartGraphic> cachedTailGraphics;
         private List<MonsterPartGraphic> cachedAttachmentGraphics;
         private List<MonsterPartGraphic> cachedWingsGraphics;
+
+        private readonly List<SculptureDrawEntry>[] cachedDrawEntriesByRotation = new List<SculptureDrawEntry>[4];
+
+        private Verse.Graphic cachedMinifiedGraphic;
+
+        public override Verse.Graphic Graphic
+        {
+            get
+            {
+                if (Spawned)
+                    return base.Graphic;
+
+                return cachedMinifiedGraphic ??= GraphicDatabase.Get<Graphic_Single>("Things/Building/Trophy/TrophyPodium_MenuIcon", ShaderDatabase.Cutout, new Vector2(4,4), Color.white);
+            }
+        }
 
         public Graphic_Multi GetBodyOutlineGraphic{  
             get { 
@@ -72,9 +78,7 @@ namespace VQEMonsterHunt
                 graphics.Add(new MonsterPartGraphic
                 {
                     outlineGraphic = (Graphic_Multi)GraphicDatabase.Get<Graphic_Multi>(attribute.outlinePath,ShaderTypeDefOf.Cutout.Shader,scale,Color.black),
-
                     mainGraphic = (Graphic_Multi)GraphicDatabase.Get<Graphic_Multi>(attribute.texturePath,attribute.shaderOverride?.Shader ?? ShaderTypeDefOf.Cutout.Shader,scale,cachedColor),
-
                     drawOffsets = attachmentPoints
                 });
             }
@@ -83,11 +87,8 @@ namespace VQEMonsterHunt
         }
 
         public List<MonsterPartGraphic> HeadGraphics => cachedHeadGraphics ??= GeneratePartGraphics(cachedHeadAttributes,cachedBodyAttribute.headAttachmentScale,cachedBodyAttribute.headAttachmentPoints);
-
         public List<MonsterPartGraphic> TailGraphics => cachedTailGraphics ??= GeneratePartGraphics(cachedTailAttributes,cachedBodyAttribute.tailAttachmentScale,cachedBodyAttribute.tailAttachmentPoints);
-
         public List<MonsterPartGraphic> AttachmentsGraphics => cachedAttachmentGraphics ??= GeneratePartGraphics(cachedAttachmentAttributes, cachedBodyAttribute.genericAttachmentScale, cachedBodyAttribute.genericAttachmentPoints);
-
         public List<MonsterPartGraphic> WingGraphics => cachedWingsGraphics ??= GeneratePartGraphics(cachedWingsAttributes,cachedBodyAttribute.wingAttachmentScale,cachedBodyAttribute.wingAttachmentPoints);
 
         public override void ExposeData()
@@ -102,8 +103,24 @@ namespace VQEMonsterHunt
             Scribe_Collections.Look(ref cachedAttachmentAttributes, "cachedAttachmentAttributes", LookMode.Def);
             Scribe_Collections.Look(ref cachedWingsAttributes, "cachedWingsAttributes", LookMode.Def);
 
-
             Scribe_Values.Look(ref cachedColor, "cachedColor");
+
+            if (Scribe.mode == LoadSaveMode.PostLoadInit)
+                ResetAllSculptureCaches();
+        }
+
+        public void ResetAllSculptureCaches()
+        {
+            cachedBodyOutlineGraphic = null;
+            cachedBodyMainGraphic = null;
+
+            cachedHeadGraphics = null;
+            cachedTailGraphics = null;
+            cachedAttachmentGraphics = null;
+            cachedWingsGraphics = null;
+
+            for (int i = 0; i < cachedDrawEntriesByRotation.Length; i++)
+                cachedDrawEntriesByRotation[i] = null;
         }
 
         public override string LabelNoCount
@@ -114,7 +131,70 @@ namespace VQEMonsterHunt
             }
         }
 
-        private void DrawPartGraphics(List<MonsterPartGraphic> graphics, Vector3 drawPos)
+        private int GetLayer(SculpturePart part, bool outline, Rot4 rotation)
+        {
+            //This directly converted from the pawnrendernodes numbers I more or less randomly asigned...
+            switch (part)
+            {
+                case SculpturePart.Body:
+                    return outline ? 0 : 12;
+
+                case SculpturePart.Head:
+                    switch (rotation.AsInt)
+                    {
+                        case 0: return outline ? 4 : 10;
+                        case 1: return outline ? 8 : 14;
+                        case 2: return outline ? 10 : 16;
+                        default: return outline ? 8 : 14;
+                    }
+
+                case SculpturePart.Tail:
+                    return rotation == Rot4.North ? (outline ? 8 : 16) : (outline ? -4 : -2);
+
+                case SculpturePart.Attachment:
+                    switch (rotation.AsInt)
+                    {
+                        case 0: return outline ? 6 : 14;
+                        case 1: return outline ? 10 : 16;
+                        case 2: return outline ? 8 : 14;
+                        default: return outline ? 10 : 16;
+                    }
+
+                case SculpturePart.Wings:
+                    switch (rotation.AsInt)
+                    {
+                        case 0: return outline ? 6 : 7;
+                        case 1: return outline ? 10 : 16;
+                        case 2: return outline ? 8 : 14;
+                        default: return outline ? 10 : 16;
+                    }
+
+                default:
+                    return 0;
+            }
+        }
+
+        private static int CompareDrawEntries(SculptureDrawEntry a, SculptureDrawEntry b)
+        {
+            int result = a.layer.CompareTo(b.layer);
+            return result != 0 ? result : a.order.CompareTo(b.order);
+        }
+
+        private void AddDrawEntry(List<SculptureDrawEntry> entries, Graphic_Multi graphic, Vector3 offset, int layer, ref int order)
+        {
+            if (graphic == null)
+                return;
+
+            entries.Add(new SculptureDrawEntry
+            {
+                graphic = graphic,
+                offset = offset,
+                layer = layer,
+                order = order++
+            });
+        }
+
+        private void AddPartDrawEntries(List<SculptureDrawEntry> entries, List<MonsterPartGraphic> graphics, SculpturePart part, Rot4 rotation, ref int order)
         {
             if (graphics.NullOrEmpty())
                 return;
@@ -123,42 +203,57 @@ namespace VQEMonsterHunt
             {
                 MonsterPartGraphic graphic = graphics[i];
 
-                Vector3 offset = graphic.drawOffsets != null && i < graphic.drawOffsets.Count
-                    ? graphic.drawOffsets[i].OffsetForRot(Rotation)
-                    : Vector3.zero;
+                Vector3 offset = graphic.drawOffsets != null && i < graphic.drawOffsets.Count && graphic.drawOffsets[i] != null
+                    ? graphic.drawOffsets[i].OffsetForRot(rotation) : Vector3.zero;
 
-                Vector3 partPos = drawPos + offset;
-
-                graphic.outlineGraphic.DrawFromDef(partPos, Rotation, null, 0);
-
-                partPos.y += Altitudes.AltInc;
-
-                graphic.mainGraphic.DrawFromDef(partPos, Rotation, null, 0);
+                AddDrawEntry(entries, graphic.outlineGraphic, offset, GetLayer(part, true, rotation), ref order);
+                AddDrawEntry(entries, graphic.mainGraphic, offset, GetLayer(part, false, rotation), ref order);
             }
+        }
+
+        private List<SculptureDrawEntry> BuildDrawEntries(Rot4 rotation)
+        {
+            List<SculptureDrawEntry> entries = new List<SculptureDrawEntry>();
+            int order = 0;
+
+            AddDrawEntry(entries, GetBodyOutlineGraphic, Vector3.zero, GetLayer(SculpturePart.Body, true, rotation), ref order);
+            AddDrawEntry(entries, GetBodyMainGraphic, Vector3.zero, GetLayer(SculpturePart.Body, false, rotation), ref order);
+
+            AddPartDrawEntries(entries, HeadGraphics, SculpturePart.Head, rotation, ref order);
+            AddPartDrawEntries(entries, TailGraphics, SculpturePart.Tail, rotation, ref order);
+            AddPartDrawEntries(entries, AttachmentsGraphics, SculpturePart.Attachment, rotation, ref order);
+            AddPartDrawEntries(entries, WingGraphics, SculpturePart.Wings, rotation, ref order);
+
+            entries.Sort(CompareDrawEntries);
+
+            return entries;
+        }
+
+        private List<SculptureDrawEntry> GetDrawEntries()
+        {
+            int rotationIndex = Rotation.AsInt;
+
+            return cachedDrawEntriesByRotation[rotationIndex] ??= BuildDrawEntries(Rotation);
         }
 
         protected override void DrawAt(Vector3 drawLoc, bool flip = false)
         {
             base.DrawAt(drawLoc, flip);
 
+            Vector3 drawPos = DrawPos + Altitudes.AltIncVect + new Vector3(0f, 0f, 0.5f);
+            List<SculptureDrawEntry> entries = GetDrawEntries();
 
-            Vector3 vector = DrawPos + Altitudes.AltIncVect + new Vector3(0f, 0f, 0.5f);
-            Vector3 vectorOffset = Vector3.zero;
+            for (int i = 0; i < entries.Count; i++)
+            {
+                SculptureDrawEntry entry = entries[i];
+                Vector3 position = drawPos + entry.offset;
+                position.y += (i + 1) * Altitudes.AltInc;
 
-
-            vector.y += Altitudes.AltInc;          
-            GetBodyOutlineGraphic.DrawFromDef(vector + vectorOffset, Rotation, null, 0);
-            vector.y += Altitudes.AltInc;
-            GetBodyMainGraphic.DrawFromDef(vector + vectorOffset, Rotation, null, 0);
-            vector.y += Altitudes.AltInc;
-           
-            DrawPartGraphics(HeadGraphics, vector);
-            DrawPartGraphics(TailGraphics, vector);
-            DrawPartGraphics(AttachmentsGraphics, vector);
-            DrawPartGraphics(WingGraphics, vector);
-
+                entry.graphic.DrawFromDef(position, Rotation, null, 0);
+            }
         }
-
-
     }
+
+
 }
+

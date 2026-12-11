@@ -9,6 +9,13 @@
 			<texPath>Things/Building/Trophy/TrophyPodium</texPath>
 			<drawSize>(4,4)</drawSize>
 		</graphicData>
+		<building>
+			<blueprintGraphicData>
+				<texPath>Things/Building/Trophy/TrophyPodium_Blueprint</texPath>
+				<graphicClass>Graphic_Multi</graphicClass>
+			</blueprintGraphicData>
+		</building>
+		<uiIconPath>Things/Building/Trophy/TrophyPodium_MenuIcon</uiIconPath>
 		<drawerType>MapMeshAndRealTime</drawerType>
 		<thingClass>VQEMonsterHunt.Building_MonsterSculpture</thingClass>
 		<fillPercent>0.35</fillPercent>
@@ -39,5 +46,11 @@
 			<WorkToMake>18000</WorkToMake>
 			<StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
 		</statBases>
+		<modExtensions>
+			<li Class="VEF.Buildings.GhostGraphicExtension">
+				<ghostMode>Blueprint</ghostMode>
+				<extraGraphicGhostMode>Blueprint</extraGraphicGhostMode>
+			</li>
+		</modExtensions>
 	</ThingDef>
 </Defs>
