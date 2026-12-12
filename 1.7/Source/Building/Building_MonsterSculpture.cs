@@ -38,6 +38,36 @@ namespace VQEMonsterHunt
 
         private Verse.Graphic cachedMinifiedGraphic;
 
+        public List<MonsterPartGraphic> HeadGraphics => cachedHeadGraphics ??= GeneratePartGraphics(cachedHeadAttributes, cachedBodyAttribute.headAttachmentScale, cachedBodyAttribute.headAttachmentPoints);
+        public List<MonsterPartGraphic> TailGraphics => cachedTailGraphics ??= GeneratePartGraphics(cachedTailAttributes, cachedBodyAttribute.tailAttachmentScale, cachedBodyAttribute.tailAttachmentPoints);
+        public List<MonsterPartGraphic> AttachmentsGraphics => cachedAttachmentGraphics ??= GeneratePartGraphics(cachedAttachmentAttributes, cachedBodyAttribute.genericAttachmentScale, cachedBodyAttribute.genericAttachmentPoints);
+        public List<MonsterPartGraphic> WingGraphics => cachedWingsGraphics ??= GeneratePartGraphics(cachedWingsAttributes, cachedBodyAttribute.wingAttachmentScale, cachedBodyAttribute.wingAttachmentPoints);
+
+        public override void ExposeData()
+        {
+            base.ExposeData();
+            Scribe_Values.Look(ref cachedName, "cachedName");
+            Scribe_Values.Look(ref cachedMonsterDescription, "cachedMonsterDescription");
+            Scribe_Values.Look(ref cachedPowerlevel, "cachedPowerlevel");
+            Scribe_Values.Look(ref partsScale, "partsScale");
+            Scribe_Defs.Look(ref cachedBodyAttribute, "cachedBodyAttribute");
+            Scribe_Collections.Look(ref cachedHeadAttributes, "cachedHeadAttributes", LookMode.Def);
+            Scribe_Collections.Look(ref cachedTailAttributes, "cachedTailAttributes", LookMode.Def);
+            Scribe_Collections.Look(ref cachedAttachmentAttributes, "cachedAttachmentAttributes", LookMode.Def);
+            Scribe_Collections.Look(ref cachedWingsAttributes, "cachedWingsAttributes", LookMode.Def);
+
+            Scribe_Values.Look(ref cachedColor, "cachedColor");
+
+            if (Scribe.mode == LoadSaveMode.PostLoadInit)
+            {
+                CompMonsterWithAttributes comp = GetComp<CompMonsterWithAttributes>();
+                if (comp != null)
+                    comp.buildingDescription = cachedMonsterDescription;
+                ResetAllSculptureCaches();
+            }
+        }
+
+
         public override Verse.Graphic Graphic
         {
             get
@@ -113,42 +143,11 @@ namespace VQEMonsterHunt
             Color tint = surface.color;
             tint.a *= TrophyOverlayOpacity;
 
-            // This shader multiplies the overlay by the part's RGB and alpha. Its grey
-            // background becomes a faint glaze; empty space stays fully transparent.
             return MaterialPool.MatFrom(new MaterialRequest(trophyOverlay, ShaderDatabase.CutoutSkinOverlay, tint)
             {
                 maskTex = silhouette
             });
-        }
-
-        public List<MonsterPartGraphic> HeadGraphics => cachedHeadGraphics ??= GeneratePartGraphics(cachedHeadAttributes,cachedBodyAttribute.headAttachmentScale,cachedBodyAttribute.headAttachmentPoints);
-        public List<MonsterPartGraphic> TailGraphics => cachedTailGraphics ??= GeneratePartGraphics(cachedTailAttributes,cachedBodyAttribute.tailAttachmentScale,cachedBodyAttribute.tailAttachmentPoints);
-        public List<MonsterPartGraphic> AttachmentsGraphics => cachedAttachmentGraphics ??= GeneratePartGraphics(cachedAttachmentAttributes, cachedBodyAttribute.genericAttachmentScale, cachedBodyAttribute.genericAttachmentPoints);
-        public List<MonsterPartGraphic> WingGraphics => cachedWingsGraphics ??= GeneratePartGraphics(cachedWingsAttributes,cachedBodyAttribute.wingAttachmentScale,cachedBodyAttribute.wingAttachmentPoints);
-
-        public override void ExposeData()
-        {
-            base.ExposeData();
-            Scribe_Values.Look(ref cachedName, "cachedName");
-            Scribe_Values.Look(ref cachedMonsterDescription, "cachedMonsterDescription");
-            Scribe_Values.Look(ref cachedPowerlevel, "cachedPowerlevel");
-            Scribe_Values.Look(ref partsScale, "partsScale");
-            Scribe_Defs.Look(ref cachedBodyAttribute, "cachedBodyAttribute");
-            Scribe_Collections.Look(ref cachedHeadAttributes, "cachedHeadAttributes", LookMode.Def);
-            Scribe_Collections.Look(ref cachedTailAttributes, "cachedTailAttributes", LookMode.Def);
-            Scribe_Collections.Look(ref cachedAttachmentAttributes, "cachedAttachmentAttributes", LookMode.Def);
-            Scribe_Collections.Look(ref cachedWingsAttributes, "cachedWingsAttributes", LookMode.Def);
-
-            Scribe_Values.Look(ref cachedColor, "cachedColor");
-
-            if (Scribe.mode == LoadSaveMode.PostLoadInit)
-            {
-                CompMonsterWithAttributes comp = GetComp<CompMonsterWithAttributes>();
-                if (comp != null)
-                    comp.buildingDescription = cachedMonsterDescription;
-                ResetAllSculptureCaches();
-            }
-        }
+        }   
 
         public void ResetAllSculptureCaches()
         {
@@ -173,9 +172,7 @@ namespace VQEMonsterHunt
             }
         }
 
-        public override string DescriptionFlavor => cachedName.NullOrEmpty()
-            ? base.DescriptionFlavor
-            : "VQEMH_TrophyDescription".Translate(cachedName);
+        public override string DescriptionFlavor => cachedName.NullOrEmpty() ? base.DescriptionFlavor : "VQEMH_TrophyDescription".Translate(cachedName);
 
         private int GetLayer(SculpturePart part, bool outline, Rot4 rotation)
         {
@@ -305,8 +302,7 @@ namespace VQEMonsterHunt
 
                 if (entry.overlayMaterial != null)
                 {
-                    // Draw each glaze just above its own surface, before any higher part.
-                    // Reusing the graphic's mesh also preserves mirrored east/west views.
+                    
                     Quaternion rotation = entry.graphic.QuatFromRot(Rotation);
                     if (entry.graphic.data != null && entry.graphic.data.addTopAltitudeBias)
                         rotation *= Quaternion.Euler(Vector3.left * 2f);

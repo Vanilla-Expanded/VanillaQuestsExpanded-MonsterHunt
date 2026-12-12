@@ -14,20 +14,17 @@ namespace VQEMonsterHunt
         private static readonly Texture2D MakeTrophyIcon = ContentFinder<Texture2D>.Get("UI/Gizmo/MakeTrophy_Gizmo");
 
         private Corpse Corpse => parent as Corpse;
-        private CompMonsterWithAttributes MonsterComp => Corpse?.InnerPawn?.TryGetComp<CompMonsterWithAttributes>();
+        private CompMonsterWithAttributes MonsterComp => Corpse?.InnerPawn?.MonsterAttributes;
 
         private static MonsterAttributeDef BodyAttribute(CompMonsterWithAttributes comp)
         {
-            return comp?.Props.forcedBodyAttribute
-                ?? comp?.attributes?.FirstOrDefault(attribute => attribute?.category == VEF.Monsters.InternalDefOf.VQEMH_Body);
+            return comp?.Props.forcedBodyAttribute ?? comp?.attributes?.FirstOrDefault(attribute => attribute?.category == VEF.Monsters.InternalDefOf.VQEMH_Body);
         }
 
-        public bool CanMakeTrophy => Corpse != null && Corpse.Spawned && !Corpse.Destroyed
-            && Corpse.InnerPawn != null && Corpse.InnerPawn.Dead
-            && MonsterComp != null && BodyAttribute(MonsterComp) != null;
+        public bool CanMakeTrophy => Corpse != null && Corpse.Spawned && !Corpse.Destroyed  && Corpse.InnerPawn != null && Corpse.InnerPawn.Dead
+        && MonsterComp != null && MonsterComp.Props.canTurnIntoTrophy && BodyAttribute(MonsterComp) != null;
 
-        public bool IsDesignated => parent.Spawned
-            && parent.Map.designationManager.DesignationOn(parent, InternalDefOf.VQEMH_MakeTrophy) != null;
+        public bool IsDesignated => parent.Spawned && parent.Map.designationManager.DesignationOn(parent, InternalDefOf.VQEMH_MakeTrophy) != null;
 
         public override IEnumerable<Gizmo> CompGetGizmosExtra()
         {
@@ -74,18 +71,13 @@ namespace VQEMonsterHunt
             CompMonsterWithAttributes source = MonsterComp;
             Map map = corpse.Map;
             IntVec3 position = corpse.Position;
-            List<MonsterAttributeDef> attributes = (source.attributes ?? new List<MonsterAttributeDef>())
-                .Append(source.Props.forcedBodyAttribute)
-                .Where(attribute => attribute != null)
-                .Distinct()
-                .ToList();
+            List<MonsterAttributeDef> attributes = (source.attributes ?? new List<MonsterAttributeDef>()).Append(source.Props.forcedBodyAttribute).Where(attribute => attribute != null).Distinct().ToList();
 
             Building_MonsterSculpture trophy = (Building_MonsterSculpture)ThingMaker.MakeThing(InternalDefOf.VQEMH_MonsterSculpture);
             trophy.SetFaction(Faction.OfPlayer);
             trophy.cachedName = monster.Name?.ToStringShort ?? monster.LabelNoCount;
             trophy.cachedPowerlevel = attributes.Sum(attribute => attribute.powerLevel);
-            trophy.partsScale = monster.kindDef.lifeStages.Last().bodyGraphicData.Graphic.drawSize.x
-                * monster.ScalingData().bodyRenderSize;
+            trophy.partsScale = monster.kindDef.lifeStages.Last().bodyGraphicData.Graphic.drawSize.x * monster.ScalingData().bodyRenderSize;
             trophy.cachedBodyAttribute = BodyAttribute(source);
             trophy.cachedHeadAttributes = attributes.Where(attribute => attribute.category == VEF.Monsters.InternalDefOf.VQEMH_Head).ToList();
             trophy.cachedTailAttributes = attributes.Where(attribute => attribute.category == VEF.Monsters.InternalDefOf.VQEMH_Tail).ToList();
@@ -93,7 +85,7 @@ namespace VQEMonsterHunt
             trophy.cachedWingsAttributes = attributes.Where(attribute => attribute.category == VEF.Monsters.InternalDefOf.VQEMH_Wings).ToList();
             trophy.cachedColor = source.cachedLeatherColor;
 
-            CompMonsterWithAttributes trophyComp = trophy.GetComp<CompMonsterWithAttributes>();
+            CompMonsterWithAttributes trophyComp = trophy.MonsterAttributes;
             trophy.cachedMonsterDescription = source.Description;
             trophyComp.buildingDescription = trophy.cachedMonsterDescription;
             trophyComp.attributes = attributes;
@@ -118,9 +110,6 @@ namespace VQEMonsterHunt
                         FilthMaker.TryMakeFilth(cell, map, blood);
                 }
             }
-
-            // Consume the whole corpse only after its replacement was successfully placed.
-            // No butchery products are generated, so the two rewards remain exclusive.
             map.designationManager.RemoveAllDesignationsOn(corpse);
             corpse.Destroy();
             return true;

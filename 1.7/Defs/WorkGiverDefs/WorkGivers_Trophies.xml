@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-  <WorkGiverDef>
-    <defName>VQEMH_MakeTrophy</defName>
-    <label>make monster trophies</label>
-    <giverClass>VQEMonsterHunt.WorkGiver_MakeTrophy</giverClass>
-    <workType>Hunting</workType>
-    <verb>make a trophy from</verb>
-    <gerund>making a trophy from</gerund>
-    <tagToGive>Fieldwork</tagToGive>
-    <priorityInType>110</priorityInType>
-    <directOrderable>true</directOrderable>
-    <canBeDoneByMechs>false</canBeDoneByMechs>
-    <requiredCapacities>
-      <li>Manipulation</li>
-    </requiredCapacities>
-  </WorkGiverDef>
+	<WorkGiverDef>
+		<defName>VQEMH_MakeTrophy</defName>
+		<label>make monster trophies</label>
+		<giverClass>VQEMonsterHunt.WorkGiver_MakeTrophy</giverClass>
+		<workType>Hunting</workType>
+		<verb>make a trophy from</verb>
+		<gerund>making a trophy from</gerund>
+		<tagToGive>Fieldwork</tagToGive>
+		<priorityInType>110</priorityInType>
+		<directOrderable>true</directOrderable>
+		<canBeDoneByMechs>false</canBeDoneByMechs>
+		<requiredCapacities>
+			<li>Manipulation</li>
+		</requiredCapacities>
+	</WorkGiverDef>
 </Defs>

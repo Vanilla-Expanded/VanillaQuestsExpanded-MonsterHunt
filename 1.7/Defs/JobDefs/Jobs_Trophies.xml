@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-  <JobDef>
-    <defName>VQEMH_MakeMonsterTrophy</defName>
-    <driverClass>VQEMonsterHunt.JobDriver_MakeTrophy</driverClass>
-    <reportString>Making a trophy from TargetA.</reportString>
-  </JobDef>
+	<JobDef>
+		<defName>VQEMH_MakeMonsterTrophy</defName>
+		<driverClass>VQEMonsterHunt.JobDriver_MakeTrophy</driverClass>
+		<reportString>Making a trophy from TargetA.</reportString>
+	</JobDef>
 </Defs>
