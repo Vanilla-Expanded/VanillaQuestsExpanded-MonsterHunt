@@ -19,6 +19,9 @@ namespace VQEMonsterHunt
         public static JobDef VQEMH_MakeMonsterTrophy;
         public static EffecterDef ButcherFlesh;
         public static SoundDef Recipe_ButcherCorpseFlesh;
+        public static QuestScriptDef VQEMH_MonsterHunt;
+        public static SitePartDef VQEMH_MonsterHuntEncounter;
+        public static WorldObjectDef VQEMH_MonsterHuntSite;
 
         static InternalDefOf()
         {

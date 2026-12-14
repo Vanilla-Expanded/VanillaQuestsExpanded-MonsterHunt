@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <VQEMH_HuntTimeRemaining>Time left to kill the beast: {0}</VQEMH_HuntTimeRemaining>
+  <VQEMH_HuntDeadline>The hunt for {0} has failed. The 15-day deadline has passed.</VQEMH_HuntDeadline>
+  <VQEMH_HuntRetreated>The hunt for {0} has failed. Your expedition has retreated or been defeated.</VQEMH_HuntRetreated>
+  <VQEMH_HuntLost>The hunt for {0} has failed. The beast is no longer at the hunting grounds.</VQEMH_HuntLost>
+</LanguageData>

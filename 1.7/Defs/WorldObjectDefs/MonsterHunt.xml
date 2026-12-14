@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <WorldObjectDef ParentName="Site">
+    <defName>VQEMH_MonsterHuntSite</defName>
+    <label>hunting grounds</label>
+    <description>A dangerous beast has been tracked to this area.</description>
+    <worldObjectClass>VQEMonsterHunt.MonsterHuntSite</worldObjectClass>
+  </WorldObjectDef>
+
+  <SitePartDef>
+    <defName>VQEMH_MonsterHuntEncounter</defName>
+    <label>hunting grounds</label>
+    <description>A dangerous beast has been tracked to this area. Scouts are waiting to help hunt it.</description>
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <expandingIconTexture>UI/MapIcons/QuestIcon_MonsterContract</expandingIconTexture>
+    <gravShipsCanLandOn>true</gravShipsCanLandOn>
+  </SitePartDef>
+</Defs>

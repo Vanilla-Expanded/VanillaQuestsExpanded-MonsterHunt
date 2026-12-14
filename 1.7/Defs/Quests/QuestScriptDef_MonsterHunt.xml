@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <QuestScriptDef>
+    <defName>VQEMH_MonsterHunt</defName>
+    <root Class="VQEMonsterHunt.QuestNode_Root_MonsterHunt" />
+    <randomlySelectable>false</randomlySelectable>
+    <isRootSpecial>true</isRootSpecial>
+    <defaultChallengeRating>2</defaultChallengeRating>
+    <!-- The encounter part enforces a single deadline from the offer, including after acceptance. -->
+    <expireDaysRange>-1</expireDaysRange>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->[monsterName] hunt</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], asks for your help hunting a beast known as [monsterName]. [huntReason]\n\n[asker_faction_name] has sent [helperCount] scouts to the hunting grounds. They will join the attack as soon as you arrive. There will be no repercussions if the scouts die during the hunt.\n\nThe hunting grounds are marked nearby. You have 15 days from the arrival of this request to kill the beast. Retreating or losing your expedition will fail the hunt.\n\n[monsterDescription]\n\nOnce the beast is dead, you may turn its corpse into a trophy and take it home. Its remains belong to you.</li>
+        <li>huntReason->The creature has been ambushing travelers along a route their people can no longer afford to avoid.</li>
+        <li>huntReason->Several hunting parties have vanished in its territory, and the survivors refuse to go back without help.</li>
+        <li>huntReason->It has been breaking into livestock pens at night, leaving the settlements nearby dangerously short of food.</li>
+        <li>huntReason->The beast drove their workers from a valuable mining site. They need it killed before work can resume.</li>
+        <li>huntReason->Their scouts followed a trail of destroyed camps to the creature's hunting grounds. They fear a larger settlement will be next.</li>
+        <li>huntReason->A caravan narrowly escaped its last attack. The faction wants the creature dealt with before sending another.</li>
+        <li>huntReason->Its presence has scattered the local game and made gathering food too dangerous for their people.</li>
+        <li>huntReason->The creature recently attacked an outlying settlement. The leader wants to end the threat before it returns.</li>
+        <li>huntReason->Their patrols have tracked it for weeks, but none has the strength to face it alone.</li>
+        <li>huntReason->The beast has claimed a watering place used by nearby settlements. Driving it away has only made it more aggressive.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <modExtensions>
+      <li Class="VEF.Storyteller.QuestChainExtension">
+        <questChainDef>VQEMH_TheMonsterHunt</questChainDef>
+        <conditionMinDaysSinceStart>30~45</conditionMinDaysSinceStart>
+        <isRepeatable>false</isRepeatable>
+        <grantAgainOnFailure>true</grantAgainOnFailure>
+        <daysUntilGrantAgainOnFailure>30~60</daysUntilGrantAgainOnFailure>
+      </li>
+    </modExtensions>
+  </QuestScriptDef>
+</Defs>
