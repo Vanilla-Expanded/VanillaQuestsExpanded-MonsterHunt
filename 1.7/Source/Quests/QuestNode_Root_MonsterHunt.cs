@@ -27,28 +27,25 @@ namespace VQEMonsterHunt
 
         protected override void RunInt()
         {
-            Map homeMap = EligibleHomeMaps().Where(map =>
-                RequestingFactions(map.Tile).Any() && NearbyTiles(map).Any()).RandomElement();
+            Map homeMap = EligibleHomeMaps().Where(map =>RequestingFactions(map.Tile).Any() && NearbyTiles(map).Any()).RandomElement();
             PlanetTile tile = NearbyTiles(homeMap).RandomElement();
             Faction faction = RequestingFactions(tile).RandomElement();
             int budget = MonsterPowerBudget.RandomInRange;
-            PawnKindDef kind = MonsterKinds().RandomElementByWeight(k =>
-                k.race.GetCompProperties<CompProperties_MonsterWithAttributes>().forcedBodyAttribute.commonality);
-
-            Pawn monster = PawnGenerator.GeneratePawn(new PawnGenerationRequest(kind, Faction.OfAncientsHostile,
-                tile: tile, forceGenerateNewPawn: true, canGeneratePawnRelations: false));
+            PawnKindDef kind = MonsterKinds().RandomElementByWeight(k => k.race.GetCompProperties<CompProperties_MonsterWithAttributes>().forcedBodyAttribute.commonality);
+            Pawn monster = PawnGenerator.GeneratePawn(new PawnGenerationRequest(kind, Faction.OfAncientsHostile,tile: tile, forceGenerateNewPawn: true, canGeneratePawnRelations: false));
             MonsterAttributeUtility.SpawnRandomMonster(IntVec3.Zero, homeMap, budget, existingPawn: monster);
-            CompMonsterWithAttributes comp = monster.TryGetComp<CompMonsterWithAttributes>();
-            // The existing-pawn generation path does not set this flag itself.
+            CompMonsterWithAttributes comp = monster.MonsterAttributes;
             comp.attributesGenerated = true;
             MonsterAttributeDef leather = comp.attributes.FirstOrDefault(a => a.category == VEF.Monsters.InternalDefOf.VQEMH_Leather);
             if (leather != null && !leather.colorOverrides.NullOrEmpty())
+            {
                 comp.cachedLeatherColor = leather.colorOverrides.RandomElement().ToColor;
+            }
+               
 
             List<Pawn> helpers = PawnGroupMakerUtility.GeneratePawnKindsExample(HelperParms(faction, tile))
-                .Select(helperKind => PawnGenerator.GeneratePawn(new PawnGenerationRequest(helperKind, faction,
-                    tile: tile, forceGenerateNewPawn: true, canGeneratePawnRelations: false,
-                    mustBeCapableOfViolence: true, forceAddFreeWarmLayerIfNeeded: true))).ToList();
+            .Select(helperKind => PawnGenerator.GeneratePawn(new PawnGenerationRequest(helperKind, faction,
+            tile: tile, forceGenerateNewPawn: true, canGeneratePawnRelations: false,mustBeCapableOfViolence: true, forceAddFreeWarmLayerIfNeeded: true))).ToList();
 
             Quest quest = QuestGen.quest;
             MonsterHuntSite site = (MonsterHuntSite)QuestGen_Sites.GenerateSite(new[]
@@ -92,7 +89,10 @@ namespace VQEMonsterHunt
 
             KeepPawn(monster);
             foreach (Pawn helper in helpers)
+            {
                 KeepPawn(helper);
+            }
+                
 
             QuestGen.slate.Set("map", homeMap);
             QuestGen.slate.Set("site", site);
@@ -106,7 +106,10 @@ namespace VQEMonsterHunt
         {
             QuestGen.AddToGeneratedPawns(pawn);
             if (!pawn.IsWorldPawn())
+            {
                 Find.WorldPawns.PassToWorld(pawn);
+            }
+                
         }
 
         private static IEnumerable<Map> EligibleHomeMaps()
@@ -117,7 +120,7 @@ namespace VQEMonsterHunt
         private static IEnumerable<PlanetTile> NearbyTiles(Map map)
         {
             return QuestNode_Root_WorkSite.PotentialSiteTiles(map.Tile).Where(tile =>
-                VEF.Storyteller.QuestNode_Site.IsValidTile(tile) && !Find.WorldObjects.AnyWorldObjectAt(tile));
+            VEF.Storyteller.QuestNode_Site.IsValidTile(tile) && !Find.WorldObjects.AnyWorldObjectAt(tile));
         }
 
         private static IEnumerable<Faction> RequestingFactions(PlanetTile tile)
@@ -149,8 +152,8 @@ namespace VQEMonsterHunt
             {
                 CompProperties_MonsterWithAttributes props = kind.race.GetCompProperties<CompProperties_MonsterWithAttributes>();
                 return props?.partsPacks?.Contains(PartsPack) == true && props.goManhunterOnSpawn &&
-                    props.forcedBodyAttribute != null && props.forcedBodyAttribute.commonality > 0f &&
-                    props.forcedBodyAttribute.powerLevel <= MonsterPowerBudget.min;
+                props.forcedBodyAttribute != null && props.forcedBodyAttribute.commonality > 0f &&
+                props.forcedBodyAttribute.powerLevel <= MonsterPowerBudget.min;
             });
         }
     }

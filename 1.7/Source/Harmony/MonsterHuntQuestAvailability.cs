@@ -14,8 +14,6 @@ namespace VQEMonsterHunt
                 Find.TickManager.TicksGame < __instance.tickToFire || QuestNode_Root_MonsterHunt.CanGenerate())
                 return true;
 
-            // VEF grants scheduled quests without testing their root. Keep this offer queued when there
-            // is no home map, suitable faction or nearby tile, rather than losing the chain's first quest.
             __instance.tickToFire = Find.TickManager.TicksGame + GenDate.TicksPerDay;
             __result = false;
             return false;

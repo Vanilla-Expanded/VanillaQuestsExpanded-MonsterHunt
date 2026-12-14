@@ -17,7 +17,6 @@ namespace VQEMonsterHunt
             this.monster = monster;
         }
 
-        // Wounded scouts must still receive the exit duty if they recover after the hunt.
         public override bool ShouldRemovePawn(Pawn pawn, PawnLostCondition reason)
         {
             return reason != PawnLostCondition.Incapped && reason != PawnLostCondition.InMentalState;

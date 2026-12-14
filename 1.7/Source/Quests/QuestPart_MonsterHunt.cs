@@ -39,8 +39,7 @@ namespace VQEMonsterHunt
             get { yield return requestingFaction; }
         }
 
-        public override string ExpiryInfoPart => quest.Historical || deadlineTick < 0 ? null :
-            "VQEMH_HuntTimeRemaining".Translate(Mathf.Max(0, deadlineTick - Find.TickManager.TicksGame).ToStringTicksToPeriod());
+        public override string ExpiryInfoPart => quest.Historical || deadlineTick < 0 ? null : "VQEMH_HuntTimeRemaining".Translate(Mathf.Max(0, deadlineTick - Find.TickManager.TicksGame).ToStringTicksToPeriod());
 
         public override string DescriptionPart => quest.State == QuestState.NotYetAccepted ? ExpiryInfoPart : null;
 
@@ -56,27 +55,27 @@ namespace VQEMonsterHunt
                 return;
             if (signal.tag == siteTag + ".MapGenerated" && !encounterSpawned)
             {
-                // Traveling directly to an offered contract also accepts it.
                 quest.Accept(null);
                 SpawnEncounter();
             }
             else if (signal.tag == siteTag + ".MapRemoved" || signal.tag == siteTag + ".Destroyed")
+            {
                 Finish(monster?.Dead == true, "VQEMH_HuntRetreated");
+            }
+                
         }
 
         private void SpawnEncounter()
         {
             Map map = site.Map;
-            if (!RCellFinder.TryFindRandomCellNearTheCenterOfTheMapWith(
-                cell => cell.Standable(map) && map.reachability.CanReachMapEdge(cell,
-                    TraverseParms.For(TraverseMode.PassDoors)), map, out IntVec3 center))
+            if (!RCellFinder.TryFindRandomCellNearTheCenterOfTheMapWith(cell => cell.Standable(map) && map.reachability.CanReachMapEdge(cell,
+            TraverseParms.For(TraverseMode.PassDoors)), map, out IntVec3 center))
             {
                 Finish(false, "VQEMH_HuntLost");
                 return;
             }
-            if (!CellRect.WholeMap(map).EdgeCells.Where(cell => cell.Standable(map) &&
-                map.reachability.CanReach(cell, center, PathEndMode.OnCell,
-                    TraverseParms.For(TraverseMode.PassDoors))).TryRandomElement(out IntVec3 entry))
+            if (!CellRect.WholeMap(map).EdgeCells.Where(cell => cell.Standable(map) && map.reachability.CanReach(cell, center, PathEndMode.OnCell,
+            TraverseParms.For(TraverseMode.PassDoors))).TryRandomElement(out IntVec3 entry))
             {
                 Finish(false, "VQEMH_HuntLost");
                 return;
@@ -84,7 +83,10 @@ namespace VQEMonsterHunt
 
             GenSpawn.Spawn(monster, center, map);
             foreach (Pawn helper in helpers)
+            {
                 GenSpawn.Spawn(helper, CellFinder.RandomClosewalkCellNear(entry, map, 6), map);
+            }
+                
             LordMaker.MakeNewLord(requestingFaction, new LordJob_MonsterHunt(monster), map, helpers);
             encounterSpawned = true;
             StartAggression();
@@ -92,19 +94,18 @@ namespace VQEMonsterHunt
 
         private void StartAggression()
         {
-            // Comp.PostSpawnSetup runs before Pawn.SpawnSetup removes a saved pawn from WorldPawns,
-            // so the normal manhunter-on-spawn hook is rejected there. Start it after spawning finishes.
-            monster.mindState.mentalStateHandler.TryStartMentalState(MentalStateDefOf.ManhunterPermanent,
-                forced: true, forceWake: true, transitionSilently: true);
+            monster.mindState.mentalStateHandler.TryStartMentalState(MentalStateDefOf.ManhunterPermanent,forced: true, forceWake: true, transitionSilently: true);
             aggressionStarted = monster.MentalStateDef == MentalStateDefOf.ManhunterPermanent;
             if (aggressionStarted)
+            {
                 monster.jobs.CheckForJobOverride();
+            }
+                
         }
 
         public override void QuestPartTick()
         {
-            if (Find.TickManager.TicksGame % 60 != 0)
-                return;
+            if (Find.TickManager.TicksGame % 60 != 0) return;
             if (monster == null)
             {
                 Finish(false, "VQEMH_HuntLost");
@@ -121,44 +122,53 @@ namespace VQEMonsterHunt
                 return;
             }
             Map map = site?.Map;
-            if (!encounterSpawned || map == null)
-                return;
+            if (!encounterSpawned || map == null) return;
             if (monster.MapHeld != map)
             {
                 Finish(false, "VQEMH_HuntLost");
                 return;
             }
 
-            // Also repair hunts whose encounters were spawned before aggression was initialized explicitly.
-            if (!aggressionStarted && monster.Spawned && !monster.Downed)
-                StartAggression();
 
-            List<Pawn> expedition = map.mapPawns.AllPawns.Where(pawn => pawn.Faction == Faction.OfPlayer &&
-                pawn.SpawnedOrAnyParentSpawned && (pawn.IsColonist || pawn.IsColonySubhuman ||
-                    pawn.IsColonyMechPlayerControlled)).ToList();
+            if (!aggressionStarted && monster.Spawned && !monster.Downed)
+            {
+                StartAggression();
+            }
+                
+
+            List<Pawn> expedition = map.mapPawns.AllPawns.Where(pawn => pawn.Faction == Faction.OfPlayer && pawn.SpawnedOrAnyParentSpawned && (pawn.IsColonist || pawn.IsColonySubhuman ||
+            pawn.IsColonyMechPlayerControlled)).ToList();
             playerArrived |= expedition.Count > 0;
             if (!playerArrived || expedition.Any(pawn => !pawn.Dead && !pawn.Downed || pawn.HasDeathRefusalOrResurrecting))
+            {
                 noStandingColonistsSince = -1;
-            else if (noStandingColonistsSince < 0)
+            } else if (noStandingColonistsSince < 0)
+            {
                 noStandingColonistsSince = Find.TickManager.TicksGame;
-            // Avoid resolving defeat during a brief transition into or out of a transport.
-            else if (Find.TickManager.TicksGame - noStandingColonistsSince >= 600)
+            } else if (Find.TickManager.TicksGame - noStandingColonistsSince >= 600)
+            {
                 Finish(false, "VQEMH_HuntRetreated");
+            }
+                
         }
 
         public override void Notify_PawnKilled(Pawn pawn, DamageInfo? dinfo)
         {
             if (pawn == monster && !quest.Historical)
+            {
                 Finish(true);
+            }
+                
         }
 
         private void Finish(bool success, string failureMessage = null)
         {
-            if (quest.Historical)
-                return;
+            if (quest.Historical)  return;
             if (!success && failureMessage != null)
-                Messages.Message(failureMessage.Translate(monster?.LabelShortCap ?? quest.name),
-                    MessageTypeDefOf.NegativeEvent, false);
+            {
+                Messages.Message(failureMessage.Translate(monster?.LabelShortCap ?? quest.name), MessageTypeDefOf.NegativeEvent, false);
+            }
+                
             quest.End(success ? QuestEndOutcome.Success : QuestEndOutcome.Fail);
         }
 
@@ -166,11 +176,14 @@ namespace VQEMonsterHunt
         {
             base.Cleanup();
             foreach (Lord lord in helpers.Where(pawn => pawn != null && pawn.Spawned && !pawn.Dead)
-                .Select(pawn => pawn.GetLord()).Where(lord => lord?.LordJob is LordJob_MonsterHunt).Distinct().ToList())
-                lord.ReceiveMemo(LordJob_MonsterHunt.LeaveMemo);
-            // Keep an occupied map, including the corpse, available for trophy-making and recovery.
+            .Select(pawn => pawn.GetLord()).Where(lord => lord?.LordJob is LordJob_MonsterHunt).Distinct().ToList())
+            lord.ReceiveMemo(LordJob_MonsterHunt.LeaveMemo);
+
             if (site != null && !site.Destroyed && !site.HasMap)
+            {
                 site.Destroy();
+            }
+                
         }
 
         public override bool QuestPartReserves(Pawn pawn)
@@ -181,7 +194,10 @@ namespace VQEMonsterHunt
         public override void ReplacePawnReferences(Pawn replace, Pawn with)
         {
             if (monster == replace)
+            {
                 monster = with;
+            }
+                
             helpers.Replace(replace, with);
         }
 
@@ -201,7 +217,10 @@ namespace VQEMonsterHunt
             Scribe_Values.Look(ref aggressionStarted, "aggressionStarted");
             Scribe_Values.Look(ref playerArrived, "playerArrived");
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
+            {
                 helpers.RemoveAll(pawn => pawn == null);
+            }
+                
         }
     }
 }

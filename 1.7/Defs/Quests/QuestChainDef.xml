@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-  <VEF.Storyteller.QuestChainDef>
-    <defName>VQEMH_TheMonsterHunt</defName>
-    <label>The Monster Hunt</label>
-    <description>This quest chain allows you to embark on various expeditions to track down and defeat bizarre, unique beasts. As your trophy room grows, you may be visited by a monster hunter with the knowledge of where the monsters originate from.</description>
-  </VEF.Storyteller.QuestChainDef>
+	<VEF.Storyteller.QuestChainDef>
+		<defName>VQEMH_TheMonsterHunt</defName>
+		<label>The Monster Hunt</label>
+		<description>This quest chain allows you to embark on various expeditions to track down and defeat bizarre, unique beasts. As your trophy room grows, you may be visited by a monster hunter with the knowledge of where the monsters originate from.</description>
+	</VEF.Storyteller.QuestChainDef>
 </Defs>

@@ -11,9 +11,7 @@ namespace VQEMonsterHunt
         [HarmonyPostfix]
         public static void Postfix(Bill __instance, Thing thing, ref bool __result)
         {
-            if (__result && thing is Corpse
-                && __instance.recipe.specialProducts?.Contains(SpecialProductType.Butchery) == true
-                && thing.TryGetComp<CompConvertIntoSculpture>()?.IsDesignated == true)
+            if (__result && thing is Corpse && __instance.recipe.specialProducts?.Contains(SpecialProductType.Butchery) == true && thing.TryGetComp<CompConvertIntoSculpture>()?.IsDesignated == true)
             {
                 __result = false;
             }

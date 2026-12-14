@@ -6,7 +6,6 @@
     <randomlySelectable>false</randomlySelectable>
     <isRootSpecial>true</isRootSpecial>
     <defaultChallengeRating>2</defaultChallengeRating>
-    <!-- The encounter part enforces a single deadline from the offer, including after acceptance. -->
     <expireDaysRange>-1</expireDaysRange>
     <questNameRules>
       <rulesStrings>
