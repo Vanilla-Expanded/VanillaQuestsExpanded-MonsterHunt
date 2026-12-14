@@ -151,7 +151,7 @@ namespace VQEMonsterHunt
             return DefDatabase<PawnKindDef>.AllDefsListForReading.Where(kind =>
             {
                 CompProperties_MonsterWithAttributes props = kind.race.GetCompProperties<CompProperties_MonsterWithAttributes>();
-                return props?.partsPacks?.Contains(PartsPack) == true && props.goManhunterOnSpawn &&
+                return props?.partsPacks?.Contains(PartsPack) == true && props.canTurnIntoTrophy &&
                 props.forcedBodyAttribute != null && props.forcedBodyAttribute.commonality > 0f &&
                 props.forcedBodyAttribute.powerLevel <= MonsterPowerBudget.min;
             });
