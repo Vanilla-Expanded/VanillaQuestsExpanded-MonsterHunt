@@ -28,4 +28,107 @@
 			<cleaningSound>Interact_CleanFilth_Fluid</cleaningSound>
 		</filth>
 	</ThingDef>
+
+    <ThingDef Name="VQEMH_HuntFilthBase" ParentName="BaseFilth" Abstract="True">
+        <graphicData>
+            <graphicClass>Graphic_Cluster</graphicClass>
+            <shaderType>Transparent</shaderType>
+            <drawSize>1</drawSize>
+        </graphicData>
+        <filth>
+            <ignoreFilthMultiplierStat>true</ignoreFilthMultiplierStat>
+            <canFilthAttach>false</canFilthAttach>
+        </filth>
+    </ThingDef>
+
+    <ThingDef ParentName="VQEMH_HuntFilthBase">
+        <defName>VQEMH_Filth_ScatteredBones</defName>
+        <label>scattered bones</label>
+        <graphicData>
+            <texPath>Things/Filth/Filth_ScatteredBones</texPath>
+        </graphicData>
+        <statBases>
+            <Beauty>-40</Beauty>
+            <Cleanliness>-10</Cleanliness>
+        </statBases>
+        <filth>
+            <disappearsInDays>45~60</disappearsInDays>
+            <rainWashes>false</rainWashes>
+            <cleaningWorkToReduceThickness>160</cleaningWorkToReduceThickness>
+            <maxThickness>3</maxThickness>
+        </filth>
+    </ThingDef>
+
+    <ThingDef ParentName="VQEMH_HuntFilthBase">
+        <defName>VQEMH_Filth_ScatteredGore</defName>
+        <label>scattered gore</label>
+        <graphicData>
+            <texPath>Things/Filth/Filth_ScatteredGore</texPath>
+        </graphicData>
+        <statBases>
+            <Beauty>-50</Beauty>
+            <Cleanliness>-20</Cleanliness>
+        </statBases>
+        <filth>
+            <disappearsInDays>20~30</disappearsInDays>
+            <rainWashes>true</rainWashes>
+            <cleaningWorkToReduceThickness>160</cleaningWorkToReduceThickness>
+            <maxThickness>3</maxThickness>
+        </filth>
+    </ThingDef>
+
+    <ThingDef ParentName="VQEMH_HuntFilthBase">
+        <defName>VQEMH_Filth_MonsterTrack</defName>
+        <label>monster track</label>
+        <graphicData>
+            <texPath>Things/Filth/Filth_MonsterTrack</texPath>
+        </graphicData>
+        <statBases>
+            <Beauty>-5</Beauty>
+            <Cleanliness>-2</Cleanliness>
+        </statBases>
+        <filth>
+            <disappearsInDays>15~25</disappearsInDays>
+            <rainWashes>true</rainWashes>
+            <cleaningWorkToReduceThickness>50</cleaningWorkToReduceThickness>
+            <maxThickness>1</maxThickness>
+        </filth>
+    </ThingDef>
+
+    <ThingDef ParentName="VQEMH_HuntFilthBase">
+        <defName>VQEMH_Filth_MonsterScratches</defName>
+        <label>monster scratches</label>
+        <graphicData>
+            <texPath>Things/Filth/Filth_MonsterScratches</texPath>
+            <color>(255,255,255,180)</color>
+        </graphicData>
+        <statBases>
+            <Beauty>-8</Beauty>
+            <Cleanliness>-2</Cleanliness>
+        </statBases>
+        <filth>
+            <disappearsInDays>30~45</disappearsInDays>
+            <rainWashes>false</rainWashes>
+            <cleaningWorkToReduceThickness>100</cleaningWorkToReduceThickness>
+            <maxThickness>1</maxThickness>
+        </filth>
+    </ThingDef>
+
+    <ThingDef ParentName="VQEMH_HuntFilthBase">
+        <defName>VQEMH_Filth_ScatteredRags</defName>
+        <label>scattered rags</label>
+        <graphicData>
+            <texPath>Things/Filth/Filth_ScatteredRags</texPath>
+        </graphicData>
+        <statBases>
+            <Beauty>-20</Beauty>
+            <Cleanliness>-5</Cleanliness>
+        </statBases>
+        <filth>
+            <disappearsInDays>45~60</disappearsInDays>
+            <rainWashes>false</rainWashes>
+            <cleaningWorkToReduceThickness>100</cleaningWorkToReduceThickness>
+            <maxThickness>3</maxThickness>
+        </filth>
+    </ThingDef>
 </Defs>
