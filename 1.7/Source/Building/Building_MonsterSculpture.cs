@@ -12,7 +12,7 @@ namespace VQEMonsterHunt
         private const float TrophyDesaturation = 0.45f;
         private const float TrophyBrightness = 0.85f;
         private const float TrophyOverlayOpacity = 0.35f;
-        private static Texture2D trophyOverlay;
+        private static CachedTexture trophyOverlay;
 
         //I have tried to cache as many things as possible here to avoid tps impact. I may have overdone it
         public string cachedName;
@@ -139,11 +139,11 @@ namespace VQEMonsterHunt
             if (surface.mainTexture is not Texture2D silhouette)
                 return null;
 
-            trophyOverlay ??= ContentFinder<Texture2D>.Get("Effects/TrophyOverlay");
+            trophyOverlay = GraphicsCache.TrophyOverlay;
             Color tint = surface.color;
             tint.a *= TrophyOverlayOpacity;
 
-            return MaterialPool.MatFrom(new MaterialRequest(trophyOverlay, ShaderDatabase.CutoutSkinOverlay, tint)
+            return MaterialPool.MatFrom(new MaterialRequest(trophyOverlay.Texture, ShaderDatabase.CutoutSkinOverlay, tint)
             {
                 maskTex = silhouette
             });
