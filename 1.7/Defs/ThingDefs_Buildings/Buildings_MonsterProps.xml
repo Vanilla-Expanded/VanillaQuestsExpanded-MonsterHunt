@@ -1,318 +1,320 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-    <ThingDef ParentName="BuildingBase" Name="VQEMH_HuntPropBase" Abstract="True">
-        <thingClass>Building</thingClass>
-        <useHitPoints>true</useHitPoints>
-        <altitudeLayer>Building</altitudeLayer>
-        <drawerType>MapMeshOnly</drawerType>
-        <tickerType>Never</tickerType>
-        <passability>PassThroughOnly</passability>
-        <fillPercent>0.2</fillPercent>
-        <size>(1,1)</size>
-        <rotatable>false</rotatable>
-        <selectable>true</selectable>
-        <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
-        <designationCategory>Misc</designationCategory>
-        <clearBuildingArea>false</clearBuildingArea>
-        <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
-        <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
-        <filthLeaving IsNull="True" />
-        <statBases>
-            <MaxHitPoints>100</MaxHitPoints>
-            <Flammability>0</Flammability>
-            <WorkToBuild>50</WorkToBuild>
-        </statBases>
-        <graphicData>
-            <graphicClass>Graphic_Random</graphicClass>
-            <shaderType>Cutout</shaderType>
-            <drawSize>(1.5,1.5)</drawSize>
-        </graphicData>
-        <building>
-            <isEdifice>false</isEdifice>
-            <isInert>true</isInert>
-            <isTargetable>true</isTargetable>
-            <canBeDamagedByAttacks>true</canBeDamagedByAttacks>
-            <paintable>false</paintable>
-            <claimable>false</claimable>
-            <neverBuildable>false</neverBuildable>
-            <deconstructible>true</deconstructible>
-            <expandHomeArea>false</expandHomeArea>
-            <alwaysShowRelatedBuildCommands>false</alwaysShowRelatedBuildCommands>
-        </building>
-    </ThingDef>
-
-    <ThingDef ParentName="VQEMH_HuntPropBase">
-        <defName>VQEMH_BonePile</defName>
-        <label>pile of bones</label>
-        <description>A pile of gnawed and broken bones. Whatever left them here might have done it as a sort of warning.</description>
-        <uiOrder>2000</uiOrder>
-        <statBases>
-            <MaxHitPoints>50</MaxHitPoints>
-        </statBases>
-        <graphicData>
-            <texPath>Things/Building/Structures/MonsterBonePile</texPath>
-            <drawSize>(1.5,1.5)</drawSize>
-        </graphicData>
-        <comps>
-            <li Class="VQEMonsterHunt.CompProperties_MonsterPropEffects">
-                <filthDef>VQEMH_Filth_ScatteredBones</filthDef>
-                <filthCount>4</filthCount>
-            </li>
-        </comps>
-    </ThingDef>
-
-    <ThingDef ParentName="VQEMH_HuntPropBase">
-        <defName>VQEMH_GorePile</defName>
-        <label>pile of gore</label>
-        <description>A heap of torn flesh and half-eaten remains. Something left a snack for later.</description>
-        <uiOrder>2010</uiOrder>
-        <fillPercent>0.2</fillPercent>
-        <statBases>
-            <MaxHitPoints>60</MaxHitPoints>
-            <Flammability>0</Flammability>
-        </statBases>
-        <graphicData>
-            <texPath>Things/Building/Structures/MonsterGorePile</texPath>
-            <drawSize>(1,1)</drawSize>
-        </graphicData>
-        <comps>
-            <li Class="VQEMonsterHunt.CompProperties_MonsterPropEffects">
-                <filthDef>VQEMH_Filth_ScatteredGore</filthDef>
-                <filthCount>4</filthCount>
-                <sprayBlood>true</sprayBlood>
-            </li>
-        </comps>
-    </ThingDef>
-
-    <ThingDef ParentName="VQEMH_HuntPropBase">
-        <defName>VQEMH_RagPile</defName>
-        <label>pile of rags</label>
-        <description>A tangled pile of shredded clothing and bedding. Some of the scraps still bear some vicious marks.</description>
-        <uiOrder>2020</uiOrder>
-        <fillPercent>0.1</fillPercent>
-        <statBases>
-            <MaxHitPoints>50</MaxHitPoints>
-            <Flammability>1</Flammability>
-        </statBases>
-        <graphicData>
-            <texPath>Things/Building/Structures/MonsterRagPile</texPath>
-            <drawSize>(1.5,1.5)</drawSize>
-        </graphicData>
-        <comps>
-            <li Class="VQEMonsterHunt.CompProperties_MonsterPropEffects">
-                <filthDef>VQEMH_Filth_ScatteredRags</filthDef>
-                <filthCount>4</filthCount>
-            </li>
-        </comps>
-    </ThingDef>
-
-    <ThingDef ParentName="VQEMH_HuntPropBase" Name="VQEMH_ScratchedChunkBase" Abstract="True">
-        <uiOrder>2030</uiOrder>
-        <fillPercent>0.5</fillPercent>
-        <pathCost>42</pathCost>
-        <statBases>
-            <MaxHitPoints>300</MaxHitPoints>
-            <Flammability>0</Flammability>
-        </statBases>
-        <graphicData>
-            <texPath>Things/Building/Structures/MonsterScratchedChunk</texPath>
-            <drawSize>(1,1)</drawSize>
-        </graphicData>
-    </ThingDef>
-
-    <ThingDef ParentName="VQEMH_HuntPropBase">
-        <defName>VQEMH_DirtMark</defName>
-        <label>dirt mark</label>
-        <description>A broad patch of scuffed earth. Something enormous has dragged or pushed its way through here.</description>
-        <uiOrder>2040</uiOrder>
-        <fillPercent>0</fillPercent>
-        <size>(2,2)</size>
-        <altitudeLayer>FloorEmplacement</altitudeLayer>
-        <passability>Standable</passability>
-        <pathCost>0</pathCost>
-        <statBases>
-            <MaxHitPoints>15</MaxHitPoints>
-            <Flammability>0</Flammability>
-        </statBases>
-        <graphicData>
-            <texPath>Things/Building/Structures/DirtMark</texPath>
-            <drawSize>(2,2)</drawSize>
-            <shaderType>Transparent</shaderType>
-        </graphicData>
-    </ThingDef>
-
-    <ThingDef ParentName="VQEMH_HuntPropBase">
-        <defName>VQEMH_ScratchedTree</defName>
-        <label>scratched tree</label>
-        <description>The broken remains of a tree, its trunk deeply scored by claws.</description>
-        <fillPercent>0.4</fillPercent>
-        <pathCost>14</pathCost>
-        <uiOrder>2050</uiOrder>
-        <statBases>
-            <MaxHitPoints>150</MaxHitPoints>
-            <Flammability>1</Flammability>
-        </statBases>
-        <costList>
-            <WoodLog>4</WoodLog>
-        </costList>
-        <graphicData>
-            <texPath>Things/Building/Structures/MonsterScratchedTree</texPath>
-            <drawSize>(3,3)</drawSize>
-        </graphicData>
-        <comps>
-            <li Class="VQEMonsterHunt.CompProperties_MonsterPropEffects">
-                <resourceDef>WoodLog</resourceDef>
-                <resourceCount>4</resourceCount>
-            </li>
-        </comps>
-    </ThingDef>
-
-    <ThingDef ParentName="VQEMH_ScratchedChunkBase">
-        <defName>VQEMH_ScratchedChunkGranite</defName>
-        <label>scratched granite chunk</label>
-        <description>A heavy stone chunk scored by deep claw marks.</description>
-        <graphicData>
-            <color>(105,95,97)</color>
-        </graphicData>
-    </ThingDef>
-
-    <ThingDef ParentName="VQEMH_ScratchedChunkBase">
-        <defName>VQEMH_ScratchedChunkLimestone</defName>
-        <label>scratched limestone chunk</label>
-        <description>A heavy stone chunk scored by deep claw marks.</description>
-        <graphicData>
-            <color>(158,153,135)</color>
-        </graphicData>
-    </ThingDef>
-
-    <ThingDef ParentName="VQEMH_ScratchedChunkBase">
-        <defName>VQEMH_ScratchedChunkMarble</defName>
-        <label>scratched marble chunk</label>
-        <description>A heavy stone chunk scored by deep claw marks.</description>
-        <graphicData>
-            <color>(132,135,132)</color>
-        </graphicData>
-    </ThingDef>
-
-    <ThingDef ParentName="VQEMH_ScratchedChunkBase">
-        <defName>VQEMH_ScratchedChunkSandstone</defName>
-        <label>scratched sandstone chunk</label>
-        <description>A heavy stone chunk scored by deep claw marks.</description>
-        <graphicData>
-            <color>(126,104,94)</color>
-        </graphicData>
-    </ThingDef>
-
-    <ThingDef ParentName="VQEMH_ScratchedChunkBase">
-        <defName>VQEMH_ScratchedChunkSlate</defName>
-        <label>scratched slate chunk</label>
-        <description>A heavy stone chunk scored by deep claw marks.</description>
-        <graphicData>
-            <color>(70,70,70)</color>
-        </graphicData>
-    </ThingDef>
-
-    <ThingDef ParentName="VQEMH_HuntPropBase" Name="VQEMH_MonsterNestBase" Abstract="True">
-        <thingClass>Crater</thingClass>
-        <altitudeLayer>FloorEmplacement</altitudeLayer>
-        <size>(2,2)</size>
-        <passability>Standable</passability>
-        <pathCost>0</pathCost>
-        <fillPercent>0</fillPercent>
-        <graphicData>
-            <shaderType>Transparent</shaderType>
-            <drawSize>(2,2)</drawSize>
-        </graphicData>
-        <building>
-            <crater>true</crater>
-            <uninstallWork>1250</uninstallWork>
-            <deconstructible>false</deconstructible>
-            <canLandGravshipOn>true</canLandGravshipOn>
-        </building>
-    </ThingDef>
-
-    <ThingDef ParentName="VQEMH_MonsterNestBase">
-        <defName>VQEMH_DugoutNest</defName>
-        <label>dugout nest</label>
-        <description>A shallow hollow gouged out of the earth. The inside is packed smooth by the weight of a resting beast.</description>
-        <uiOrder>2100</uiOrder>
-        <statBases>
-            <MaxHitPoints>80</MaxHitPoints>
-            <Flammability>0</Flammability>
-        </statBases>
-        <graphicData>
-            <texPath>Things/Building/Structures/MonsterNest_Dugout</texPath>
-            <drawSize>(2,2)</drawSize>
-        </graphicData>
-    </ThingDef>
-
-    <ThingDef ParentName="VQEMH_MonsterNestBase">
-        <defName>VQEMH_RubbleNest</defName>
-        <label>rubble nest</label>
-        <description>A resting place hollowed out among old rubble. The inside is packed smooth by the weight of a resting beast.</description>
-        <uiOrder>2110</uiOrder>
-        <statBases>
-            <MaxHitPoints>120</MaxHitPoints>
-            <Flammability>0</Flammability>
-        </statBases>
-        <graphicData>
-            <texPath>Things/Building/Structures/MonsterNest_Rubble</texPath>
-            <drawSize>(2,2)</drawSize>
-        </graphicData>
-        <comps>
-            <li Class="VQEMonsterHunt.CompProperties_MonsterPropEffects">
-                <filthDef>Filth_RubbleBuilding</filthDef>
-                <filthCount>8</filthCount>
-            </li>
-        </comps>
-    </ThingDef>
-
-    <ThingDef ParentName="VQEMH_MonsterNestBase">
-        <defName>VQEMH_WoodenNest</defName>
-        <label>wooden nest</label>
-        <description>A broad nest made from branches, broken trunks, and dragged-in timber. The inside is packed smooth by the weight of a resting beast.</description>
-        <uiOrder>2120</uiOrder>
-        <statBases>
-            <MaxHitPoints>150</MaxHitPoints>
-            <Flammability>1</Flammability>
-        </statBases>
-        <graphicData>
-            <texPath>Things/Building/Structures/MonsterNest_Wooden</texPath>
-            <drawSize>(2,2)</drawSize>
-        </graphicData>
-        <costList>
-            <WoodLog>75</WoodLog>
-        </costList>
-        <comps>
-            <li Class="VQEMonsterHunt.CompProperties_MonsterPropEffects">
-                <resourceDef>WoodLog</resourceDef>
-                <resourceCount>75</resourceCount>
-            </li>
-        </comps>
-    </ThingDef>
-
-    <ThingDef ParentName="VQEMH_MonsterNestBase">
-        <defName>VQEMH_ScrapNest</defName>
-        <label>scrap nest</label>
-        <description>A shallow nest formed in a heap of bent metal and discarded scrap. The inside is packed smooth by the weight of a resting beast.</description>
-        <uiOrder>2130</uiOrder>
-        <statBases>
-            <MaxHitPoints>200</MaxHitPoints>
-            <Flammability>0</Flammability>
-        </statBases>
-        <graphicData>
-            <texPath>Things/Building/Structures/MonsterNest_Scrap</texPath>
-            <drawSize>(2,2)</drawSize>
-        </graphicData>
-        <costList>
-            <ChunkSlagSteel>3</ChunkSlagSteel>
-        </costList>
-        <comps>
-            <li Class="VQEMonsterHunt.CompProperties_MonsterPropEffects">
-                <resourceDef>ChunkSlagSteel</resourceDef>
-                <resourceCount>3</resourceCount>
-            </li>
-        </comps>
-    </ThingDef>
-
+	<ThingDef ParentName="BuildingBase" Name="VQEMH_HuntPropBase" Abstract="True">
+		<thingClass>Building</thingClass>
+		<useHitPoints>true</useHitPoints>
+		<altitudeLayer>Building</altitudeLayer>
+		<drawerType>MapMeshOnly</drawerType>
+		<tickerType>Never</tickerType>
+		<passability>PassThroughOnly</passability>
+		<fillPercent>0.2</fillPercent>
+		<size>(1,1)</size>
+		<rotatable>false</rotatable>
+		<selectable>true</selectable>
+		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+		<designationCategory>Misc</designationCategory>
+		<clearBuildingArea>false</clearBuildingArea>
+		<leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+		<resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+		<filthLeaving IsNull="True"/>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<Flammability>0</Flammability>
+			<WorkToBuild>50</WorkToBuild>
+		</statBases>
+		<graphicData>
+			<graphicClass>Graphic_Random</graphicClass>
+			<shaderType>Cutout</shaderType>
+			<drawSize>(1.5,1.5)</drawSize>
+		</graphicData>
+		<building>
+			<isEdifice>false</isEdifice>
+			<isInert>true</isInert>
+			<isTargetable>true</isTargetable>
+			<canBeDamagedByAttacks>true</canBeDamagedByAttacks>
+			<paintable>false</paintable>
+			<claimable>false</claimable>
+			<neverBuildable>false</neverBuildable>
+			<deconstructible>true</deconstructible>
+			<expandHomeArea>false</expandHomeArea>
+			<alwaysShowRelatedBuildCommands>false</alwaysShowRelatedBuildCommands>
+		</building>
+	</ThingDef>
+	<ThingDef ParentName="VQEMH_HuntPropBase">
+		<defName>VQEMH_BonePile</defName>
+		<label>pile of bones</label>
+		<description>A pile of gnawed and broken bones. Whatever left them here might have done it as a sort of warning.</description>
+		<uiOrder>2000</uiOrder>
+		<statBases>
+			<MaxHitPoints>50</MaxHitPoints>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Building/Structures/MonsterBonePile</texPath>
+			<drawSize>(1.5,1.5)</drawSize>
+		</graphicData>
+		<filthLeaving>VQEMH_Filth_ScatteredBones</filthLeaving>
+		<comps>
+			<li Class="VEF.Buildings.CompProperties_DamageEffects">
+				<filthDef>VQEMH_Filth_ScatteredBones</filthDef>
+				<filthCount>2</filthCount>
+			</li>
+		</comps>
+	</ThingDef>
+	<ThingDef ParentName="VQEMH_HuntPropBase">
+		<defName>VQEMH_GorePile</defName>
+		<label>pile of gore</label>
+		<description>A heap of torn flesh and half-eaten remains. Something left a snack for later.</description>
+		<uiOrder>2010</uiOrder>
+		<fillPercent>0.2</fillPercent>
+		<statBases>
+			<MaxHitPoints>60</MaxHitPoints>
+			<Flammability>0</Flammability>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Building/Structures/MonsterGorePile</texPath>
+			<drawSize>(1,1)</drawSize>
+		</graphicData>
+		<filthLeaving>VQEMH_Filth_ScatteredGore</filthLeaving>
+		<comps>
+			<li Class="VEF.Buildings.CompProperties_DamageEffects">
+				<filthDef>VQEMH_Filth_ScatteredGore</filthDef>
+				<filthCount>2</filthCount>
+				<sprayBlood>true</sprayBlood>
+			</li>
+		</comps>
+	</ThingDef>
+	<ThingDef ParentName="VQEMH_HuntPropBase">
+		<defName>VQEMH_RagPile</defName>
+		<label>pile of rags</label>
+		<description>A tangled pile of shredded clothing and bedding. Some of the scraps still bear some vicious marks.</description>
+		<uiOrder>2020</uiOrder>
+		<fillPercent>0.1</fillPercent>
+		<statBases>
+			<MaxHitPoints>50</MaxHitPoints>
+			<Flammability>1</Flammability>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Building/Structures/MonsterRagPile</texPath>
+			<drawSize>(1.5,1.5)</drawSize>
+		</graphicData>
+		<filthLeaving>VQEMH_Filth_ScatteredRags</filthLeaving>
+		<comps>
+			<li Class="VEF.Buildings.CompProperties_DamageEffects">
+				<filthDef>VQEMH_Filth_ScatteredRags</filthDef>
+				<filthCount>2</filthCount>
+			</li>
+		</comps>
+	</ThingDef>
+	<ThingDef ParentName="VQEMH_HuntPropBase" Name="VQEMH_ScratchedChunkBase" Abstract="True">
+		<uiOrder>2030</uiOrder>
+		<fillPercent>0.5</fillPercent>
+		<pathCost>42</pathCost>
+		<statBases>
+			<MaxHitPoints>300</MaxHitPoints>
+			<Flammability>0</Flammability>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Building/Structures/MonsterScratchedChunk</texPath>
+			<drawSize>(1,1)</drawSize>
+		</graphicData>
+	</ThingDef>
+	<ThingDef ParentName="VQEMH_HuntPropBase">
+		<defName>VQEMH_DirtMark</defName>
+		<label>dirt mark</label>
+		<description>A broad patch of scuffed earth. Something enormous has dragged or pushed its way through here.</description>
+		<uiOrder>2040</uiOrder>
+		<fillPercent>0</fillPercent>
+		<size>(2,2)</size>
+		<altitudeLayer>FloorEmplacement</altitudeLayer>
+		<passability>Standable</passability>
+		<pathCost>0</pathCost>
+		<statBases>
+			<MaxHitPoints>15</MaxHitPoints>
+			<Flammability>0</Flammability>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Building/Structures/DirtMark</texPath>
+			<drawSize>(2,2)</drawSize>
+			<shaderType>Transparent</shaderType>
+		</graphicData>
+	</ThingDef>
+	<ThingDef ParentName="VQEMH_HuntPropBase">
+		<defName>VQEMH_ScratchedTree</defName>
+		<label>scratched tree</label>
+		<description>The broken remains of a tree, its trunk deeply scored by claws.</description>
+		<fillPercent>0.4</fillPercent>
+		<pathCost>14</pathCost>
+		<uiOrder>2050</uiOrder>
+		<statBases>
+			<MaxHitPoints>150</MaxHitPoints>
+			<Flammability>1</Flammability>
+		</statBases>
+		<costList>
+			<WoodLog>4</WoodLog>
+		</costList>
+		<killedLeavings>
+			<WoodLog>4</WoodLog>
+		</killedLeavings>
+		<graphicData>
+			<texPath>Things/Building/Structures/MonsterScratchedTree</texPath>
+			<drawSize>(3,3)</drawSize>
+		</graphicData>
+		<comps>
+			<li Class="VEF.Buildings.CompProperties_DamageEffects">
+			<resourceDropChanceOnDamage>0.25</resourceDropChanceOnDamage>
+				<resourceDefs>
+					<WoodLog>1</WoodLog>
+				</resourceDefs>
+			</li>
+		</comps>
+	</ThingDef>
+	<ThingDef ParentName="VQEMH_ScratchedChunkBase">
+		<defName>VQEMH_ScratchedChunkGranite</defName>
+		<label>scratched granite chunk</label>
+		<description>A heavy stone chunk scored by deep claw marks.</description>
+		<graphicData>
+			<color>(105,95,97)</color>
+		</graphicData>
+	</ThingDef>
+	<ThingDef ParentName="VQEMH_ScratchedChunkBase">
+		<defName>VQEMH_ScratchedChunkLimestone</defName>
+		<label>scratched limestone chunk</label>
+		<description>A heavy stone chunk scored by deep claw marks.</description>
+		<graphicData>
+			<color>(158,153,135)</color>
+		</graphicData>
+	</ThingDef>
+	<ThingDef ParentName="VQEMH_ScratchedChunkBase">
+		<defName>VQEMH_ScratchedChunkMarble</defName>
+		<label>scratched marble chunk</label>
+		<description>A heavy stone chunk scored by deep claw marks.</description>
+		<graphicData>
+			<color>(132,135,132)</color>
+		</graphicData>
+	</ThingDef>
+	<ThingDef ParentName="VQEMH_ScratchedChunkBase">
+		<defName>VQEMH_ScratchedChunkSandstone</defName>
+		<label>scratched sandstone chunk</label>
+		<description>A heavy stone chunk scored by deep claw marks.</description>
+		<graphicData>
+			<color>(126,104,94)</color>
+		</graphicData>
+	</ThingDef>
+	<ThingDef ParentName="VQEMH_ScratchedChunkBase">
+		<defName>VQEMH_ScratchedChunkSlate</defName>
+		<label>scratched slate chunk</label>
+		<description>A heavy stone chunk scored by deep claw marks.</description>
+		<graphicData>
+			<color>(70,70,70)</color>
+		</graphicData>
+	</ThingDef>
+	<ThingDef ParentName="VQEMH_HuntPropBase" Name="VQEMH_MonsterNestBase" Abstract="True">
+		<thingClass>Crater</thingClass>
+		<altitudeLayer>FloorEmplacement</altitudeLayer>
+		<size>(2,2)</size>
+		<passability>Standable</passability>
+		<pathCost>0</pathCost>
+		<fillPercent>0</fillPercent>
+		<graphicData>
+			<shaderType>Transparent</shaderType>
+			<drawSize>(2,2)</drawSize>
+		</graphicData>
+		<building>
+			<crater>true</crater>
+			<uninstallWork>1250</uninstallWork>
+			<deconstructible>false</deconstructible>
+			<canLandGravshipOn>true</canLandGravshipOn>
+		</building>
+	</ThingDef>
+	<ThingDef ParentName="VQEMH_MonsterNestBase">
+		<defName>VQEMH_DugoutNest</defName>
+		<label>dugout nest</label>
+		<description>A shallow hollow gouged out of the earth. The inside is packed smooth by the weight of a resting beast.</description>
+		<uiOrder>2100</uiOrder>
+		<statBases>
+			<MaxHitPoints>80</MaxHitPoints>
+			<Flammability>0</Flammability>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Building/Structures/MonsterNest_Dugout</texPath>
+			<drawSize>(2,2)</drawSize>
+		</graphicData>
+	</ThingDef>
+	<ThingDef ParentName="VQEMH_MonsterNestBase">
+		<defName>VQEMH_RubbleNest</defName>
+		<label>rubble nest</label>
+		<description>A resting place hollowed out among old rubble. The inside is packed smooth by the weight of a resting beast.</description>
+		<uiOrder>2110</uiOrder>
+		<statBases>
+			<MaxHitPoints>120</MaxHitPoints>
+			<Flammability>0</Flammability>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Building/Structures/MonsterNest_Rubble</texPath>
+			<drawSize>(2,2)</drawSize>
+		</graphicData>
+		<filthLeaving>Filth_RubbleBuilding</filthLeaving>
+		<comps>
+			<li Class="VEF.Buildings.CompProperties_DamageEffects">
+				<filthDef>Filth_RubbleBuilding</filthDef>
+				<filthCount>8</filthCount>
+			</li>
+		</comps>
+	</ThingDef>
+	<ThingDef ParentName="VQEMH_MonsterNestBase">
+		<defName>VQEMH_WoodenNest</defName>
+		<label>wooden nest</label>
+		<description>A broad nest made from branches, broken trunks, and dragged-in timber. The inside is packed smooth by the weight of a resting beast.</description>
+		<uiOrder>2120</uiOrder>
+		<statBases>
+			<MaxHitPoints>150</MaxHitPoints>
+			<Flammability>1</Flammability>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Building/Structures/MonsterNest_Wooden</texPath>
+			<drawSize>(2,2)</drawSize>
+		</graphicData>
+		<costList>
+			<WoodLog>75</WoodLog>
+		</costList>
+		<killedLeavings>
+			<WoodLog>75</WoodLog>
+		</killedLeavings>
+		<comps>
+			<li Class="VEF.Buildings.CompProperties_DamageEffects">
+				
+				<resourceDefs>
+					<WoodLog>1</WoodLog>
+				</resourceDefs>
+			</li>
+		</comps>
+	</ThingDef>
+	<ThingDef ParentName="VQEMH_MonsterNestBase">
+		<defName>VQEMH_ScrapNest</defName>
+		<label>scrap nest</label>
+		<description>A shallow nest formed in a heap of bent metal and discarded scrap. The inside is packed smooth by the weight of a resting beast.</description>
+		<uiOrder>2130</uiOrder>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<Flammability>0</Flammability>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Building/Structures/MonsterNest_Scrap</texPath>
+			<drawSize>(2,2)</drawSize>
+		</graphicData>
+		<costList>
+			<ChunkSlagSteel>3</ChunkSlagSteel>
+		</costList>
+		<killedLeavings>
+			<ChunkSlagSteel>3</ChunkSlagSteel>
+		</killedLeavings>
+		<comps>
+			<li Class="VEF.Buildings.CompProperties_DamageEffects">
+				<resourceDropChanceOnDamage>0.25</resourceDropChanceOnDamage>
+				<resourceDefs>
+					<ChunkSlagSteel>1</ChunkSlagSteel>
+				</resourceDefs>
+			</li>
+		</comps>
+	</ThingDef>
 </Defs>

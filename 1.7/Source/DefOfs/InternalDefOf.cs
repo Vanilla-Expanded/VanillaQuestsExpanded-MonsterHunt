@@ -29,8 +29,6 @@ namespace VQEMonsterHunt
 
         public static WorldObjectDef VQEMH_MonsterHuntSite;
 
-        public static EffecterDef Damage_HitFlesh;
-
         static InternalDefOf()
         {
             DefOfHelper.EnsureInitializedInCtor(typeof(InternalDefOf));
