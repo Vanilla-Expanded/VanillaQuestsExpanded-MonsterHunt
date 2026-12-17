@@ -1037,9 +1037,9 @@
 			<MoveSpeed>1.1</MoveSpeed>
 		</statFactors>
 		<soundWounded>Pawn_Cat_Injured</soundWounded>
-          <soundDeath>Pawn_Cat_Death</soundDeath>
-          <soundCall>Pawn_Cat_Call</soundCall>
-          <soundAngry>Pawn_Cat_Angry</soundAngry>
+		<soundDeath>Pawn_Cat_Death</soundDeath>
+		<soundCall>Pawn_Cat_Call</soundCall>
+		<soundAngry>Pawn_Cat_Angry</soundAngry>
 		<statOffsets>
 			<MeleeDodgeChance>10</MeleeDodgeChance>
 			<MeleeHitChance>5</MeleeHitChance>
@@ -1262,9 +1262,9 @@
 			<li>Furry</li>
 		</prerequisiteTags>
 		<soundWounded>Pawn_Cat_Injured</soundWounded>
-          <soundDeath>Pawn_Cat_Death</soundDeath>
-          <soundCall>Pawn_Cat_Call</soundCall>
-          <soundAngry>Pawn_Cat_Angry</soundAngry>
+		<soundDeath>Pawn_Cat_Death</soundDeath>
+		<soundCall>Pawn_Cat_Call</soundCall>
+		<soundAngry>Pawn_Cat_Angry</soundAngry>
 		<texturePath>Things/BodyParts/Heads/BeastHead_Sabretooth</texturePath>
 		<outlinePath>Things/BodyParts/Heads/BeastHead_Sabretooth_Outline</outlinePath>
 		<shaderOverride>CutoutComplex</shaderOverride>
@@ -1545,6 +1545,214 @@
 				<li>asp</li>
 				<li>fang</li>
 				<li>striker</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_HeadAttributes">
+		<defName>VQEMH_HornedAvianHead</defName>
+		<label>horned avian head</label>
+		<description>A fierce avian head crowned with four sharp horns around a heavy hooked beak. Its reinforced skull turns a forward rush into a brutal goring attack.</description>
+		<iconPath>UI/Attributes/Head/Attribute_Head_HornedAvian</iconPath>
+		<powerLevel>5</powerLevel>
+		<commonality>2</commonality>
+		<attributeTags>
+			<li>Feathered</li>
+			<li>Charging</li>
+		</attributeTags>
+		<prerequisiteTags>
+			<li>Feathered</li>
+			<li>Legged</li>
+		</prerequisiteTags>
+		<exclusionTags>
+			<li>Limbless</li>
+		</exclusionTags>
+		<texturePath>Things/BodyParts/Heads/BeastHead_HornedAvian</texturePath>
+		<outlinePath>Things/BodyParts/Heads/BeastHead_HornedAvian_Outline</outlinePath>
+		<abilityToAdd>VQEMH_Charge</abilityToAdd>
+		<statFactors>
+			<MeleeCooldownFactor>1.05</MeleeCooldownFactor>
+			<VQEMH_HungerRateFactor>1.25</VQEMH_HungerRateFactor>
+			<MeleeDamageFactor>1.1</MeleeDamageFactor>
+		</statFactors>
+		<statOffsets>
+			<ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+		</statOffsets>
+		<hediffToAdd>VQEMH_HornedAvianHead</hediffToAdd>
+		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its reinforced avian skull supports four sharp forward-sweeping horns.</li>
+					<li>AttributeWitness->that its four horns led the rush as it lowered its feathered head.</li>
+					<li>AttributeState->crowned with four horns above a heavy hooked beak.</li>
+					<li>AttributeCapability->lower its horned head and drive into an opponent with a goring charge.</li>
+					<li>AttributeStandalone->Four sharp horns frame the hooked beak of its heavy feathered head.</li>
+				</rulesStrings>
+			</descriptionRules>
+			<adjectives>
+				<li>horned</li>
+				<li>avian</li>
+				<li>crowned</li>
+				<li>crested</li>
+				<li>fierce</li>
+				<li>charging</li>
+				<li>formidable</li>
+				<li>imperious</li>
+			</adjectives>
+			<traits>
+				<li>four sweeping horns</li>
+				<li>heavy hooked beak</li>
+				<li>reinforced avian skull</li>
+				<li>feathered crown</li>
+			</traits>
+			<prefixSymbols>
+				<li>crown</li>
+				<li>horn</li>
+				<li>beak</li>
+				<li>crest</li>
+				<li>crash</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>beak</li>
+				<li>charger</li>
+				<li>screecher</li>
+				<li>horn</li>
+				<li>gorer</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_HeadAttributes">
+		<defName>VQEMH_ApexHead</defName>
+		<label>apex head</label>
+		<description>An enormous tyrannosaur-like head with a deep skull, immense jaw muscles, and thick teeth built to crush bone. It trades a quick bite for devastating force.</description>
+		<iconPath>UI/Attributes/Head/Attribute_Head_Apex</iconPath>
+		<powerLevel>4</powerLevel>
+		<commonality>1</commonality>
+		<attributeTags>
+			<li>Scaly</li>
+		</attributeTags>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
+		<texturePath>Things/BodyParts/Heads/BeastHead_Apex</texturePath>
+		<outlinePath>Things/BodyParts/Heads/BeastHead_Apex_Outline</outlinePath>
+		<statFactors>
+			<MeleeCooldownFactor>1.1</MeleeCooldownFactor>
+			<VQEMH_HungerRateFactor>1.45</VQEMH_HungerRateFactor>
+			<MeleeDamageFactor>1.25</MeleeDamageFactor>
+			<MoveSpeed>0.9</MoveSpeed>
+		</statFactors>
+		<statOffsets>
+			<ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+		</statOffsets>
+		<hediffToAdd>VQEMH_ApexHead</hediffToAdd>
+		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its deep skull supports immense jaw muscles and thick penetrating teeth.</li>
+					<li>AttributeWitness->that its jaws closed with enough force to splinter bone.</li>
+					<li>AttributeState->broad and massive, with enormous jaws beneath a deep scaled skull.</li>
+					<li>AttributeCapability->drive its thick teeth through flesh and bone with a crushing bite.</li>
+					<li>AttributeStandalone->Great jaw muscles fill the sides of a deep skull lined with thick, heavy teeth.</li>
+				</rulesStrings>
+			</descriptionRules>
+			<adjectives>
+				<li>massive</li>
+				<li>ravenous</li>
+				<li>predatory</li>
+				<li>saurian</li>
+				<li>ferocious</li>
+				<li>voracious</li>
+				<li>brutal</li>
+				<li>fearsome</li>
+			</adjectives>
+			<traits>
+				<li>immense crushing jaws</li>
+				<li>thick penetrating teeth</li>
+				<li>deep reinforced skull</li>
+				<li>enormous jaw muscles</li>
+			</traits>
+			<prefixSymbols>
+				<li>apex</li>
+				<li>rex</li>
+				<li>jaw</li>
+				<li>bone</li>
+				<li>devour</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>maw</li>
+				<li>crusher</li>
+				<li>devourer</li>
+				<li>rex</li>
+				<li>breaker</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_HeadAttributes">
+		<defName>VQEMH_FrilledReptileHead</defName>
+		<label>frilled reptile head</label>
+		<description>A long reptilian head framed by a broad frill of scaled skin. A bony brow and serrated teeth give it the same tearing bite as other saurian predators.</description>
+		<iconPath>UI/Attributes/Head/Attribute_Head_FrilledReptile</iconPath>
+		<powerLevel>1</powerLevel>
+		<commonality>3</commonality>
+		<attributeTags>
+			<li>Scaly</li>
+		</attributeTags>
+		<prerequisiteTags>
+			<li>Scaly</li>
+		</prerequisiteTags>
+		<texturePath>Things/BodyParts/Heads/BeastHead_FrilledReptile</texturePath>
+		<outlinePath>Things/BodyParts/Heads/BeastHead_FrilledReptile_Outline</outlinePath>
+		<statFactors>
+			<MeleeCooldownFactor>1.05</MeleeCooldownFactor>
+			<VQEMH_HungerRateFactor>1.2</VQEMH_HungerRateFactor>
+			<MeleeDamageFactor>1.1</MeleeDamageFactor>
+		</statFactors>
+		<statOffsets>
+			<ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+		</statOffsets>
+		<hediffToAdd>VQEMH_FrilledReptileHead</hediffToAdd>
+		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->a broad frill of scaled skin frames its long reptilian skull.</li>
+					<li>AttributeWitness->that its wide frill spread around a mouth full of serrated teeth.</li>
+					<li>AttributeState->framed by broad scaled frills, with a long snout beneath a bony brow.</li>
+					<li>AttributeCapability->tear into opponents with the jagged teeth of its elongated jaws.</li>
+					<li>AttributeStandalone->A wide scaled frill fans outward behind its long, tooth-filled snout.</li>
+				</rulesStrings>
+			</descriptionRules>
+			<adjectives>
+				<li>frilled</li>
+				<li>reptilian</li>
+				<li>saurian</li>
+				<li>scaled</li>
+				<li>crested</li>
+				<li>watchful</li>
+				<li>toothy</li>
+				<li>primeval</li>
+			</adjectives>
+			<traits>
+				<li>broad scaled frill</li>
+				<li>long reptilian snout</li>
+				<li>serrated teeth</li>
+				<li>heavy bony brow</li>
+			</traits>
+			<prefixSymbols>
+				<li>frill</li>
+				<li>crest</li>
+				<li>saur</li>
+				<li>fan</li>
+				<li>scale</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>frill</li>
+				<li>drake</li>
+				<li>saur</li>
+				<li>snapper</li>
+				<li>crest</li>
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>

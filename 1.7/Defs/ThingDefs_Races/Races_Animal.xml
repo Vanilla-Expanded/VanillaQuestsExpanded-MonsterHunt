@@ -2469,4 +2469,581 @@
 			</li>
 		</lifeStages>
 	</PawnKindDef>
+	<ThingDef ParentName="AnimalThingBase">
+		<defName>VQEMH_ArmoredReptileMonster</defName>
+		<label>armored reptile monster</label>
+		<description>A broad, heavily plated reptilian frame built to withstand punishing blows. Its squat legs carry a great weight of muscle and bone at a slow, deliberate pace.</description>
+		<statBases>
+			<MoveSpeed>3.6</MoveSpeed>
+			<MarketValue>1</MarketValue>
+			<ComfyTemperatureMin>-5</ComfyTemperatureMin>
+			<ComfyTemperatureMax>55</ComfyTemperatureMax>
+			<FilthRate>10</FilthRate>
+			<Wildness>1</Wildness>
+			<ArmorRating_Sharp>1.05</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.75</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.5</ArmorRating_Heat>
+		</statBases>
+		<uiIconScale>1.75</uiIconScale>
+		<inspectorTabs>
+			<li>VEF.Monsters.ITab_MonsterAttributes</li>
+		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
+		<comps>
+			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
+				<forcedBodyAttribute>VQEMH_ArmoredReptileBody</forcedBodyAttribute>
+				<partsPacks>
+					<li>VQE_MonsterHunt_PartsPack</li>
+				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
+			</li>
+			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
+				<message>VQEMH_MonsterNotTameable</message>
+				<sendMessage>true</sendMessage>
+				<goesManhunter>true</goesManhunter>
+			</li>
+		</comps>
+		<tools>
+			<li>
+				<label>front left foot stamp</label>
+				<labelNoLocation>foot</labelNoLocation>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>32</power>
+				<cooldownTime>2.6</cooldownTime>
+				<linkedBodyPartsGroup>FrontLeftClaws</linkedBodyPartsGroup>
+				<armorPenetration>0.48</armorPenetration>
+				<chanceFactor>0.5</chanceFactor>
+			</li>
+			<li>
+				<label>front right foot stamp</label>
+				<labelNoLocation>foot</labelNoLocation>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>32</power>
+				<cooldownTime>2.6</cooldownTime>
+				<linkedBodyPartsGroup>FrontRightClaws</linkedBodyPartsGroup>
+				<armorPenetration>0.48</armorPenetration>
+				<chanceFactor>0.5</chanceFactor>
+			</li>
+		</tools>
+		<race>
+			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
+			<body>QuadrupedAnimalWithClawsTailAndJowl</body>
+			<herdMigrationAllowed>false</herdMigrationAllowed>
+			<baseBodySize>5</baseBodySize>
+			<baseHungerRate>3.2</baseHungerRate>
+			<baseHealthScale>11</baseHealthScale>
+			<linkedCorpseKind>VQEMH_CanineMonster</linkedCorpseKind>
+			<fleshType>VQEMH_Beastflesh</fleshType>
+			<useMeatFrom>VQEMH_CanineMonster</useMeatFrom>
+			<foodType>VegetarianRoughAnimal</foodType>
+			<trainability>Advanced</trainability>
+			<manhunterOnTameFailChance>0.3</manhunterOnTameFailChance>
+			<manhunterOnDamageChance>1.00</manhunterOnDamageChance>
+			<gestationPeriodDays>20</gestationPeriodDays>
+			<manhunterOnDamageChance>1.00</manhunterOnDamageChance>
+			<lifeExpectancy>90</lifeExpectancy>
+			<lifeStageAges>
+				<li>
+					<def>AnimalBaby</def>
+					<minAge>0</minAge>
+				</li>
+				<li>
+					<def>AnimalJuvenile</def>
+					<minAge>0.75</minAge>
+				</li>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>1.332</minAge>
+					<soundWounded>Pawn_Iguana_Wounded</soundWounded>
+					<soundDeath>Pawn_Iguana_Death</soundDeath>
+					<soundCall>Pawn_Iguana_Call</soundCall>
+					<soundAngry>Pawn_Iguana_Angry</soundAngry>
+				</li>
+			</lifeStageAges>
+			<soundMeleeHitPawn>Pawn_Melee_BigBash_HitPawn</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+			<soundMeleeMiss>Pawn_Melee_BigBash_Miss</soundMeleeMiss>
+			<soundEating>PredatorLarge_Eat</soundEating>
+		</race>
+	</ThingDef>
+	<PawnKindDef ParentName="AnimalKindBase">
+		<defName>VQEMH_ArmoredReptileMonster</defName>
+		<label>armored reptile monster</label>
+		<race>VQEMH_ArmoredReptileMonster</race>
+		<combatPower>850</combatPower>
+		<canArriveManhunter>false</canArriveManhunter>
+		<ecoSystemWeight>1</ecoSystemWeight>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Mote/Transparent</texPath>
+					<drawSize>2.5</drawSize>
+					<shadowData>
+						<volume>(0.4, 0.3, 0.3)</volume>
+						<offset>(0,0,-0.2)</offset>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Mote/Transparent</texPath>
+					<drawSize>3</drawSize>
+					<shadowData>
+						<volume>(0.7, 0.6, 0.4)</volume>
+						<offset>(0,0,-0.25)</offset>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Mote/Transparent</texPath>
+					<drawSize>4</drawSize>
+					<shadowData>
+						<volume>(1, 0.8, 0.5)</volume>
+						<offset>(0,0,-0.5)</offset>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+		</lifeStages>
+	</PawnKindDef>
+	<ThingDef ParentName="AnimalThingBase">
+		<defName>VQEMH_ColossalReptileMonster</defName>
+		<label>colossal reptile monster</label>
+		<description>A towering reptilian frame with an immense torso, a long rising neck, and four pillar-like legs. Its sheer mass gives every slow step the weight of a crushing blow.</description>
+		<statBases>
+			<MoveSpeed>3.8</MoveSpeed>
+			<MarketValue>1</MarketValue>
+			<ComfyTemperatureMin>-10</ComfyTemperatureMin>
+			<ComfyTemperatureMax>55</ComfyTemperatureMax>
+			<FilthRate>18</FilthRate>
+			<Wildness>1</Wildness>
+			<ArmorRating_Sharp>0.65</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.4</ArmorRating_Heat>
+		</statBases>
+		<uiIconScale>1.75</uiIconScale>
+		<inspectorTabs>
+			<li>VEF.Monsters.ITab_MonsterAttributes</li>
+		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
+		<comps>
+			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
+				<forcedBodyAttribute>VQEMH_ColossalReptileBody</forcedBodyAttribute>
+				<partsPacks>
+					<li>VQE_MonsterHunt_PartsPack</li>
+				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
+			</li>
+			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
+				<message>VQEMH_MonsterNotTameable</message>
+				<sendMessage>true</sendMessage>
+				<goesManhunter>true</goesManhunter>
+			</li>
+		</comps>
+		<tools>
+			<li>
+				<label>front left foot stomp</label>
+				<labelNoLocation>foot</labelNoLocation>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>46</power>
+				<cooldownTime>3</cooldownTime>
+				<linkedBodyPartsGroup>FrontLeftClaws</linkedBodyPartsGroup>
+				<armorPenetration>0.69</armorPenetration>
+				<chanceFactor>0.5</chanceFactor>
+			</li>
+			<li>
+				<label>front right foot stomp</label>
+				<labelNoLocation>foot</labelNoLocation>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>46</power>
+				<cooldownTime>3</cooldownTime>
+				<linkedBodyPartsGroup>FrontRightClaws</linkedBodyPartsGroup>
+				<armorPenetration>0.69</armorPenetration>
+				<chanceFactor>0.5</chanceFactor>
+			</li>
+		</tools>
+		<race>
+			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
+			<body>QuadrupedAnimalWithClawsTailAndJowl</body>
+			<herdMigrationAllowed>false</herdMigrationAllowed>
+			<baseBodySize>8</baseBodySize>
+			<baseHungerRate>5.12</baseHungerRate>
+			<baseHealthScale>14</baseHealthScale>
+			<linkedCorpseKind>VQEMH_CanineMonster</linkedCorpseKind>
+			<fleshType>VQEMH_Beastflesh</fleshType>
+			<useMeatFrom>VQEMH_CanineMonster</useMeatFrom>
+			<foodType>VegetarianRoughAnimal, DendrovoreAnimal</foodType>
+			<willNeverEat>
+				<li MayRequire="Ludeon.RimWorld.Royalty">Plant_TreeAnima</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">Plant_TreeGauranlen</li>
+				<li MayRequire="Ludeon.RimWorld.Biotech">Plant_TreePolux</li>
+				<li MayRequire="Ludeon.RimWorld.Anomaly">Plant_TreeHarbinger</li>
+				<li MayRequire="Ludeon.RimWorld.Odyssey">Plant_TreeArchean</li>
+			</willNeverEat>
+			<trainability>Advanced</trainability>
+			<manhunterOnTameFailChance>0.3</manhunterOnTameFailChance>
+			<manhunterOnDamageChance>1.00</manhunterOnDamageChance>
+			<gestationPeriodDays>20</gestationPeriodDays>
+			<manhunterOnDamageChance>1.00</manhunterOnDamageChance>
+			<lifeExpectancy>220</lifeExpectancy>
+			<lifeStageAges>
+				<li>
+					<def>AnimalBaby</def>
+					<minAge>0</minAge>
+				</li>
+				<li>
+					<def>AnimalJuvenile</def>
+					<minAge>0.75</minAge>
+				</li>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>1.332</minAge>
+					<soundWounded>Pawn_Iguana_Wounded</soundWounded>
+					<soundDeath>Pawn_Iguana_Death</soundDeath>
+					<soundCall>Pawn_Iguana_Call</soundCall>
+					<soundAngry>Pawn_Iguana_Angry</soundAngry>
+				</li>
+			</lifeStageAges>
+			<soundMeleeHitPawn>Pawn_Melee_BigBash_HitPawn</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+			<soundMeleeMiss>Pawn_Melee_BigBash_Miss</soundMeleeMiss>
+			<soundEating>PredatorLarge_Eat</soundEating>
+		</race>
+	</ThingDef>
+	<PawnKindDef ParentName="AnimalKindBase">
+		<defName>VQEMH_ColossalReptileMonster</defName>
+		<label>colossal reptile monster</label>
+		<race>VQEMH_ColossalReptileMonster</race>
+		<combatPower>950</combatPower>
+		<canArriveManhunter>false</canArriveManhunter>
+		<ecoSystemWeight>1</ecoSystemWeight>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Mote/Transparent</texPath>
+					<drawSize>3.5</drawSize>
+					<shadowData>
+						<volume>(0.4, 0.3, 0.3)</volume>
+						<offset>(0,0,-0.2)</offset>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Mote/Transparent</texPath>
+					<drawSize>4.5</drawSize>
+					<shadowData>
+						<volume>(0.7, 0.6, 0.4)</volume>
+						<offset>(0,0,-0.25)</offset>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Mote/Transparent</texPath>
+					<drawSize>5</drawSize>
+					<shadowData>
+						<volume>(1, 0.8, 0.5)</volume>
+						<offset>(0,0,-0.5)</offset>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+		</lifeStages>
+	</PawnKindDef>
+	<ThingDef ParentName="AnimalThingBase">
+		<defName>VQEMH_RaptorMonster</defName>
+		<label>raptor monster</label>
+		<description>A lean reptilian frame balanced on two powerful running legs. Its light build gives it little protection, but lets it close the distance quickly and rake opponents with its feet.</description>
+		<statBases>
+			<MoveSpeed>3.8</MoveSpeed>
+			<MarketValue>1</MarketValue>
+			<ComfyTemperatureMin>-15</ComfyTemperatureMin>
+			<ComfyTemperatureMax>50</ComfyTemperatureMax>
+			<FilthRate>3</FilthRate>
+			<Wildness>1</Wildness>
+			<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.1</ArmorRating_Heat>
+		</statBases>
+		<uiIconScale>1.75</uiIconScale>
+		<inspectorTabs>
+			<li>VEF.Monsters.ITab_MonsterAttributes</li>
+		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
+		<comps>
+			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
+				<forcedBodyAttribute>VQEMH_RaptorBody</forcedBodyAttribute>
+				<partsPacks>
+					<li>VQE_MonsterHunt_PartsPack</li>
+				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
+			</li>
+			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
+				<message>VQEMH_MonsterNotTameable</message>
+				<sendMessage>true</sendMessage>
+				<goesManhunter>true</goesManhunter>
+			</li>
+		</comps>
+		<tools>
+			<li>
+				<label>left foot claw</label>
+				<labelNoLocation>foot claw</labelNoLocation>
+				<capacities>
+					<li>Scratch</li>
+				</capacities>
+				<power>20</power>
+				<cooldownTime>1.8</cooldownTime>
+				<linkedBodyPartsGroup>Feet</linkedBodyPartsGroup>
+				<armorPenetration>0.3</armorPenetration>
+				<chanceFactor>0.5</chanceFactor>
+			</li>
+			<li>
+				<label>right foot claw</label>
+				<labelNoLocation>foot claw</labelNoLocation>
+				<capacities>
+					<li>Scratch</li>
+				</capacities>
+				<power>20</power>
+				<cooldownTime>1.8</cooldownTime>
+				<linkedBodyPartsGroup>Feet</linkedBodyPartsGroup>
+				<armorPenetration>0.3</armorPenetration>
+				<chanceFactor>0.5</chanceFactor>
+			</li>
+		</tools>
+		<race>
+			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
+			<body>VQEMH_BipedalReptile</body>
+			<herdMigrationAllowed>false</herdMigrationAllowed>
+			<baseBodySize>2.2</baseBodySize>
+			<baseHungerRate>1.28</baseHungerRate>
+			<baseHealthScale>3</baseHealthScale>
+			<linkedCorpseKind>VQEMH_CanineMonster</linkedCorpseKind>
+			<fleshType>VQEMH_Beastflesh</fleshType>
+			<useMeatFrom>VQEMH_CanineMonster</useMeatFrom>
+			<foodType>CarnivoreAnimal, OvivoreAnimal</foodType>
+			
+			<trainability>Advanced</trainability>
+			<manhunterOnTameFailChance>0.3</manhunterOnTameFailChance>
+			<manhunterOnDamageChance>1.00</manhunterOnDamageChance>
+			<gestationPeriodDays>20</gestationPeriodDays>
+			<manhunterOnDamageChance>1.00</manhunterOnDamageChance>
+			<lifeExpectancy>50</lifeExpectancy>
+			<lifeStageAges>
+				<li>
+					<def>AnimalBaby</def>
+					<minAge>0</minAge>
+				</li>
+				<li>
+					<def>AnimalJuvenile</def>
+					<minAge>0.75</minAge>
+				</li>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>1.332</minAge>
+					<soundWounded>Pawn_Iguana_Wounded</soundWounded>
+					<soundDeath>Pawn_Iguana_Death</soundDeath>
+					<soundCall>Pawn_Iguana_Call</soundCall>
+					<soundAngry>Pawn_Iguana_Angry</soundAngry>
+				</li>
+			</lifeStageAges>
+			<soundMeleeHitPawn>Pawn_Melee_BigBash_HitPawn</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+			<soundMeleeMiss>Pawn_Melee_BigBash_Miss</soundMeleeMiss>
+			<soundEating>PredatorLarge_Eat</soundEating>
+		</race>
+	</ThingDef>
+	<PawnKindDef ParentName="AnimalKindBase">
+		<defName>VQEMH_RaptorMonster</defName>
+		<label>raptor monster</label>
+		<race>VQEMH_RaptorMonster</race>
+		<combatPower>425</combatPower>
+		<canArriveManhunter>false</canArriveManhunter>
+		<ecoSystemWeight>1</ecoSystemWeight>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Mote/Transparent</texPath>
+					<drawSize>2</drawSize>
+					<shadowData>
+						<volume>(0.4, 0.3, 0.3)</volume>
+						<offset>(0,0,-0.2)</offset>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Mote/Transparent</texPath>
+					<drawSize>2.2</drawSize>
+					<shadowData>
+						<volume>(0.7, 0.6, 0.4)</volume>
+						<offset>(0,0,-0.25)</offset>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Mote/Transparent</texPath>
+					<drawSize>2.7</drawSize>
+					<shadowData>
+						<volume>(1, 0.8, 0.5)</volume>
+						<offset>(0,0,-0.5)</offset>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+		</lifeStages>
+	</PawnKindDef>
+	<ThingDef ParentName="AnimalThingBase">
+		<defName>VQEMH_GiantRaptorMonster</defName>
+		<label>giant raptor monster</label>
+		<description>A huge reptilian frame carried on two immensely powerful legs. Its deep torso and heavy hips make it slower than smaller hunters, but its stamping feet deliver crushing force.</description>
+		<statBases>
+			<MoveSpeed>4</MoveSpeed>
+			<MarketValue>1</MarketValue>
+			<ComfyTemperatureMin>-10</ComfyTemperatureMin>
+			<ComfyTemperatureMax>55</ComfyTemperatureMax>
+			<FilthRate>12</FilthRate>
+			<Wildness>1</Wildness>
+			<ArmorRating_Sharp>0.6</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.3</ArmorRating_Heat>
+		</statBases>
+		<uiIconScale>1.75</uiIconScale>
+		<inspectorTabs>
+			<li>VEF.Monsters.ITab_MonsterAttributes</li>
+		</inspectorTabs>
+		<uiIconPath>UI/MonsterIcon/GeneralMonster_MenuIcon</uiIconPath>
+		<comps>
+			<li Class="VEF.Monsters.CompProperties_MonsterWithAttributes">
+				<forcedBodyAttribute>VQEMH_GiantRaptorBody</forcedBodyAttribute>
+				<partsPacks>
+					<li>VQE_MonsterHunt_PartsPack</li>
+				</partsPacks>
+				<canTurnIntoTrophy>true</canTurnIntoTrophy>
+			</li>
+			<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
+				<message>VQEMH_MonsterNotTameable</message>
+				<sendMessage>true</sendMessage>
+				<goesManhunter>true</goesManhunter>
+			</li>
+		</comps>
+		<tools>
+			<li>
+				<label>left foot stamp</label>
+				<labelNoLocation>foot stamp</labelNoLocation>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>44</power>
+				<cooldownTime>2.8</cooldownTime>
+				<linkedBodyPartsGroup>Feet</linkedBodyPartsGroup>
+				<armorPenetration>0.66</armorPenetration>
+				<chanceFactor>0.5</chanceFactor>
+			</li>
+			<li>
+				<label>right foot stamp</label>
+				<labelNoLocation>foot stamp</labelNoLocation>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>44</power>
+				<cooldownTime>2.8</cooldownTime>
+				<linkedBodyPartsGroup>Feet</linkedBodyPartsGroup>
+				<armorPenetration>0.66</armorPenetration>
+				<chanceFactor>0.5</chanceFactor>
+			</li>
+		</tools>
+		<race>
+			<renderTree>VQEMH_MainRenderTree</renderTree>
+			<neverIncludeInQuests>true</neverIncludeInQuests>
+			<body>VQEMH_BipedalReptile</body>
+			<herdMigrationAllowed>false</herdMigrationAllowed>
+			<baseBodySize>6.5</baseBodySize>
+			<baseHungerRate>3.84</baseHungerRate>
+			<baseHealthScale>11</baseHealthScale>
+			<linkedCorpseKind>VQEMH_CanineMonster</linkedCorpseKind>
+			<fleshType>VQEMH_Beastflesh</fleshType>
+			<useMeatFrom>VQEMH_CanineMonster</useMeatFrom>
+			<foodType>CarnivoreAnimal, OvivoreAnimal</foodType>
+			
+			<trainability>Advanced</trainability>
+			<manhunterOnTameFailChance>0.3</manhunterOnTameFailChance>
+			<manhunterOnDamageChance>1.00</manhunterOnDamageChance>
+			<gestationPeriodDays>20</gestationPeriodDays>
+			<manhunterOnDamageChance>1.00</manhunterOnDamageChance>
+			<lifeExpectancy>100</lifeExpectancy>
+			<lifeStageAges>
+				<li>
+					<def>AnimalBaby</def>
+					<minAge>0</minAge>
+				</li>
+				<li>
+					<def>AnimalJuvenile</def>
+					<minAge>0.75</minAge>
+				</li>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>1.332</minAge>
+					<soundWounded>Pawn_Iguana_Wounded</soundWounded>
+					<soundDeath>Pawn_Iguana_Death</soundDeath>
+					<soundCall>Pawn_Iguana_Call</soundCall>
+					<soundAngry>Pawn_Iguana_Angry</soundAngry>
+				</li>
+			</lifeStageAges>
+			<soundMeleeHitPawn>Pawn_Melee_BigBash_HitPawn</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+			<soundMeleeMiss>Pawn_Melee_BigBash_Miss</soundMeleeMiss>
+			<soundEating>PredatorLarge_Eat</soundEating>
+		</race>
+	</ThingDef>
+	<PawnKindDef ParentName="AnimalKindBase">
+		<defName>VQEMH_GiantRaptorMonster</defName>
+		<label>giant raptor monster</label>
+		<race>VQEMH_GiantRaptorMonster</race>
+		<combatPower>800</combatPower>
+		<canArriveManhunter>false</canArriveManhunter>
+		<ecoSystemWeight>1</ecoSystemWeight>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Mote/Transparent</texPath>
+					<drawSize>4</drawSize>
+					<shadowData>
+						<volume>(0.4, 0.3, 0.3)</volume>
+						<offset>(0,0,-0.2)</offset>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Mote/Transparent</texPath>
+					<drawSize>4.5</drawSize>
+					<shadowData>
+						<volume>(0.7, 0.6, 0.4)</volume>
+						<offset>(0,0,-0.25)</offset>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+			<li>
+				<bodyGraphicData>
+					<texPath>Things/Mote/Transparent</texPath>
+					<drawSize>5</drawSize>
+					<shadowData>
+						<volume>(1, 0.8, 0.5)</volume>
+						<offset>(0,0,-0.5)</offset>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+		</lifeStages>
+	</PawnKindDef>
 </Defs>

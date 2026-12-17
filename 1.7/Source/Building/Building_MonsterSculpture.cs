@@ -192,7 +192,7 @@ namespace VQEMonsterHunt
                     }
 
                 case SculpturePart.Tail:
-                    return rotation == Rot4.North ? (outline ? 8 : 16) : (outline ? -4 : -2);
+                    return rotation == Rot4.North ? (outline ? 8 : 16) : (outline ? -4 : 2);
 
                 case SculpturePart.Attachment:
                     switch (rotation.AsInt)

@@ -1540,4 +1540,372 @@
 			</suffixSymbols>
 		</symbolPacks>
 	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
+		<defName>VQEMH_ArmoredReptileBody</defName>
+		<label>armored reptile body</label>
+		<description>A broad, heavily plated reptilian frame built to withstand punishing blows. Its squat legs carry a great weight of muscle and bone at a slow, deliberate pace.</description>
+		<iconPath>UI/Attributes/Body/Attribute_Body_ArmoredReptile</iconPath>
+		<powerLevel>5</powerLevel>
+		<commonality>2</commonality>
+		<attributeTags>
+			<li>Scaly</li>
+			<li>Legged</li>
+			<li>TailSocket</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_ArmoredReptile</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_ArmoredReptile_Outline</outlinePath>
+		<headAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 0.32)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.10)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(1.5, 0, 0.1)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-1.5, 0, 0.1)</offset>
+				</dataWest>
+			</li>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.66</headAttachmentScale>
+		<tailAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, -0.6)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.4)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(-1.5, 0, -0.3)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(1.5, 0, -0.3)</offset>
+				</dataWest>
+			</li>
+		</tailAttachmentPoints>
+		<tailAttachmentScale>0.66</tailAttachmentScale>
+		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its broad torso is protected by thick overlapping bony plates.</li>
+					<li>AttributeWitness->that blows glanced off its plates as it advanced on short, heavy legs.</li>
+					<li>AttributeState->broad and heavily plated, with a low torso supported by squat legs.</li>
+					<li>AttributeCapability->brace its plated body against heavy blows and stamp with its powerful forefeet.</li>
+					<li>AttributeStandalone->Thick bony plates cover a broad reptilian frame that moves with deliberate, weighty steps.</li>
+				</rulesStrings>
+			</descriptionRules>
+			<adjectives>
+				<li>armoured</li>
+				<li>plated</li>
+				<li>broad</li>
+				<li>stocky</li>
+				<li>ponderous</li>
+				<li>stout</li>
+				<li>fortified</li>
+				<li>massive</li>
+			</adjectives>
+			<traits>
+				<li>overlapping bony plates</li>
+				<li>low broad torso</li>
+				<li>short powerful legs</li>
+				<li>thick scaled flanks</li>
+			</traits>
+			<prefixSymbols>
+				<li>Plate</li>
+				<li>Bastion</li>
+				<li>Shell</li>
+				<li>Iron</li>
+				<li>Boulder</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>back</li>
+				<li>shell</li>
+				<li>bulwark</li>
+				<li>bastion</li>
+				<li>saur</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
+		<defName>VQEMH_ColossalReptileBody</defName>
+		<label>colossal reptile body</label>
+		<description>A towering reptilian frame with an immense torso, a long rising neck, and four pillar-like legs. Its sheer mass gives every slow step the weight of a crushing blow.</description>
+		<iconPath>UI/Attributes/Body/Attribute_Body_ColossalReptile</iconPath>
+		<powerLevel>5</powerLevel>
+		<commonality>1</commonality>
+		<attributeTags>
+			<li>Scaly</li>
+			<li>Legged</li>
+			<li>TailSocket</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_ColossalReptile</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_ColossalReptile_Outline</outlinePath>
+		<headAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 1.5)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.8)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(2, 0, 1.5)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-2, 0, 1.5)</offset>
+				</dataWest>
+			</li>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.66</headAttachmentScale>
+		<tailAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, -0.6)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.4)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(-2.4, 0, -0.6)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(2.4, 0, -0.6)</offset>
+				</dataWest>
+			</li>
+		</tailAttachmentPoints>
+		<tailAttachmentScale>0.66</tailAttachmentScale>
+		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its immense scaled torso is supported by four pillar-like legs.</li>
+					<li>AttributeWitness->that its long neck rose above the trees while its footsteps shook the earth.</li>
+					<li>AttributeState->towering and scaly, with a long neck above an immense four-legged frame.</li>
+					<li>AttributeCapability->bring its enormous feet down with enough weight to crush an opponent.</li>
+					<li>AttributeStandalone->A long neck rises from a vast scaled torso carried on four heavy columns of muscle and bone.</li>
+				</rulesStrings>
+			</descriptionRules>
+			<adjectives>
+				<li>colossal</li>
+				<li>towering</li>
+				<li>saurian</li>
+				<li>immense</li>
+				<li>primeval</li>
+				<li>ponderous</li>
+				<li>monumental</li>
+				<li>massive</li>
+			</adjectives>
+			<traits>
+				<li>long elevated neck</li>
+				<li>immense scaled torso</li>
+				<li>pillar-like legs</li>
+				<li>broad crushing feet</li>
+			</traits>
+			<prefixSymbols>
+				<li>Tower</li>
+				<li>Longneck</li>
+				<li>Titan</li>
+				<li>Mountain</li>
+				<li>Saur</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>colossus</li>
+				<li>titan</li>
+				<li>behemoth</li>
+				<li>longneck</li>
+				<li>saur</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
+		<defName>VQEMH_RaptorBody</defName>
+		<label>raptor body</label>
+		<description>A lean reptilian frame balanced on two powerful running legs. Its light build gives it little protection, but lets it close the distance quickly and rake opponents with its feet.</description>
+		<iconPath>UI/Attributes/Body/Attribute_Body_Raptor</iconPath>
+		<powerLevel>1</powerLevel>
+		<commonality>5</commonality>
+		<attributeTags>
+			<li>Scaly</li>
+			<li>Legged</li>
+			<li>TailSocket</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_Raptor</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_Raptor_Outline</outlinePath>
+		<headAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 0.32)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.10)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(0.90, 0, 0.7)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-0.90, 0, 0.7)</offset>
+				</dataWest>
+			</li>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.66</headAttachmentScale>
+		<tailAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, -0.6)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.4)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(-0.85, 0, -0.3)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(0.85, 0, -0.3)</offset>
+				</dataWest>
+			</li>
+		</tailAttachmentPoints>
+		<tailAttachmentScale>0.66</tailAttachmentScale>
+		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its light scaled torso is balanced over two powerful running legs.</li>
+					<li>AttributeWitness->that it sprinted forward on two legs and slashed with a raised foot.</li>
+					<li>AttributeState->lean and scaly, with small forearms and long muscular hind legs.</li>
+					<li>AttributeCapability->run down an opponent and rake it with the curved claws of its feet.</li>
+					<li>AttributeStandalone->Its narrow reptilian frame carries little weight beyond the muscles that drive its running legs.</li>
+				</rulesStrings>
+			</descriptionRules>
+			<adjectives>
+				<li>raptorial</li>
+				<li>swift</li>
+				<li>lean</li>
+				<li>sinewy</li>
+				<li>nimble</li>
+				<li>lithe</li>
+				<li>fleet</li>
+				<li>predatory</li>
+			</adjectives>
+			<traits>
+				<li>powerful running legs</li>
+				<li>slender scaled torso</li>
+				<li>small forearms</li>
+				<li>curved foot claws</li>
+			</traits>
+			<prefixSymbols>
+				<li>Razor</li>
+				<li>Fleet</li>
+				<li>Swift</li>
+				<li>Talon</li>
+				<li>Dart</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>raptor</li>
+				<li>runner</li>
+				<li>stalker</li>
+				<li>talon</li>
+				<li>strider</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
+	<VEF.Monsters.MonsterAttributeDef ParentName="VQE_MonsterHunt_BodyAttributes">
+		<defName>VQEMH_GiantRaptorBody</defName>
+		<label>giant raptor body</label>
+		<description>A lean reptilian frame balanced on two powerful running legs. Its light build gives it little protection, but lets it close the distance quickly and rake opponents with its feet.</description>
+		<iconPath>UI/Attributes/Body/Attribute_Body_GiantRaptor</iconPath>
+		<powerLevel>4</powerLevel>
+		<commonality>2</commonality>
+		<attributeTags>
+			<li>Scaly</li>
+			<li>Legged</li>
+			<li>TailSocket</li>
+		</attributeTags>
+		<texturePath>Things/BodyParts/Bodies/BeastBody_GiantRaptor</texturePath>
+		<outlinePath>Things/BodyParts/Bodies/BeastBody_GiantRaptor_Outline</outlinePath>
+		<headAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 0.32)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.8)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(2, 0, 1.3)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(-2, 0, 1.3)</offset>
+				</dataWest>
+			</li>
+		</headAttachmentPoints>
+		<headAttachmentScale>0.66</headAttachmentScale>
+		<tailAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, -0.6)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, 0.4)</offset>
+				</dataSouth>
+				<dataEast>
+					<offset>(-2.4, 0, -0.6)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(2.4, 0, -0.6)</offset>
+				</dataWest>
+			</li>
+		</tailAttachmentPoints>
+		<tailAttachmentScale>0.66</tailAttachmentScale>
+		<symbolPacks>
+			<descriptionRules>
+				<rulesStrings>
+					<li>AttributeScientific->its deep torso places an enormous mass over two muscular hind legs.</li>
+					<li>AttributeWitness->that its heavy body swayed over its hips as each foot struck the ground.</li>
+					<li>AttributeState->massive and scaly, with a deep torso, broad hips, and powerful hind legs.</li>
+					<li>AttributeCapability->drive its heavy feet down with enough force to crush nearby opponents.</li>
+					<li>AttributeStandalone->Small forearms hang before a deep reptilian torso carried on two immense legs.</li>
+				</rulesStrings>
+			</descriptionRules>
+			<adjectives>
+				<li>gigantic</li>
+				<li>hulking</li>
+				<li>saurian</li>
+				<li>massive</li>
+				<li>ponderous</li>
+				<li>muscular</li>
+				<li>primeval</li>
+				<li>towering</li>
+			</adjectives>
+			<traits>
+				<li>massive muscular hind legs</li>
+				<li>deep scaled torso</li>
+				<li>broad heavy hips</li>
+				<li>small forearms</li>
+			</traits>
+			<prefixSymbols>
+				<li>Rex</li>
+				<li>Thunder</li>
+				<li>Dread</li>
+				<li>Tyrant</li>
+				<li>Rampage</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>rex</li>
+				<li>tyrant</li>
+				<li>stomper</li>
+				<li>behemoth</li>
+				<li>ravager</li>
+			</suffixSymbols>
+		</symbolPacks>
+	</VEF.Monsters.MonsterAttributeDef>
 </Defs>

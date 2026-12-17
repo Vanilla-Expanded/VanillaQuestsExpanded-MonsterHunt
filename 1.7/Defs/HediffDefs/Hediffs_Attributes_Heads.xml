@@ -1056,4 +1056,162 @@
 			</li>
 		</comps>
 	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_HornedAvianHead</defName>
+		<label>horned avian head</label>
+		<description>A fierce avian head crowned with four sharp horns around a heavy hooked beak. Its reinforced skull turns a forward rush into a brutal goring attack.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+				<minSeverity>0</minSeverity>
+				<hungerRateFactor>1.25</hungerRateFactor>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_VerbGiver">
+				<tools>
+					<li>
+						<label>horns</label>
+						<capacities>
+							<li>Stab</li>
+						</capacities>
+						<power>36</power>
+						<cooldownTime>2.6</cooldownTime>
+						<armorPenetration>0.6</armorPenetration>
+						<chanceFactor>0.9</chanceFactor>
+						<surpriseAttack>
+							<extraMeleeDamages>
+								<li>
+									<def>Stun</def>
+									<amount>14</amount>
+								</li>
+							</extraMeleeDamages>
+						</surpriseAttack>
+					</li>
+					<li>
+						<label>beak</label>
+						<capacities>
+							<li>Bite</li>
+						</capacities>
+						<power>24</power>
+						<armorPenetration>0.36</armorPenetration>
+						<cooldownTime>1.8</cooldownTime>
+						<chanceFactor>0.7</chanceFactor>
+					</li>
+					<li>
+						<label>head</label>
+						<capacities>
+							<li>Blunt</li>
+						</capacities>
+						<power>10</power>
+						<armorPenetration>0.15</armorPenetration>
+						<cooldownTime>2</cooldownTime>
+						<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+						<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+						<chanceFactor>0.2</chanceFactor>
+					</li>
+				</tools>
+			</li>
+		</comps>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_ApexHead</defName>
+		<label>apex head</label>
+		<description>An enormous tyrannosaur-like head with a deep skull, immense jaw muscles, and thick teeth built to crush bone. It trades a quick bite for devastating force.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+				<minSeverity>0</minSeverity>
+				<hungerRateFactor>1.45</hungerRateFactor>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_VerbGiver">
+				<tools>
+					
+					<li>
+						<label>crushing jaws</label>
+						<capacities>
+							<li>Bite</li>
+						</capacities>
+						<power>54</power>
+						<armorPenetration>0.81</armorPenetration>
+						<cooldownTime>3</cooldownTime>
+						<chanceFactor>1.2</chanceFactor>
+					</li>
+					<li>
+						<label>head</label>
+						<capacities>
+							<li>Blunt</li>
+						</capacities>
+						<power>24</power>
+						<armorPenetration>0.36</armorPenetration>
+						<cooldownTime>2.6</cooldownTime>
+						<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+						<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+						<chanceFactor>0.2</chanceFactor>
+					</li>
+				</tools>
+			</li>
+		</comps>
+	</HediffDef>
+	<HediffDef>
+		<defName>VQEMH_FrilledReptileHead</defName>
+		<label>frilled reptile head</label>
+		<description>A long reptilian head framed by a broad frill of scaled skin. A bony brow and serrated teeth give it the same tearing bite as other saurian predators.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<isBad>false</isBad>
+		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
+		<maxSeverity>1.0</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+				<minSeverity>0</minSeverity>
+				<hungerRateFactor>1.2</hungerRateFactor>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_VerbGiver">
+				<tools>
+					
+					<li>
+						<label>teeth</label>
+						<capacities>
+							<li>Bite</li>
+						</capacities>
+						<power>32</power>
+						<armorPenetration>0.48</armorPenetration>
+						<cooldownTime>2.4</cooldownTime>
+						<chanceFactor>0.9</chanceFactor>
+					</li>
+					<li>
+						<label>head</label>
+						<capacities>
+							<li>Blunt</li>
+						</capacities>
+						<power>16</power>
+						<armorPenetration>0.24</armorPenetration>
+						<cooldownTime>2.2</cooldownTime>
+						<linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+						<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+						<chanceFactor>0.2</chanceFactor>
+					</li>
+				</tools>
+			</li>
+		</comps>
+	</HediffDef>
 </Defs>
