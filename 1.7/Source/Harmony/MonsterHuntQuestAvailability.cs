@@ -10,8 +10,9 @@ namespace VQEMonsterHunt
     {
         private static bool Prefix(FutureQuestInfo __instance, ref bool __result)
         {
-            if (__instance.questDef != InternalDefOf.VQEMH_MonsterHunt || __instance.tickToFire <= 0 ||
-                Find.TickManager.TicksGame < __instance.tickToFire || QuestNode_Root_MonsterHunt.CanGenerate())
+            bool contract = __instance.questDef == InternalDefOf.VQEMH_MonsterContract;
+            if (__instance.questDef != InternalDefOf.VQEMH_MonsterHunt && !contract || __instance.tickToFire <= 0 ||
+                Find.TickManager.TicksGame < __instance.tickToFire || QuestNode_Root_MonsterHunt.CanGenerate(contract))
                 return true;
 
             __instance.tickToFire = Find.TickManager.TicksGame + GenDate.TicksPerDay;

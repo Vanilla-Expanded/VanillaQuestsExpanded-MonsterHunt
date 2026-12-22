@@ -24,8 +24,10 @@ namespace VQEMonsterHunt
         public static SoundDef Recipe_ButcherCorpseFlesh;
 
         public static QuestScriptDef VQEMH_MonsterHunt;
+        public static QuestScriptDef VQEMH_MonsterContract;
 
         public static SitePartDef VQEMH_MonsterHuntEncounter;
+        public static SitePartDef VQEMH_MonsterContractEncounter;
 
         public static WorldObjectDef VQEMH_MonsterHuntSite;
 

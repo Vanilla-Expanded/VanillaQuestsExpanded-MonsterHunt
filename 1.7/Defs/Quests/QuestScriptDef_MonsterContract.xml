@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <QuestScriptDef>
+    <defName>VQEMH_MonsterContract</defName>
+    <root Class="VQEMonsterHunt.QuestNode_Root_MonsterHunt">
+      <isContract>true</isContract>
+    </root>
+    <randomlySelectable>false</randomlySelectable>
+    <isRootSpecial>true</isRootSpecial>
+    <defaultChallengeRating>1</defaultChallengeRating>
+    <expireDaysRange>2</expireDaysRange>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Contract: [monsterName]</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], offers a contract to kill a beast known as [monsterName]. [huntReason]\n\nIts lair has been located nearby. No allied hunters will assist you. You must accept this contract within two days. Once accepted, you have seven days to kill the beast. Retreating or losing your expedition will fail the contract; the monster will flee and establish a new lair elsewhere.\n\n[monsterDescription]\n\nChoose one of the three reward offers. Your payment will arrive by drop pod at your home colony once the beast is dead.\n\nOnce the beast is dead, you may turn its corpse into a trophy and take it home. Its remains belong to you.</li>
+        <li>huntReason->The creature has been ambushing travelers along a route their people can no longer afford to avoid.</li>
+        <li>huntReason->Several hunting parties have vanished in its territory, and the survivors refuse to go back without help.</li>
+        <li>huntReason->It has been breaking into livestock pens at night, leaving the settlements nearby dangerously short of food.</li>
+        <li>huntReason->The beast drove their workers from a valuable mining site. They need it killed before work can resume.</li>
+        <li>huntReason->Their scouts followed a trail of destroyed camps to the creature's hunting grounds. They fear a larger settlement will be next.</li>
+        <li>huntReason->A caravan narrowly escaped its last attack. The faction wants the creature dealt with before sending another.</li>
+        <li>huntReason->Its presence has scattered the local game and made gathering food too dangerous for their people.</li>
+        <li>huntReason->The creature recently attacked an outlying settlement. The leader wants to end the threat before it returns.</li>
+        <li>huntReason->Their patrols have tracked it for weeks, but none has the strength to face it alone.</li>
+        <li>huntReason->The beast has claimed a watering place used by nearby settlements. Driving it away has only made it more aggressive.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <modExtensions>
+      <li Class="VEF.Storyteller.QuestChainExtension">
+        <questChainDef>VQEMH_TheMonsterHunt</questChainDef>
+        <conditionSucceedQuests>
+          <li>VQEMH_MonsterHunt</li>
+        </conditionSucceedQuests>
+        <ticksSinceSucceed>600000~900000</ticksSinceSucceed>
+        <isRepeatable>true</isRepeatable>
+        <grantAgainOnFailure>true</grantAgainOnFailure>
+        <daysUntilGrantAgainOnFailure>10~30</daysUntilGrantAgainOnFailure>
+        <grantAgainOnSuccess>true</grantAgainOnSuccess>
+        <daysUntilGrantAgainOnSuccess>10~30</daysUntilGrantAgainOnSuccess>
+      </li>
+    </modExtensions>
+  </QuestScriptDef>
+</Defs>

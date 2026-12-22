@@ -15,4 +15,13 @@
     <expandingIconTexture>UI/MapIcons/QuestIcon_MonsterContract</expandingIconTexture>
     <gravShipsCanLandOn>true</gravShipsCanLandOn>
   </SitePartDef>
+
+  <SitePartDef>
+    <defName>VQEMH_MonsterContractEncounter</defName>
+    <label>monster lair</label>
+    <description>A dangerous beast has made its lair here. There are no allied hunters waiting to help.</description>
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <expandingIconTexture>UI/MapIcons/QuestIcon_MonsterContract</expandingIconTexture>
+    <gravShipsCanLandOn>true</gravShipsCanLandOn>
+  </SitePartDef>
 </Defs>
