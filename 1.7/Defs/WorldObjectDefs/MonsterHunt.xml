@@ -24,4 +24,20 @@
     <expandingIconTexture>UI/MapIcons/QuestIcon_MonsterContract</expandingIconTexture>
     <gravShipsCanLandOn>true</gravShipsCanLandOn>
   </SitePartDef>
+
+  <GenStepDef>
+    <defName>VQEMH_MonsterHuntEncounter</defName>
+    <linkWithSite>VQEMH_MonsterHuntEncounter</linkWithSite>
+    <order>1600</order>
+    <genStep Class="VQEMonsterHunt.GenStep_MonsterHunt" />
+  </GenStepDef>
+
+  <GenStepDef>
+    <defName>VQEMH_MonsterContractEncounter</defName>
+    <linkWithSite>VQEMH_MonsterContractEncounter</linkWithSite>
+    <order>1400</order>
+    <genStep Class="VQEMonsterHunt.GenStep_MonsterHunt">
+      <spawnLair>true</spawnLair>
+    </genStep>
+  </GenStepDef>
 </Defs>

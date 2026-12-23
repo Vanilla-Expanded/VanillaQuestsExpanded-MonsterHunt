@@ -5,13 +5,15 @@ using RimWorld.Planet;
 using RimWorld.QuestGen;
 using UnityEngine;
 using VEF.Monsters;
+using VEF.Storyteller;
 using Verse;
 
 namespace VQEMonsterHunt
 {
-    public class QuestNode_Root_MonsterHunt : QuestNode
+    public class QuestNode_Root_MonsterHunt : QuestNode_Site
     {
         private const float HelperPoints = 400f;
+        private const int MaxMonsterRolls = 100;
         private const string PartsPack = "VQE_MonsterHunt_PartsPack";
         private static readonly IntRange MonsterPowerBudget = new IntRange(16, 18);
         private static readonly IntRange[] ContractPowerBudgets =
@@ -23,121 +25,101 @@ namespace VQEMonsterHunt
 
         public bool isContract;
 
-        public static bool CanGenerate(bool contract = false)
-        {
-            return (!contract || LairPrefabs().Any()) && MonsterKinds(contract ? 5 : MonsterPowerBudget.min).Any() &&
-                EligibleHomeMaps().Any(map => NearbyTiles(map).Any(tile => RequestingFactions(tile, contract).Any()));
-        }
-
         protected override bool TestRunInt(Slate slate)
         {
-            return CanGenerate(isContract);
+            return (isContract is false || GenStep_MonsterHunt.Prefabs.Any()) && MonsterKinds(isContract ? ContractPowerBudgets[0].min : MonsterPowerBudget.min).Any() &&
+                Find.Maps.Any(map => map.IsPlayerHome && TryFindHuntTile(map, out _));
         }
 
         protected override void RunInt()
         {
-            Map homeMap = EligibleHomeMaps().Where(map => NearbyTiles(map).Any(tile => RequestingFactions(tile, isContract).Any())).RandomElement();
-            PlanetTile tile = NearbyTiles(homeMap).Where(tile => RequestingFactions(tile, isContract).Any()).RandomElement();
+            var tile = PlanetTile.Invalid;
+            var homeMap = Find.Maps.Where(map => map.IsPlayerHome).InRandomOrder().First(map => TryFindHuntTile(map, out tile));
             Faction faction = RequestingFactions(tile, isContract).RandomElement();
-            int budget = ChoosePowerBudget(homeMap);
-            PawnKindDef kind = MonsterKinds(budget).RandomElementByWeight(k => k.race.GetCompProperties<CompProperties_MonsterWithAttributes>().forcedBodyAttribute.commonality);
-            Pawn monster = PawnGenerator.GeneratePawn(new PawnGenerationRequest(kind, Faction.OfAncientsHostile,tile: tile, forceGenerateNewPawn: true, canGeneratePawnRelations: false));
-            MonsterAttributeUtility.SpawnRandomMonster(IntVec3.Zero, homeMap, budget, existingPawn: monster);
-            CompMonsterWithAttributes comp = monster.MonsterAttributes;
-            comp.attributesGenerated = true;
-            MonsterAttributeDef leather = comp.attributes.FirstOrDefault(a => a.category == VEF.Monsters.InternalDefOf.VQEMH_Leather);
-            if (leather != null && !leather.colorOverrides.NullOrEmpty())
+            var powerRange = ChoosePowerRange(homeMap);
+            MonsterData monsterData;
+            int power;
+            var rolls = 0;
+            do
             {
-                comp.cachedLeatherColor = leather.colorOverrides.RandomElement().ToColor;
+                var budget = powerRange.RandomInRange;
+                PawnKindDef kind = MonsterKinds(budget).RandomElementByWeight(k => k.race.GetCompProperties<CompProperties_MonsterWithAttributes>().forcedBodyAttribute.commonality);
+                monsterData = new MonsterData(kind, budget);
+                power = monsterData.attributes.Sum(x => x.powerLevel);
+                rolls++;
             }
-               
-
-            List<Pawn> helpers = isContract ? new List<Pawn>() : PawnGroupMakerUtility.GeneratePawnKindsExample(HelperParms(faction, tile))
-            .Select(helperKind => PawnGenerator.GeneratePawn(new PawnGenerationRequest(helperKind, faction,
-            tile: tile, forceGenerateNewPawn: true, canGeneratePawnRelations: false,mustBeCapableOfViolence: true, forceAddFreeWarmLayerIfNeeded: true))).ToList();
+            while ((power < powerRange.min || power > powerRange.max) && rolls < MaxMonsterRolls);
 
             Quest quest = QuestGen.quest;
-            MonsterHuntSite site = (MonsterHuntSite)QuestGen_Sites.GenerateSite(new[]
-            {
-                new SitePartDefWithParams(isContract ? InternalDefOf.VQEMH_MonsterContractEncounter : InternalDefOf.VQEMH_MonsterHuntEncounter, new SitePartParams())
-            }, tile, null, worldObjectDef: InternalDefOf.VQEMH_MonsterHuntSite);
-            MonsterAttributeDef head = comp.attributes.First(a => a.category == VEF.Monsters.InternalDefOf.VQEMH_Head);
-            site.contractIcon = new MonsterHuntContractIcon(head, comp.cachedLeatherColor, monster.gender);
-            site.customLabel = monster.LabelShortCap;
-            string siteTag = QuestGen.GenerateNewTargetQuestTag("monsterHuntSite");
-            site.questTags ??= new List<string>();
-            site.questTags.Add(siteTag);
+            string startSignal = isContract ? quest.InitiateSignal : quest.AddedSignal;
+            var site = (MonsterHuntSite)GenerateSite(0f, tile, null, QuestGen.slate, out var siteMapGeneratedSignal, out var siteMapRemovedSignal,
+                failWhenMapRemoved: false, timeoutTicks: 0, worldObjectDef: InternalDefOf.VQEMH_MonsterHuntSite, spawnSignal: startSignal,
+                spawnListenMode: QuestPart.SignalListenMode.OngoingOrNotYetAccepted);
+            site.quest = quest;
+            site.customLabel = monsterData.Label;
 
-            quest.AddPart(new QuestPart_SpawnWorldObject
-            {
-                worldObject = site,
-                inSignal = isContract ? quest.InitiateSignal : quest.AddedSignal,
-                signalListenMode = QuestPart.SignalListenMode.OngoingOrNotYetAccepted
-            });
-            QuestPart_MonsterHunt hunt = new QuestPart_MonsterHunt
+            var hunt = new QuestPart_MonsterHunt
             {
                 site = site,
-                monster = monster,
-                helpers = helpers,
+                monsterData = monsterData,
                 requestingFaction = faction,
-                powerBudget = budget,
-                contractIcon = new MonsterHuntContractIcon(head, comp.cachedLeatherColor, monster.gender),
                 durationTicks = (isContract ? 7 : 15) * GenDate.TicksPerDay,
                 isContract = isContract,
-                inSignalEnable = isContract ? quest.InitiateSignal : quest.AddedSignal,
+                inSignalEnable = startSignal,
                 signalListenMode = QuestPart.SignalListenMode.OngoingOrNotYetAccepted,
-                siteTag = siteTag
+                siteMapGeneratedSignal = siteMapGeneratedSignal,
+                siteMapRemovedSignal = siteMapRemovedSignal,
+                siteDestroyedSignal = QuestGenUtility.HardcodedSignalWithQuestID("site.Destroyed")
             };
             if (isContract)
             {
-                hunt.lairPrefab = LairPrefabs().RandomElement();
-                hunt.lairRotation = PrefabUtility.ValidateRotation(hunt.lairPrefab, Rot4.Random);
                 hunt.successSignal = QuestGen.GenerateNewSignal("MonsterKilled");
             }
-            quest.AddPart(hunt);
-            if (helpers.Count > 0)
+            else
             {
+                hunt.helperKinds = PawnGroupMakerUtility.GeneratePawnKindsExample(HelperParms(faction, tile)).ToList();
                 quest.AddPart(new QuestPart_ExtraFaction
                 {
                     extraFaction = new ExtraFaction(faction, ExtraFactionType.HomeFaction),
-                    affectedPawns = new List<Pawn>(helpers),
                     areHelpers = true,
                     inSignalEnable = quest.AddedSignal,
                     signalListenMode = QuestPart.SignalListenMode.OngoingOrNotYetAccepted
                 });
+                QuestGen.slate.Set("faction", faction);
+                quest.End(QuestEndOutcome.Fail, inSignal: QuestGenUtility.HardcodedSignalWithQuestID("faction.BecameHostileToPlayer"),
+                    signalListenMode: QuestPart.SignalListenMode.OngoingOrNotYetAccepted, sendStandardLetter: true);
             }
-
-            KeepPawn(monster);
-            foreach (Pawn helper in helpers)
-            {
-                KeepPawn(helper);
-            }
-                
+            quest.AddPart(hunt);
 
             QuestGen.slate.Set("map", homeMap);
-            QuestGen.slate.Set("site", site);
             QuestGen.slate.Set("asker", faction.leader);
-            QuestGen.slate.Set("monsterName", monster.LabelShortCap.ToString());
-            QuestGen.slate.Set("monsterDescription", comp.Description);
-            QuestGen.slate.Set("helperCount", helpers.Count);
+            QuestGen.slate.Set("monsterName", monsterData.Label);
+            QuestGen.slate.Set("monsterDescription", monsterData.description);
+            QuestGen.slate.Set("helperCount", hunt.helperKinds.Count);
             if (isContract)
             {
-                QuestGen.slate.Set("map", Find.AnyPlayerHomeMap ?? homeMap);
                 AddContractRewards(hunt.successSignal, faction);
             }
         }
 
-        private int ChoosePowerBudget(Map homeMap)
+        private bool TryFindHuntTile(Map map, out PlanetTile tile)
+        {
+            return TryFindSiteTile(map, out tile, x => RequestingFactions(x, isContract).Any());
+        }
+
+        private IntRange ChoosePowerRange(Map homeMap)
         {
             if (!isContract)
-                return MonsterPowerBudget.RandomInRange;
+            {
+                return MonsterPowerBudget;
+            }
 
             if (QuestGen.slate.Get("points", 0f) <= 0f)
                 QuestGen.slate.Set("points", StorytellerUtility.DefaultThreatPointsNow(homeMap));
 
-            DefDatabase<QuestScriptDef>.GetNamed("Util_RandomizePointsChallengeRating").Run();
+            InternalDefOf.Util_RandomizePointsChallengeRating.Run();
             QuestScriptDefOf.Util_GetDefaultRewardValueFromPoints.Run();
-            return ContractPowerBudgets[QuestGen.quest.challengeRating - 1].RandomInRange;
+            return ContractPowerBudgets[QuestGen.quest.challengeRating - 1];
         }
 
         private static void AddContractRewards(string successSignal, Faction faction)
@@ -207,32 +189,6 @@ namespace VQEMonsterHunt
                 }
             }
             choices.choices.Add(choice);
-        }
-
-        private static IEnumerable<PrefabDef> LairPrefabs()
-        {
-            return DefDatabase<PrefabDef>.AllDefsListForReading.Where(prefab => prefab.defName.StartsWith("VQEMH_MonsterLair_"));
-        }
-
-        private static void KeepPawn(Pawn pawn)
-        {
-            QuestGen.AddToGeneratedPawns(pawn);
-            if (!pawn.IsWorldPawn())
-            {
-                Find.WorldPawns.PassToWorld(pawn);
-            }
-                
-        }
-
-        private static IEnumerable<Map> EligibleHomeMaps()
-        {
-            return Find.Maps.Where(map => map.IsPlayerHome && !map.Tile.LayerDef.isSpace);
-        }
-
-        private static IEnumerable<PlanetTile> NearbyTiles(Map map)
-        {
-            return QuestNode_Root_WorkSite.PotentialSiteTiles(map.Tile).Where(tile =>
-            VEF.Storyteller.QuestNode_Site.IsValidTile(tile) && !Find.WorldObjects.AnyWorldObjectAt(tile));
         }
 
         private static IEnumerable<Faction> RequestingFactions(PlanetTile tile, bool contract)

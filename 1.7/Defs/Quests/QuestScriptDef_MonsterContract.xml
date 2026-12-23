@@ -3,12 +3,15 @@
   <QuestScriptDef>
     <defName>VQEMH_MonsterContract</defName>
     <root Class="VQEMonsterHunt.QuestNode_Root_MonsterHunt">
+      <sitePartDef>VQEMH_MonsterContractEncounter</sitePartDef>
+      <distanceRange>3~9</distanceRange>
       <isContract>true</isContract>
     </root>
     <randomlySelectable>false</randomlySelectable>
     <isRootSpecial>true</isRootSpecial>
     <defaultChallengeRating>1</defaultChallengeRating>
     <expireDaysRange>2</expireDaysRange>
+    <everAcceptableInSpace>true</everAcceptableInSpace>
     <questNameRules>
       <rulesStrings>
         <li>questName->Contract: [monsterName]</li>
@@ -16,7 +19,7 @@
     </questNameRules>
     <questDescriptionRules>
       <rulesStrings>
-        <li>questDescription->[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], offers a contract to kill a beast known as [monsterName]. [huntReason]\n\nIts lair has been located nearby. No allied hunters will assist you. You must accept this contract within two days. Once accepted, you have seven days to kill the beast. Retreating or losing your expedition will fail the contract; the monster will flee and establish a new lair elsewhere.\n\n[monsterDescription]\n\nChoose one of the three reward offers. Your payment will arrive by drop pod at your home colony once the beast is dead.\n\nOnce the beast is dead, you may turn its corpse into a trophy and take it home. Its remains belong to you.</li>
+        <li>questDescription->[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], offers a contract to kill a beast known as [monsterName]. [huntReason]\n\nIts lair has been located nearby. No allied hunters will assist you. You must accept this contract within two days. Once accepted, you have seven days to reach its lair. Retreating or losing your expedition will fail the contract; the monster will flee and establish a new lair elsewhere.\n\n[monsterDescription]\n\nChoose one of the three reward offers. Your payment will arrive by drop pod at your home colony once the beast is dead.\n\nOnce the beast is dead, you may turn its corpse into a trophy and take it home. Its remains belong to you.</li>
         <li>huntReason->The creature has been ambushing travelers along a route their people can no longer afford to avoid.</li>
         <li>huntReason->Several hunting parties have vanished in its territory, and the survivors refuse to go back without help.</li>
         <li>huntReason->It has been breaking into livestock pens at night, leaving the settlements nearby dangerously short of food.</li>
@@ -41,6 +44,8 @@
         <daysUntilGrantAgainOnFailure>10~30</daysUntilGrantAgainOnFailure>
         <grantAgainOnSuccess>true</grantAgainOnSuccess>
         <daysUntilGrantAgainOnSuccess>10~30</daysUntilGrantAgainOnSuccess>
+        <grantAgainOnExpiry>true</grantAgainOnExpiry>
+        <daysUntilGrantAgainOnExpiry>10~30</daysUntilGrantAgainOnExpiry>
       </li>
     </modExtensions>
   </QuestScriptDef>

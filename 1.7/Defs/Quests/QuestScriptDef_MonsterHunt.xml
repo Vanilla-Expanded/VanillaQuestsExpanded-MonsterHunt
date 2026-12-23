@@ -2,11 +2,15 @@
 <Defs>
   <QuestScriptDef>
     <defName>VQEMH_MonsterHunt</defName>
-    <root Class="VQEMonsterHunt.QuestNode_Root_MonsterHunt" />
+    <root Class="VQEMonsterHunt.QuestNode_Root_MonsterHunt">
+      <sitePartDef>VQEMH_MonsterHuntEncounter</sitePartDef>
+      <distanceRange>3~9</distanceRange>
+    </root>
     <randomlySelectable>false</randomlySelectable>
     <isRootSpecial>true</isRootSpecial>
     <defaultChallengeRating>2</defaultChallengeRating>
     <expireDaysRange>-1</expireDaysRange>
+    <everAcceptableInSpace>true</everAcceptableInSpace>
     <questNameRules>
       <rulesStrings>
         <li>questName->[monsterName] hunt</li>
@@ -14,7 +18,7 @@
     </questNameRules>
     <questDescriptionRules>
       <rulesStrings>
-        <li>questDescription->[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], asks for your help hunting a beast known as [monsterName]. [huntReason]\n\n[asker_faction_name] has sent [helperCount] scouts to the hunting grounds. They will join the attack as soon as you arrive. There will be no repercussions if the scouts die during the hunt.\n\nThe hunting grounds are marked nearby. You have 15 days from the arrival of this request to kill the beast. Retreating or losing your expedition will fail the hunt.\n\n[monsterDescription]\n\nOnce the beast is dead, you may turn its corpse into a trophy and take it home. Its remains belong to you.</li>
+        <li>questDescription->[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], asks for your help hunting a beast known as [monsterName]. [huntReason]\n\n[asker_faction_name] has sent [helperCount] scouts to the hunting grounds. They will join the attack as soon as you arrive. There will be no repercussions if the scouts die during the hunt.\n\nThe hunting grounds are marked nearby. You have 15 days from the arrival of this request to reach them. Retreating or losing your expedition will fail the hunt.\n\n[monsterDescription]\n\nOnce the beast is dead, you may turn its corpse into a trophy and take it home. Its remains belong to you.</li>
         <li>huntReason->The creature has been ambushing travelers along a route their people can no longer afford to avoid.</li>
         <li>huntReason->Several hunting parties have vanished in its territory, and the survivors refuse to go back without help.</li>
         <li>huntReason->It has been breaking into livestock pens at night, leaving the settlements nearby dangerously short of food.</li>

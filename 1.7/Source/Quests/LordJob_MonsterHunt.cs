@@ -7,14 +7,15 @@ namespace VQEMonsterHunt
 {
     public class LordJob_MonsterHunt : LordJob
     {
-        public const string LeaveMemo = "VQEMH_HuntFinished";
         private Pawn monster;
+        private Quest quest;
 
         public LordJob_MonsterHunt() { }
 
-        public LordJob_MonsterHunt(Pawn monster)
+        public LordJob_MonsterHunt(Pawn monster, Quest quest)
         {
             this.monster = monster;
+            this.quest = quest;
         }
 
         public override bool ShouldRemovePawn(Pawn pawn, PawnLostCondition reason)
@@ -30,7 +31,7 @@ namespace VQEMonsterHunt
             graph.AddToil(assault);
             graph.AddToil(exit);
             Transition leave = new Transition(assault, exit);
-            leave.AddTrigger(new Trigger_Memo(LeaveMemo));
+            leave.AddTrigger(new Trigger_TickCondition(() => quest.Historical));
             leave.AddPostAction(new TransitionAction_EndAllJobs());
             graph.AddTransition(leave);
             return graph;
@@ -39,6 +40,7 @@ namespace VQEMonsterHunt
         public override void ExposeData()
         {
             Scribe_References.Look(ref monster, "monster");
+            Scribe_References.Look(ref quest, "quest");
         }
     }
 }

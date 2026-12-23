@@ -25,6 +25,7 @@ namespace VQEMonsterHunt
 
         public static QuestScriptDef VQEMH_MonsterHunt;
         public static QuestScriptDef VQEMH_MonsterContract;
+        public static QuestScriptDef Util_RandomizePointsChallengeRating;
 
         public static SitePartDef VQEMH_MonsterHuntEncounter;
         public static SitePartDef VQEMH_MonsterContractEncounter;
