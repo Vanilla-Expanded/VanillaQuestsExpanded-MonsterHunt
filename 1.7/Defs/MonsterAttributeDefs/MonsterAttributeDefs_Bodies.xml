@@ -714,7 +714,6 @@
 			</li>
 		</headAttachmentPoints>
 		<headAttachmentScale>0.66</headAttachmentScale>
-		
 		<symbolPacks>
 			<descriptionRules>
 				<rulesStrings>
@@ -1050,10 +1049,10 @@
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
 				<dataNorth>
-					<offset>(0, 0, 0.32)</offset>
+					<offset>(0, 0, 0.90)</offset>
 				</dataNorth>
 				<dataSouth>
-					<offset>(0, 0, 0.10)</offset>
+					<offset>(0, 0, 0.35)</offset>
 				</dataSouth>
 				<dataEast>
 					<offset>(0.6, 0, 0.7)</offset>
@@ -1068,7 +1067,7 @@
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
 				<dataNorth>
-					<offset>(0, 0, 0)</offset>
+					<offset>(0, 0, 0.3)</offset>
 				</dataNorth>
 				
 			</li>
@@ -1131,20 +1130,37 @@
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
 				<dataNorth>
-					<offset>(0, 0, 0.32)</offset>
+					<offset>(0, 0, 1.02)</offset>
 				</dataNorth>
 				<dataSouth>
-					<offset>(0, 0, 0.10)</offset>
+					<offset>(0, 0, -0.65)</offset>
 				</dataSouth>
 				<dataEast>
-					<offset>(1, 0, -0.15)</offset>
+					<offset>(1, 0, -0.25)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(-1, 0, -0.15)</offset>
+					<offset>(-1, 0, -0.25)</offset>
 				</dataWest>
 			</li>
 		</headAttachmentPoints>
 		<headAttachmentScale>0.66</headAttachmentScale>
+		<wingAttachmentPoints>
+			<li>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<dataNorth>
+					<offset>(0, 0, 0.75)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, -0.75)</offset>
+				</dataSouth>
+				<dataWest>
+					<offset>(0, 0, -0.2)</offset>
+				</dataWest>
+				<dataEast>
+					<offset>(0, 0, -0.2)</offset>
+				</dataEast>
+			</li>
+		</wingAttachmentPoints>
 		<symbolPacks>
 			<descriptionRules>
 				<rulesStrings>
@@ -1207,13 +1223,13 @@
 					<offset>(0, 0, 0.32)</offset>
 				</dataNorth>
 				<dataSouth>
-					<offset>(0, 0, 0.10)</offset>
+					<offset>(0, 0, 0.30)</offset>
 				</dataSouth>
 				<dataEast>
-					<offset>(0.90, 0, 0.15)</offset>
+					<offset>(0.75, 0, 0.40)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(-0.90, 0, 0.15)</offset>
+					<offset>(-0.75, 0, 0.40)</offset>
 				</dataWest>
 			</li>
 		</headAttachmentPoints>
@@ -1386,10 +1402,10 @@
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
 				<dataNorth>
-					<offset>(0, 0, 0.32)</offset>
+					<offset>(0, 0, 0.50)</offset>
 				</dataNorth>
 				<dataSouth>
-					<offset>(0, 0, 0.10)</offset>
+					<offset>(0, 0, 0.20)</offset>
 				</dataSouth>
 				<dataEast>
 					<offset>(0.7, 0, 0.35)</offset>
@@ -1410,10 +1426,10 @@
 					<offset>(0, 0, 0.4)</offset>
 				</dataSouth>
 				<dataEast>
-					<offset>(-0.85, 0, -0.3)</offset>
+					<offset>(-0.95, 0, -0.1)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(0.85, 0, -0.3)</offset>
+					<offset>(0.95, 0, -0.1)</offset>
 				</dataWest>
 			</li>
 		</tailAttachmentPoints>
@@ -1571,13 +1587,13 @@
 					<offset>(0, 0, 0.32)</offset>
 				</dataNorth>
 				<dataSouth>
-					<offset>(0, 0, 0.10)</offset>
+					<offset>(0, 0, -0.35)</offset>
 				</dataSouth>
 				<dataEast>
-					<offset>(1.5, 0, 0.1)</offset>
+					<offset>(1.5, 0, -0.2)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(-1.5, 0, 0.1)</offset>
+					<offset>(-1.5, 0, -0.2)</offset>
 				</dataWest>
 			</li>
 		</headAttachmentPoints>
@@ -1586,7 +1602,7 @@
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
 				<dataNorth>
-					<offset>(0, 0, -0.6)</offset>
+					<offset>(0, 0, -0.9)</offset>
 				</dataNorth>
 				<dataSouth>
 					<offset>(0, 0, 0.4)</offset>
@@ -1660,10 +1676,10 @@
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
 				<dataNorth>
-					<offset>(0, 0, 1.5)</offset>
+					<offset>(0, 0, 1.65)</offset>
 				</dataNorth>
 				<dataSouth>
-					<offset>(0, 0, 0.8)</offset>
+					<offset>(0, 0, 1.3)</offset>
 				</dataSouth>
 				<dataEast>
 					<offset>(2, 0, 1.5)</offset>
@@ -1678,7 +1694,7 @@
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
 				<dataNorth>
-					<offset>(0, 0, -0.6)</offset>
+					<offset>(0, 0, -1.75)</offset>
 				</dataNorth>
 				<dataSouth>
 					<offset>(0, 0, 0.4)</offset>
@@ -1752,16 +1768,16 @@
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
 				<dataNorth>
-					<offset>(0, 0, 0.32)</offset>
+					<offset>(0, 0, 0.60)</offset>
 				</dataNorth>
 				<dataSouth>
 					<offset>(0, 0, 0.10)</offset>
 				</dataSouth>
 				<dataEast>
-					<offset>(0.90, 0, 0.7)</offset>
+					<offset>(0.90, 0, 0.63)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(-0.90, 0, 0.7)</offset>
+					<offset>(-0.90, 0, 0.63)</offset>
 				</dataWest>
 			</li>
 		</headAttachmentPoints>
@@ -1776,10 +1792,10 @@
 					<offset>(0, 0, 0.4)</offset>
 				</dataSouth>
 				<dataEast>
-					<offset>(-0.85, 0, -0.3)</offset>
+					<offset>(-0.85, 0, -0.15)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(0.85, 0, -0.3)</offset>
+					<offset>(0.85, 0, -0.15)</offset>
 				</dataWest>
 			</li>
 		</tailAttachmentPoints>
@@ -1844,10 +1860,10 @@
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
 				<dataNorth>
-					<offset>(0, 0, 0.32)</offset>
+					<offset>(0, 0, 1.45)</offset>
 				</dataNorth>
 				<dataSouth>
-					<offset>(0, 0, 0.8)</offset>
+					<offset>(0, 0, 0.65)</offset>
 				</dataSouth>
 				<dataEast>
 					<offset>(2, 0, 1.3)</offset>
@@ -1862,16 +1878,16 @@
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
 				<dataNorth>
-					<offset>(0, 0, -0.6)</offset>
+					<offset>(0, 0, -1.85)</offset>
 				</dataNorth>
 				<dataSouth>
 					<offset>(0, 0, 0.4)</offset>
 				</dataSouth>
 				<dataEast>
-					<offset>(-2.4, 0, -0.6)</offset>
+					<offset>(-2.4, 0, -0.75)</offset>
 				</dataEast>
 				<dataWest>
-					<offset>(2.4, 0, -0.6)</offset>
+					<offset>(2.4, 0, -0.75)</offset>
 				</dataWest>
 			</li>
 		</tailAttachmentPoints>
