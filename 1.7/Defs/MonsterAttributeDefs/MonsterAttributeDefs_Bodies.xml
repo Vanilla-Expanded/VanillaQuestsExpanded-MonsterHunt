@@ -211,6 +211,7 @@
 		</attributeTags>
 		<texturePath>Things/BodyParts/Bodies/BeastBody_Colossal</texturePath>
 		<outlinePath>Things/BodyParts/Bodies/BeastBody_Colossal_Outline</outlinePath>
+		<verticalStatueOffset>1</verticalStatueOffset>
 		<headAttachmentPoints>
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
@@ -602,6 +603,7 @@
 		</attributeTags>
 		<texturePath>Things/BodyParts/Bodies/BeastBody_Reptilian</texturePath>
 		<outlinePath>Things/BodyParts/Bodies/BeastBody_Reptilian_Outline</outlinePath>
+		<verticalStatueOffset>1.5</verticalStatueOffset>
 		<headAttachmentPoints>
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
@@ -1580,6 +1582,7 @@
 		</attributeTags>
 		<texturePath>Things/BodyParts/Bodies/BeastBody_ArmoredReptile</texturePath>
 		<outlinePath>Things/BodyParts/Bodies/BeastBody_ArmoredReptile_Outline</outlinePath>
+		<verticalStatueOffset>1</verticalStatueOffset>
 		<headAttachmentPoints>
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
@@ -1857,6 +1860,7 @@
 		</attributeTags>
 		<texturePath>Things/BodyParts/Bodies/BeastBody_GiantRaptor</texturePath>
 		<outlinePath>Things/BodyParts/Bodies/BeastBody_GiantRaptor_Outline</outlinePath>
+		<verticalStatueOffset>1.5</verticalStatueOffset>
 		<headAttachmentPoints>
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
