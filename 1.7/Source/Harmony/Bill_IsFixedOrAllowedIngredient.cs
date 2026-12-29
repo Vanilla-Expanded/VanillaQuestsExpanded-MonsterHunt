@@ -6,7 +6,7 @@ using Verse;
 namespace VQEMonsterHunt
 {
     [HarmonyPatch(typeof(Bill), nameof(Bill.IsFixedOrAllowedIngredient), new Type[] { typeof(Thing) })]
-    public static class Bill_IsFixedOrAllowedIngredient_TrophyPatch
+    public static class VQEMonsterHunt_Bill_IsFixedOrAllowedIngredient_Patch
     {
         [HarmonyPostfix]
         public static void Postfix(Bill __instance, Thing thing, ref bool __result)
