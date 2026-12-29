@@ -289,7 +289,7 @@ namespace VQEMonsterHunt
             if (!Spawned || cachedBodyAttribute == null)
                 return;
 
-            Vector3 drawPos = drawLoc + Altitudes.AltIncVect + new Vector3(0f, 0f, 0.5f);
+            Vector3 drawPos = drawLoc + Altitudes.AltIncVect + new Vector3(0f, 0f, cachedBodyAttribute.verticalStatueOffset);
             List<SculptureDrawEntry> entries = GetDrawEntries();
 
             for (int i = 0; i < entries.Count; i++)

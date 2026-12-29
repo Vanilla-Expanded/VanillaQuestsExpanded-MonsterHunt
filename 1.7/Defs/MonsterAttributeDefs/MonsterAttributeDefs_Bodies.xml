@@ -1672,6 +1672,7 @@
 		</attributeTags>
 		<texturePath>Things/BodyParts/Bodies/BeastBody_ColossalReptile</texturePath>
 		<outlinePath>Things/BodyParts/Bodies/BeastBody_ColossalReptile_Outline</outlinePath>
+		<verticalStatueOffset>1.5</verticalStatueOffset>
 		<headAttachmentPoints>
 			<li>
 				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
