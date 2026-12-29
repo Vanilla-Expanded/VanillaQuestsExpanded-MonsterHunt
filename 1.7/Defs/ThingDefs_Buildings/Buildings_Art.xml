@@ -46,6 +46,7 @@
 			<Flammability>1.0</Flammability>
 			<WorkToMake>1200</WorkToMake>
 			<StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+			<MarketValue>350</MarketValue>
 		</statBases>
 		<modExtensions>
 			<li Class="VEF.Buildings.GhostGraphicExtension">

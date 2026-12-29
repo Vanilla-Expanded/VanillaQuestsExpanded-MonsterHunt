@@ -209,7 +209,7 @@
 		</graphicData>
 	</ThingDef>
 	<ThingDef ParentName="VQEMH_HuntPropBase" Name="VQEMH_MonsterNestBase" Abstract="True">
-		<thingClass>Crater</thingClass>
+		<thingClass>VQEMonsterHunt.Crater_Hostile</thingClass>
 		<altitudeLayer>FloorEmplacement</altitudeLayer>
 		<size>(2,2)</size>
 		<passability>Standable</passability>
