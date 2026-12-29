@@ -534,6 +534,9 @@
 		</exclusionTags>
 		<bloodFilthOverride>Filth_Fuel</bloodFilthOverride>
 		<hediffToAdd>VQEMH_ExplosiveDeath</hediffToAdd>
+		<statFactors>
+			<Flammability>0</Flammability>
+		</statFactors>
 		<symbolPacks>
 			<descriptionRules>
 				<rulesStrings>
@@ -686,6 +689,9 @@
 		<attributeTags>
 			<li>Fire</li>
 		</attributeTags>
+		<statFactors>
+			<Flammability>0</Flammability>
+		</statFactors>
 		<abilityToAdd>VQEMH_FlameSpit</abilityToAdd>
 		<symbolPacks>
 			<descriptionRules>
@@ -716,6 +722,9 @@
 		<attributeTags>
 			<li>Fire</li>
 		</attributeTags>
+		<statFactors>
+			<Flammability>0</Flammability>
+		</statFactors>
 		<abilityToAdd>VQEMH_Fireball</abilityToAdd>
 		<symbolPacks>
 			<descriptionRules>
