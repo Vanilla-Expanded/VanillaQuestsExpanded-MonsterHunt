@@ -81,7 +81,7 @@ namespace VQEMonsterHunt
                 }
             }
 
-            PrefabUtility.SpawnPrefab(lairPrefab, map, center, lairRotation);
+            PrefabUtility.SpawnPrefab(lairPrefab, map, center, lairRotation, Faction.OfAncientsHostile);
             MapGenerator.UsedRects.Add(rect);
             map.regionAndRoomUpdater.RebuildAllRegionsAndRooms();
             if (rect.Cells.Where(cell => cell.Standable(map) && map.reachability.CanReachMapEdge(cell, TraverseParms.For(TraverseMode.PassDoors))).TryRandomElement(out monsterCell))
