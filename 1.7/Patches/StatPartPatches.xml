@@ -20,4 +20,23 @@
 		</match>
 	</Operation>
 	
+	<Operation Class="PatchOperationConditional">
+		<success>Always</success>
+		<xpath>Defs/StatDef[defName = "MarketValue"]/parts</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/StatDef[defName = "MarketValue"]</xpath>
+			<value>
+				<parts>
+					<li Class="VQEMonsterHunt.StatPart_TrophyMarketValue"/>
+				</parts>
+			</value>
+		</nomatch>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/StatDef[defName = "MarketValue"]/parts</xpath>
+			<value>
+				<li Class="VQEMonsterHunt.StatPart_TrophyMarketValue"/>
+			</value>
+		</match>
+	</Operation>
+	
 </Patch>

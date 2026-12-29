@@ -6,6 +6,7 @@
 	<VQEMH_MakeTrophyDesc>Create a trophy sculpture from the slain monster. The beauty of the trophy depends on the power level of the monster. You will not be able to butcher the monster for resources anymore.</VQEMH_MakeTrophyDesc>
 	<VQEMH_TrophyNoSpace>There is no room to place the monster trophy.</VQEMH_TrophyNoSpace>
 	<VQEMH_BeautyByPowerLevel>Slain monster power level: {0}</VQEMH_BeautyByPowerLevel>
+	<VQEMH_ValueByPowerLevel>Slain monster power level: 100 + {0}x50</VQEMH_ValueByPowerLevel>
 	<VQEMH_HuntTimeRemaining>Time left to reach the beast: {0}</VQEMH_HuntTimeRemaining>
 	<VQEMH_HuntDeadline>The hunt for {0} has failed. The 15-day deadline has passed.</VQEMH_HuntDeadline>
 	<VQEMH_HuntRetreated>The hunt for {0} has failed. Your expedition has retreated or been defeated.</VQEMH_HuntRetreated>
