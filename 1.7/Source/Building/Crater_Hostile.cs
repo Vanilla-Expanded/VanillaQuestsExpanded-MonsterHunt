@@ -7,7 +7,7 @@ using Verse.AI;
 
 namespace VQEMonsterHunt
 {
-    public class Crater_Hostile: Crater, IAttackTarget
+    public class Crater_Hostile : Building, IAttackTarget
     {
         Thing IAttackTarget.Thing => this;
 

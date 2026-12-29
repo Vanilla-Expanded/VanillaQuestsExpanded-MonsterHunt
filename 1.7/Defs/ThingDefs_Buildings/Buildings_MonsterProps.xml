@@ -11,6 +11,7 @@
 		<size>(1,1)</size>
 		<rotatable>false</rotatable>
 		<selectable>true</selectable>
+		<minifiedDef IsNull="True"/>
 		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
 		<designationCategory>Misc</designationCategory>
 		<clearBuildingArea>false</clearBuildingArea>
@@ -35,7 +36,7 @@
 			<paintable>false</paintable>
 			<claimable>false</claimable>
 			<neverBuildable>false</neverBuildable>
-			<deconstructible>true</deconstructible>
+			<deconstructible>false</deconstructible>
 			<expandHomeArea>false</expandHomeArea>
 			<alwaysShowRelatedBuildCommands>false</alwaysShowRelatedBuildCommands>
 		</building>
@@ -220,9 +221,6 @@
 			<drawSize>(2,2)</drawSize>
 		</graphicData>
 		<building>
-			<crater>true</crater>
-			<uninstallWork>1250</uninstallWork>
-			<deconstructible>false</deconstructible>
 			<canLandGravshipOn>true</canLandGravshipOn>
 		</building>
 	</ThingDef>
