@@ -13,9 +13,9 @@ namespace VQEMonsterHunt
     public static class VQEMonsterHunt_ThingDefGenerator_Corpses_GenerateCorpseDef_Patch
     {
         [HarmonyPostfix]
-        public static void HandleCorpses(ThingDef pawnDef, ThingDef __result)
+        public static void HandleCorpses(ThingDef pawnDef, bool hotReload, ThingDef __result)
         {
-            if (pawnDef.GetCompProperties<CompProperties_MonsterWithAttributes>() is CompProperties_MonsterWithAttributes comp && comp.canTurnIntoTrophy)
+            if (!hotReload && pawnDef.GetCompProperties<CompProperties_MonsterWithAttributes>() is CompProperties_MonsterWithAttributes comp && comp.canTurnIntoTrophy)
             {
                 __result.comps.Add(new CompProperties_ConvertIntoSculpture());
 

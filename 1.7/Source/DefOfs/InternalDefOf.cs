@@ -9,7 +9,12 @@ namespace VQEMonsterHunt
 {
     [DefOf]
     public static class InternalDefOf
-    {     
+    {
+        [MayRequireIdeology]
+        public static PreceptDef IdeoRole_ShootingSpecialist;
+
+        public static InspirationDef Frenzy_Shoot;
+
         public static ThingDef VQEMH_Leather_Beasthide;
         public static ThingDef VQEMH_Leather_ThickBeasthide;
         public static ThingDef VQEMH_Leather_ArmouredBeasthide;
@@ -31,6 +36,9 @@ namespace VQEMonsterHunt
         public static SitePartDef VQEMH_MonsterContractEncounter;
 
         public static WorldObjectDef VQEMH_MonsterHuntSite;
+
+        
+
 
         static InternalDefOf()
         {

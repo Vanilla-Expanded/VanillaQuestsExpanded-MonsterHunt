@@ -1,10 +1,11 @@
+using RimWorld;
 using System.Collections.Generic;
 using System.Linq;
-using RimWorld;
 using UnityEngine;
 using VEF.AestheticScaling;
 using VEF.Monsters;
 using Verse;
+using static UnityEngine.UI.GridLayoutGroup;
 
 namespace VQEMonsterHunt
 {
@@ -61,11 +62,13 @@ namespace VQEMonsterHunt
             }
         }
 
-        public bool TryMakeTrophy()
+        public bool TryMakeTrophy(Pawn actor)
         {
             if (!CanMakeTrophy || !IsDesignated)
+            {
                 return false;
-
+            }
+                
             Corpse corpse = Corpse;
             Pawn monster = corpse.InnerPawn;
             CompMonsterWithAttributes source = MonsterComp;
@@ -92,6 +95,27 @@ namespace VQEMonsterHunt
             trophyComp.attributesGenerated = true;
             trophy.ResetAllSculptureCaches();
 
+            CompQuality compQuality = trophy.TryGetComp<CompQuality>();
+            if (compQuality != null)
+            {
+                bool inspirationFlag = actor.InspirationDef == InternalDefOf.Frenzy_Shoot;
+                QualityCategory q = QualityUtility.GenerateQualityCreatedByPawn(actor, SkillDefOf.Shooting, inspirationFlag);
+
+                if (ModsConfig.IdeologyActive && actor.Ideo != null)
+                {
+                    Precept_Role role = actor.Ideo.GetRole(actor);
+                    if (role != null && role.def == InternalDefOf.IdeoRole_ShootingSpecialist)
+                    {
+                        q = AddLevels(q, 1);
+                    }
+                }
+                if (inspirationFlag)
+                {
+                    actor.mindState.inspirationHandler.EndInspiration(InternalDefOf.Frenzy_Shoot);
+                }
+                compQuality.SetQuality(q, null);
+            }
+
             Thing minified = trophy.MakeMinified();
             if (!GenPlace.TryPlaceThing(minified, position, map, ThingPlaceMode.Near, out _))
             {
@@ -99,6 +123,8 @@ namespace VQEMonsterHunt
                 Messages.Message("VQEMH_TrophyNoSpace".Translate(), corpse, MessageTypeDefOf.RejectInput);
                 return false;
             }
+
+           
 
             ThingDef blood = monster.RaceProps.BloodDef;
             if (blood != null)
@@ -113,6 +139,11 @@ namespace VQEMonsterHunt
             map.designationManager.RemoveAllDesignationsOn(corpse);
             corpse.Destroy();
             return true;
+        }
+
+        private static QualityCategory AddLevels(QualityCategory quality, int levels)
+        {
+            return (QualityCategory)Mathf.Min((int)quality + levels, 6);
         }
     }
 }
